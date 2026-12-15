@@ -10,7 +10,7 @@ ficam com o autor e podem ser pedidos pelo contato que consta no TCC.
 
 Nos dados, a Flotilha aparece também com o nome que tinha durante as medições, Selenoid NG (`selenoid-ng`, `ng`).
 
-Versão desta cópia: 15 dez. 2026, gerada do commit `893e269` do repositório do TCC.
+Versão desta cópia: 15 dez. 2026, gerada do commit `d7c47f5` do repositório do TCC.
 
 *Data from the experiments of the undergraduate thesis "Flotilha: design and evaluation of an on-demand browser grid
 for web automation" by Eliel Floriano Resende do Prado, advised by Prof. Luís Ricardo Cândido Côrtes (Computer
@@ -137,7 +137,7 @@ própria biblioteca, não marcadores.
 ## Licença e citação
 
 Os dados, as figuras e os textos deste repositório estão sob a licença Creative Commons Atribuição 4.0 Internacional
-(CC BY 4.0, `LICENSE-CC-BY-4.0.txt`): podem ser copiados, adaptados e redistribuídos, desde que se cite a autoria.
+(CC BY 4.0, arquivo `LICENSE`): podem ser copiados, adaptados e redistribuídos, desde que se cite a autoria.
 
 Para citar: PRADO, Eliel Floriano Resende do. **tcc-experimentos**: dados do trabalho de conclusão de curso
 "Flotilha: projeto e avaliação de uma grade de navegadores sob demanda para automação web". Uberaba: Universidade de
