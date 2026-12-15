@@ -1,0 +1,13 @@
+grade,carga,metodo,c0_nucleos,c0_nucleos_ic95,c_nucleos_por_sessao,c_nucleos_por_sessao_ic95,r2,pontos
+selenoid-ng,motionmark,cgroup,-0.021,0.010,0.510,0.004,1.000,26
+selenoid-ng,motionmark,vm,0.006,0.011,0.530,0.004,1.000,26
+selenoid-ng,speedometer,cgroup,0.978,0.530,0.641,0.181,0.663,29
+selenoid-ng,speedometer,vm,0.860,0.428,0.783,0.146,0.818,29
+selenoid-ng,todomvc,cgroup,-0.011,0.008,0.102,0.003,0.996,30
+selenoid-ng,todomvc,vm,0.015,0.010,0.121,0.003,0.995,30
+selenoid-ng-e68c68d,todomvc,cgroup,-0.012,0.012,0.167,0.004,0.999,12
+selenoid-ng-e68c68d,todomvc,vm,0.011,0.015,0.213,0.005,0.999,12
+selenoid-original,todomvc,cgroup,-0.009,0.007,0.092,0.002,0.999,12
+selenoid-original,todomvc,vm,0.006,0.009,0.111,0.003,0.998,12
+selenoid-original-religada,todomvc,cgroup,-0.009,0.007,0.093,0.002,0.999,12
+selenoid-original-religada,todomvc,vm,0.008,0.011,0.111,0.004,0.998,12

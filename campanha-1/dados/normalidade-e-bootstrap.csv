@@ -1,0 +1,61 @@
+grade,carga,grandeza,metodo,pontos,inclinacao,ic95_t,ic95_bootstrap_de,ic95_bootstrap_ate,ic95_bootstrap_meia_largura,bootstrap_sobre_t,shapiro_w,shapiro_p
+selenium-grid-4-classic 4.51.0,motionmark,memoria,cgroup,30,259.464,5.62576,255.596,265.228,4.81574,0.856,0.9089,0.01398
+selenium-grid-4-classic 4.51.0,motionmark,memoria,pss,30,288.839,25.5991,264.27,323.647,29.6885,1.160,0.9053,0.01133
+selenium-grid-4-classic 4.51.0,motionmark,memoria,vm,30,262.855,6.43962,258.06,269.589,5.76417,0.895,0.9369,0.07525
+selenium-grid-4-classic 4.51.0,motionmark,processador,cgroup,30,0.486531,0.00803512,0.479983,0.494526,0.00727143,0.905,0.8807,0.00293
+selenium-grid-4-classic 4.51.0,motionmark,processador,vm,30,0.518982,0.0121726,0.509772,0.531391,0.0108099,0.888,0.8739,0.002043
+selenium-grid-4-classic 4.51.0,speedometer,memoria,cgroup,30,566.753,28.9094,535.95,593.976,29.0131,1.004,0.9528,0.2013
+selenium-grid-4-classic 4.51.0,speedometer,memoria,pss,30,555.899,50.167,496.761,611.882,57.5603,1.147,0.9249,0.03603
+selenium-grid-4-classic 4.51.0,speedometer,memoria,vm,30,562.628,32.1425,528.082,592.516,32.217,1.002,0.9645,0.4018
+selenium-grid-4-classic 4.51.0,speedometer,processador,cgroup,30,0.610277,0.171354,0.412253,0.808557,0.198152,1.156,0.8247,0.0001912
+selenium-grid-4-classic 4.51.0,speedometer,processador,vm,30,0.759244,0.14515,0.598478,0.928977,0.16525,1.138,0.8586,0.0009443
+selenium-grid-4-classic 4.51.0,todomvc,memoria,cgroup,30,240.426,3.9671,236.488,244.629,4.07024,1.026,0.9509,0.1788
+selenium-grid-4-classic 4.51.0,todomvc,memoria,pss,30,297.523,17.8418,278.635,321.249,21.307,1.194,0.9444,0.1197
+selenium-grid-4-classic 4.51.0,todomvc,memoria,vm,30,240.853,5.16568,236.218,246.178,4.97987,0.964,0.9348,0.06592
+selenium-grid-4-classic 4.51.0,todomvc,processador,cgroup,30,0.194388,0.00483437,0.188207,0.199277,0.00553478,1.145,0.8587,0.0009493
+selenium-grid-4-classic 4.51.0,todomvc,processador,vm,30,0.245602,0.00514504,0.239399,0.250836,0.0057189,1.112,0.9161,0.02125
+selenium-grid-4-dynamic 4.51.0,motionmark,memoria,cgroup,30,539.366,6.16267,534.239,545.434,5.59746,0.908,0.9859,0.9511
+selenium-grid-4-dynamic 4.51.0,motionmark,memoria,pss,30,552.707,33.9556,513.621,595.712,41.0455,1.209,0.8408,0.0003996
+selenium-grid-4-dynamic 4.51.0,motionmark,memoria,vm,30,537.858,6.28244,532.26,544.125,5.93266,0.944,0.9902,0.992
+selenium-grid-4-dynamic 4.51.0,motionmark,processador,cgroup,30,0.576107,0.00687427,0.569124,0.583564,0.00721997,1.050,0.9226,0.0314
+selenium-grid-4-dynamic 4.51.0,motionmark,processador,vm,30,0.625893,0.0118467,0.613263,0.63922,0.0129782,1.096,0.9171,0.02254
+selenium-grid-4-dynamic 4.51.0,speedometer,memoria,cgroup,24,802.344,65.8956,711.217,862.904,75.8435,1.151,0.9553,0.352
+selenium-grid-4-dynamic 4.51.0,speedometer,memoria,pss,24,764.256,94.334,638.565,868.774,115.105,1.220,0.8300,0.00095
+selenium-grid-4-dynamic 4.51.0,speedometer,memoria,vm,24,778.906,72.3133,681.027,848.487,83.7298,1.158,0.9404,0.1665
+selenium-grid-4-dynamic 4.51.0,speedometer,processador,cgroup,24,0.71951,0.234253,0.430614,0.97378,0.271583,1.159,0.8543,0.00263
+selenium-grid-4-dynamic 4.51.0,speedometer,processador,vm,24,1.02066,0.167425,0.814558,1.20578,0.195612,1.168,0.8287,0.0009034
+selenium-grid-4-dynamic 4.51.0,todomvc,memoria,cgroup,30,509.417,5.71384,503.491,515.098,5.80349,1.016,0.9585,0.2835
+selenium-grid-4-dynamic 4.51.0,todomvc,memoria,pss,30,535.686,31.0385,497.117,574.614,38.7483,1.248,0.7589,1.273e-05
+selenium-grid-4-dynamic 4.51.0,todomvc,memoria,vm,30,507.371,6.5842,500.691,513.692,6.50053,0.987,0.9708,0.5618
+selenium-grid-4-dynamic 4.51.0,todomvc,processador,cgroup,30,0.21857,0.0034999,0.214439,0.221867,0.00371374,1.061,0.9822,0.8795
+selenium-grid-4-dynamic 4.51.0,todomvc,processador,vm,30,0.262565,0.00658151,0.255145,0.267682,0.00626832,0.952,0.8931,0.00573
+selenoid-ng,motionmark,memoria,cgroup,28,316.138,10.8393,307.044,328.175,10.5656,0.975,0.9107,0.02059
+selenoid-ng,motionmark,memoria,pss,28,343.613,23.9398,319.336,375.446,28.0552,1.172,0.8924,0.007613
+selenoid-ng,motionmark,memoria,vm,28,317.28,10.5958,308.258,328.671,10.2065,0.963,0.9362,0.08853
+selenoid-ng,motionmark,processador,cgroup,28,0.52245,0.00464227,0.519767,0.525935,0.00308412,0.664,0.8822,0.004485
+selenoid-ng,motionmark,processador,vm,28,0.550408,0.00737951,0.546128,0.556231,0.00505125,0.684,0.9205,0.03569
+selenoid-ng,speedometer,memoria,cgroup,26,687.116,29.3888,649.884,715.467,32.7916,1.116,0.9737,0.7191
+selenoid-ng,speedometer,memoria,pss,26,643.982,57.3445,565.611,712.21,73.2992,1.278,0.8743,0.004367
+selenoid-ng,speedometer,memoria,vm,26,674.49,37.2106,628.943,711.231,41.1442,1.106,0.9668,0.5426
+selenoid-ng,speedometer,processador,cgroup,26,0.689633,0.191393,0.444905,0.904709,0.229902,1.201,0.8801,0.005781
+selenoid-ng,speedometer,processador,vm,26,0.825533,0.158653,0.625102,1.00501,0.189957,1.197,0.8728,0.004067
+selenoid-ng,todomvc,memoria,cgroup,30,308.51,3.48114,304.761,313.057,4.14804,1.192,0.9325,0.05739
+selenoid-ng,todomvc,memoria,pss,30,291.839,21.9866,268.349,321.619,26.6347,1.211,0.9148,0.01974
+selenoid-ng,todomvc,memoria,vm,30,309.093,3.63125,305.176,313.326,4.07486,1.122,0.9466,0.1367
+selenoid-ng,todomvc,processador,cgroup,30,0.166955,0.00323976,0.162732,0.170489,0.00387825,1.197,0.8630,0.001175
+selenoid-ng,todomvc,processador,vm,30,0.210908,0.00385325,0.206041,0.215125,0.0045416,1.179,0.9128,0.01748
+selenoid-original,motionmark,memoria,cgroup,30,280.099,2.23225,278.167,282.319,2.07598,0.930,0.9330,0.05911
+selenoid-original,motionmark,memoria,pss,30,285.994,15.8851,269.526,307.762,19.1182,1.204,0.9161,0.0213
+selenoid-original,motionmark,memoria,vm,30,284.575,2.63587,282.771,286.207,1.71775,0.652,0.9325,0.05734
+selenoid-original,motionmark,processador,cgroup,30,0.463075,0.00543467,0.456742,0.46979,0.00652428,1.200,0.8577,0.0009023
+selenoid-original,motionmark,processador,vm,30,0.4767,0.00538771,0.470322,0.483228,0.00645259,1.198,0.8765,0.002345
+selenoid-original,speedometer,memoria,cgroup,27,653.84,28.5179,618.145,682.694,32.2745,1.132,0.9558,0.2953
+selenoid-original,speedometer,memoria,pss,27,612.235,39.4082,560.36,658.665,49.1526,1.247,0.9352,0.09296
+selenoid-original,speedometer,memoria,vm,27,665.64,33.1853,621.767,701.416,39.8244,1.200,0.9626,0.4229
+selenoid-original,speedometer,processador,cgroup,27,0.81451,0.148922,0.615417,0.995883,0.190233,1.277,0.8839,0.005837
+selenoid-original,speedometer,processador,vm,27,0.873572,0.130131,0.705277,1.02824,0.16148,1.241,0.8977,0.01187
+selenoid-original,todomvc,memoria,cgroup,30,252.777,1.90351,250.817,255.131,2.15729,1.133,0.8986,0.007741
+selenoid-original,todomvc,memoria,pss,30,256.703,16.4069,239.509,279.263,19.8773,1.212,0.9111,0.01586
+selenoid-original,todomvc,memoria,vm,30,257.814,1.83128,255.733,259.881,2.07427,1.133,0.9487,0.1562
+selenoid-original,todomvc,processador,cgroup,30,0.076413,0.000774951,0.0754303,0.0772605,0.000915091,1.181,0.9071,0.01259
+selenoid-original,todomvc,processador,vm,30,0.0901027,0.00136462,0.0882489,0.0915055,0.00162829,1.193,0.8087,9.467e-05

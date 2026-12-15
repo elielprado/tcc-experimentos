@@ -1,0 +1,190 @@
+carga,grade,tipo,familia,pss_mib
+motionmark,selenoid-ng,renderer,navegador: renderizador,183.6
+motionmark,selenoid-ng,chrome,navegador: processo principal,126.7
+motionmark,selenoid-ng,Xvfb,"tela, VNC e serviços da imagem",78.3
+motionmark,selenoid-ng,podman.service,orquestrador e podman,68.2
+motionmark,selenoid-ng,utility,navegador: utilitários e zygote,53.0
+motionmark,selenoid-ng,zygote,navegador: utilitários e zygote,40.4
+motionmark,selenoid-ng,gpu-process,navegador: GPU,32.1
+motionmark,selenoid-ng,selenoid-grid.service,orquestrador e podman,15.5
+motionmark,selenoid-ng,chromedriver,"tela, VNC e serviços da imagem",14.3
+motionmark,selenoid-ng,xseld,"tela, VNC e serviços da imagem",10.6
+motionmark,selenoid-ng,devtools,"tela, VNC e serviços da imagem",9.3
+motionmark,selenoid-ng,fileserver,"tela, VNC e serviços da imagem",8.7
+motionmark,selenoid-ng,fluxbox,"tela, VNC e serviços da imagem",6.8
+motionmark,selenoid-ng,selenoid-ui.service,orquestrador e podman,5.3
+motionmark,selenoid-ng,chrome_crashpad,navegador: utilitários e zygote,2.2
+motionmark,selenoid-ng,entrypoint.sh,"tela, VNC e serviços da imagem",1.5
+motionmark,selenoid-ng,conmon,orquestrador e podman,0.8
+motionmark,selenoid-ng,cat,"tela, VNC e serviços da imagem",0.4
+motionmark,selenoid-ng,tini,"tela, VNC e serviços da imagem",0.2
+motionmark,selenium-grid-4-dynamic 4.51.0,selenium-hub.service,orquestrador e podman,230.3
+motionmark,selenium-grid-4-dynamic 4.51.0,selenium-node-docker.service,orquestrador e podman,209.8
+motionmark,selenium-grid-4-dynamic 4.51.0,renderer,navegador: renderizador,189.3
+motionmark,selenium-grid-4-dynamic 4.51.0,java,nó Java do Grid (no clássico inclui o navegador),165.6
+motionmark,selenium-grid-4-dynamic 4.51.0,chrome,navegador: processo principal,129.9
+motionmark,selenium-grid-4-dynamic 4.51.0,utility,navegador: utilitários e zygote,111.6
+motionmark,selenium-grid-4-dynamic 4.51.0,gpu-process,navegador: GPU,103.8
+motionmark,selenium-grid-4-dynamic 4.51.0,python3,"tela, VNC e serviços da imagem",64.8
+motionmark,selenium-grid-4-dynamic 4.51.0,Xvfb,"tela, VNC e serviços da imagem",38.6
+motionmark,selenium-grid-4-dynamic 4.51.0,zygote,navegador: utilitários e zygote,34.1
+motionmark,selenium-grid-4-dynamic 4.51.0,supervisord,"tela, VNC e serviços da imagem",17.6
+motionmark,selenium-grid-4-dynamic 4.51.0,chromedriver,"tela, VNC e serviços da imagem",14.3
+motionmark,selenium-grid-4-dynamic 4.51.0,x11vnc,"tela, VNC e serviços da imagem",12.6
+motionmark,selenium-grid-4-dynamic 4.51.0,fluxbox,"tela, VNC e serviços da imagem",8.5
+motionmark,selenium-grid-4-dynamic 4.51.0,pulseaudio,"tela, VNC e serviços da imagem",6.2
+motionmark,selenium-grid-4-dynamic 4.51.0,bash,"tela, VNC e serviços da imagem",4.1
+motionmark,selenium-grid-4-dynamic 4.51.0,chrome_crashpad,navegador: utilitários e zygote,2.1
+motionmark,selenium-grid-4-dynamic 4.51.0,conmon,orquestrador e podman,1.1
+motionmark,selenium-grid-4-dynamic 4.51.0,cat,"tela, VNC e serviços da imagem",0.4
+motionmark,selenium-grid-4-dynamic 4.51.0,xvfb-run,"tela, VNC e serviços da imagem",0.3
+motionmark,selenium-grid-4-dynamic 4.51.0,podman.service,orquestrador e podman,0.0
+motionmark,selenoid-original,chrome,navegador: processo principal,133.3
+motionmark,selenoid-original,renderer,navegador: renderizador,104.7
+motionmark,selenoid-original,Xvfb,"tela, VNC e serviços da imagem",67.2
+motionmark,selenoid-original,utility,navegador: utilitários e zygote,45.2
+motionmark,selenoid-original,gpu-process,navegador: GPU,43.4
+motionmark,selenoid-original,zygote,navegador: utilitários e zygote,30.1
+motionmark,selenoid-original,selenoid-ui-upstream.service,orquestrador e podman,24.6
+motionmark,selenoid-original,selenoid-upstream.service,orquestrador e podman,16.3
+motionmark,selenoid-original,chromedriver,"tela, VNC e serviços da imagem",12.0
+motionmark,selenoid-original,devtools,"tela, VNC e serviços da imagem",8.1
+motionmark,selenoid-original,podman.service,orquestrador e podman,7.8
+motionmark,selenoid-original,fluxbox,"tela, VNC e serviços da imagem",7.3
+motionmark,selenoid-original,fileserver,"tela, VNC e serviços da imagem",7.0
+motionmark,selenoid-original,xseld,"tela, VNC e serviços da imagem",6.9
+motionmark,selenoid-original,pulseaudio,"tela, VNC e serviços da imagem",6.8
+motionmark,selenoid-original,chrome_crashpad,navegador: utilitários e zygote,2.2
+motionmark,selenoid-original,entrypoint.sh,"tela, VNC e serviços da imagem",1.5
+motionmark,selenoid-original,conmon,orquestrador e podman,0.6
+motionmark,selenoid-original,cat,"tela, VNC e serviços da imagem",0.4
+motionmark,selenoid-original,xvfb-run,"tela, VNC e serviços da imagem",0.3
+motionmark,selenoid-original,2b88800c591204e06035ec4f5b30cb9b841191f0470c2e44747ae3acad9103c9-2f4a8023361e7156.service,orquestrador e podman,0.0
+motionmark,selenium-grid-4-classic 4.51.0,selenium-node-chrome.service,nó Java do Grid (no clássico inclui o navegador),962.4
+motionmark,selenium-grid-4-classic 4.51.0,selenium-hub.service,orquestrador e podman,262.2
+speedometer,selenoid-ng,renderer,navegador: renderizador,649.2
+speedometer,selenoid-ng,chrome,navegador: processo principal,121.2
+speedometer,selenoid-ng,Xvfb,"tela, VNC e serviços da imagem",79.5
+speedometer,selenoid-ng,podman.service,orquestrador e podman,73.6
+speedometer,selenoid-ng,utility,navegador: utilitários e zygote,53.7
+speedometer,selenoid-ng,gpu-process,navegador: GPU,41.0
+speedometer,selenoid-ng,zygote,navegador: utilitários e zygote,40.6
+speedometer,selenoid-ng,selenoid-grid.service,orquestrador e podman,17.6
+speedometer,selenoid-ng,chromedriver,"tela, VNC e serviços da imagem",14.9
+speedometer,selenoid-ng,devtools,"tela, VNC e serviços da imagem",9.3
+speedometer,selenoid-ng,xseld,"tela, VNC e serviços da imagem",8.6
+speedometer,selenoid-ng,fluxbox,"tela, VNC e serviços da imagem",6.8
+speedometer,selenoid-ng,fileserver,"tela, VNC e serviços da imagem",6.7
+speedometer,selenoid-ng,selenoid-ui.service,orquestrador e podman,5.6
+speedometer,selenoid-ng,chrome_crashpad,navegador: utilitários e zygote,2.3
+speedometer,selenoid-ng,entrypoint.sh,"tela, VNC e serviços da imagem",1.5
+speedometer,selenoid-ng,conmon,orquestrador e podman,1.0
+speedometer,selenoid-ng,cat,"tela, VNC e serviços da imagem",0.4
+speedometer,selenoid-ng,tini,"tela, VNC e serviços da imagem",0.2
+speedometer,selenium-grid-4-dynamic 4.51.0,renderer,navegador: renderizador,493.6
+speedometer,selenium-grid-4-dynamic 4.51.0,selenium-hub.service,orquestrador e podman,289.8
+speedometer,selenium-grid-4-dynamic 4.51.0,selenium-node-docker.service,orquestrador e podman,241.2
+speedometer,selenium-grid-4-dynamic 4.51.0,java,nó Java do Grid (no clássico inclui o navegador),166.8
+speedometer,selenium-grid-4-dynamic 4.51.0,chrome,navegador: processo principal,125.9
+speedometer,selenium-grid-4-dynamic 4.51.0,gpu-process,navegador: GPU,115.7
+speedometer,selenium-grid-4-dynamic 4.51.0,python3,"tela, VNC e serviços da imagem",65.0
+speedometer,selenium-grid-4-dynamic 4.51.0,utility,navegador: utilitários e zygote,54.2
+speedometer,selenium-grid-4-dynamic 4.51.0,Xvfb,"tela, VNC e serviços da imagem",38.6
+speedometer,selenium-grid-4-dynamic 4.51.0,zygote,navegador: utilitários e zygote,37.6
+speedometer,selenium-grid-4-dynamic 4.51.0,supervisord,"tela, VNC e serviços da imagem",17.7
+speedometer,selenium-grid-4-dynamic 4.51.0,chromedriver,"tela, VNC e serviços da imagem",14.7
+speedometer,selenium-grid-4-dynamic 4.51.0,x11vnc,"tela, VNC e serviços da imagem",12.8
+speedometer,selenium-grid-4-dynamic 4.51.0,fluxbox,"tela, VNC e serviços da imagem",8.3
+speedometer,selenium-grid-4-dynamic 4.51.0,pulseaudio,"tela, VNC e serviços da imagem",6.2
+speedometer,selenium-grid-4-dynamic 4.51.0,bash,"tela, VNC e serviços da imagem",4.2
+speedometer,selenium-grid-4-dynamic 4.51.0,chrome_crashpad,navegador: utilitários e zygote,2.2
+speedometer,selenium-grid-4-dynamic 4.51.0,conmon,orquestrador e podman,0.9
+speedometer,selenium-grid-4-dynamic 4.51.0,cat,"tela, VNC e serviços da imagem",0.4
+speedometer,selenium-grid-4-dynamic 4.51.0,xvfb-run,"tela, VNC e serviços da imagem",0.3
+speedometer,selenium-grid-4-dynamic 4.51.0,podman.service,orquestrador e podman,0.0
+speedometer,selenoid-original,renderer,navegador: renderizador,451.9
+speedometer,selenoid-original,chrome,navegador: processo principal,134.1
+speedometer,selenoid-original,Xvfb,"tela, VNC e serviços da imagem",68.8
+speedometer,selenoid-original,utility,navegador: utilitários e zygote,48.3
+speedometer,selenoid-original,gpu-process,navegador: GPU,48.2
+speedometer,selenoid-original,zygote,navegador: utilitários e zygote,30.1
+speedometer,selenoid-original,selenoid-ui-upstream.service,orquestrador e podman,21.3
+speedometer,selenoid-original,selenoid-upstream.service,orquestrador e podman,12.8
+speedometer,selenoid-original,chromedriver,"tela, VNC e serviços da imagem",12.1
+speedometer,selenoid-original,podman.service,orquestrador e podman,9.9
+speedometer,selenoid-original,devtools,"tela, VNC e serviços da imagem",8.1
+speedometer,selenoid-original,fluxbox,"tela, VNC e serviços da imagem",7.3
+speedometer,selenoid-original,fileserver,"tela, VNC e serviços da imagem",7.0
+speedometer,selenoid-original,xseld,"tela, VNC e serviços da imagem",6.9
+speedometer,selenoid-original,pulseaudio,"tela, VNC e serviços da imagem",6.7
+speedometer,selenoid-original,chrome_crashpad,navegador: utilitários e zygote,2.2
+speedometer,selenoid-original,entrypoint.sh,"tela, VNC e serviços da imagem",1.5
+speedometer,selenoid-original,conmon,orquestrador e podman,0.9
+speedometer,selenoid-original,cat,"tela, VNC e serviços da imagem",0.4
+speedometer,selenoid-original,xvfb-run,"tela, VNC e serviços da imagem",0.3
+speedometer,selenoid-original,2b88800c591204e06035ec4f5b30cb9b841191f0470c2e44747ae3acad9103c9-2f4a8023361e7156.service,orquestrador e podman,0.0
+speedometer,selenium-grid-4-classic 4.51.0,selenium-node-chrome.service,nó Java do Grid (no clássico inclui o navegador),1285.3
+speedometer,selenium-grid-4-classic 4.51.0,selenium-hub.service,orquestrador e podman,249.9
+todomvc,selenoid-ng,renderer,navegador: renderizador,131.9
+todomvc,selenoid-ng,chrome,navegador: processo principal,129.1
+todomvc,selenoid-ng,Xvfb,"tela, VNC e serviços da imagem",78.5
+todomvc,selenoid-ng,podman.service,orquestrador e podman,71.9
+todomvc,selenoid-ng,utility,navegador: utilitários e zygote,52.3
+todomvc,selenoid-ng,zygote,navegador: utilitários e zygote,41.6
+todomvc,selenoid-ng,gpu-process,navegador: GPU,31.6
+todomvc,selenoid-ng,selenoid-grid.service,orquestrador e podman,15.4
+todomvc,selenoid-ng,chromedriver,"tela, VNC e serviços da imagem",15.0
+todomvc,selenoid-ng,xseld,"tela, VNC e serviços da imagem",10.6
+todomvc,selenoid-ng,devtools,"tela, VNC e serviços da imagem",9.3
+todomvc,selenoid-ng,fileserver,"tela, VNC e serviços da imagem",8.7
+todomvc,selenoid-ng,fluxbox,"tela, VNC e serviços da imagem",6.8
+todomvc,selenoid-ng,selenoid-ui.service,orquestrador e podman,5.3
+todomvc,selenoid-ng,chrome_crashpad,navegador: utilitários e zygote,2.3
+todomvc,selenoid-ng,entrypoint.sh,"tela, VNC e serviços da imagem",1.5
+todomvc,selenoid-ng,conmon,orquestrador e podman,0.7
+todomvc,selenoid-ng,cat,"tela, VNC e serviços da imagem",0.4
+todomvc,selenoid-ng,tini,"tela, VNC e serviços da imagem",0.2
+todomvc,selenium-grid-4-dynamic 4.51.0,selenium-hub.service,orquestrador e podman,248.1
+todomvc,selenium-grid-4-dynamic 4.51.0,selenium-node-docker.service,orquestrador e podman,220.9
+todomvc,selenium-grid-4-dynamic 4.51.0,java,nó Java do Grid (no clássico inclui o navegador),170.8
+todomvc,selenium-grid-4-dynamic 4.51.0,chrome,navegador: processo principal,131.1
+todomvc,selenium-grid-4-dynamic 4.51.0,renderer,navegador: renderizador,130.2
+todomvc,selenium-grid-4-dynamic 4.51.0,utility,navegador: utilitários e zygote,111.7
+todomvc,selenium-grid-4-dynamic 4.51.0,gpu-process,navegador: GPU,103.9
+todomvc,selenium-grid-4-dynamic 4.51.0,python3,"tela, VNC e serviços da imagem",64.9
+todomvc,selenium-grid-4-dynamic 4.51.0,Xvfb,"tela, VNC e serviços da imagem",38.6
+todomvc,selenium-grid-4-dynamic 4.51.0,zygote,navegador: utilitários e zygote,34.3
+todomvc,selenium-grid-4-dynamic 4.51.0,supervisord,"tela, VNC e serviços da imagem",17.7
+todomvc,selenium-grid-4-dynamic 4.51.0,chromedriver,"tela, VNC e serviços da imagem",14.9
+todomvc,selenium-grid-4-dynamic 4.51.0,x11vnc,"tela, VNC e serviços da imagem",12.7
+todomvc,selenium-grid-4-dynamic 4.51.0,fluxbox,"tela, VNC e serviços da imagem",8.5
+todomvc,selenium-grid-4-dynamic 4.51.0,pulseaudio,"tela, VNC e serviços da imagem",6.3
+todomvc,selenium-grid-4-dynamic 4.51.0,bash,"tela, VNC e serviços da imagem",4.1
+todomvc,selenium-grid-4-dynamic 4.51.0,chrome_crashpad,navegador: utilitários e zygote,2.2
+todomvc,selenium-grid-4-dynamic 4.51.0,conmon,orquestrador e podman,1.1
+todomvc,selenium-grid-4-dynamic 4.51.0,cat,"tela, VNC e serviços da imagem",0.4
+todomvc,selenium-grid-4-dynamic 4.51.0,xvfb-run,"tela, VNC e serviços da imagem",0.3
+todomvc,selenium-grid-4-dynamic 4.51.0,podman.service,orquestrador e podman,0.0
+todomvc,selenoid-original,chrome,navegador: processo principal,135.1
+todomvc,selenoid-original,renderer,navegador: renderizador,87.0
+todomvc,selenoid-original,Xvfb,"tela, VNC e serviços da imagem",68.6
+todomvc,selenoid-original,utility,navegador: utilitários e zygote,44.7
+todomvc,selenoid-original,gpu-process,navegador: GPU,42.3
+todomvc,selenoid-original,zygote,navegador: utilitários e zygote,30.1
+todomvc,selenoid-original,selenoid-ui-upstream.service,orquestrador e podman,24.6
+todomvc,selenoid-original,selenoid-upstream.service,orquestrador e podman,16.3
+todomvc,selenoid-original,chromedriver,"tela, VNC e serviços da imagem",12.2
+todomvc,selenoid-original,podman.service,orquestrador e podman,9.8
+todomvc,selenoid-original,devtools,"tela, VNC e serviços da imagem",8.1
+todomvc,selenoid-original,fluxbox,"tela, VNC e serviços da imagem",7.4
+todomvc,selenoid-original,fileserver,"tela, VNC e serviços da imagem",7.0
+todomvc,selenoid-original,xseld,"tela, VNC e serviços da imagem",6.9
+todomvc,selenoid-original,pulseaudio,"tela, VNC e serviços da imagem",6.8
+todomvc,selenoid-original,chrome_crashpad,navegador: utilitários e zygote,2.3
+todomvc,selenoid-original,entrypoint.sh,"tela, VNC e serviços da imagem",1.5
+todomvc,selenoid-original,conmon,orquestrador e podman,0.6
+todomvc,selenoid-original,cat,"tela, VNC e serviços da imagem",0.4
+todomvc,selenoid-original,xvfb-run,"tela, VNC e serviços da imagem",0.3
+todomvc,selenoid-original,2b88800c591204e06035ec4f5b30cb9b841191f0470c2e44747ae3acad9103c9-2f4a8023361e7156.service,orquestrador e podman,0.0
+todomvc,selenium-grid-4-classic 4.51.0,selenium-node-chrome.service,nó Java do Grid (no clássico inclui o navegador),875.8
+todomvc,selenium-grid-4-classic 4.51.0,selenium-hub.service,orquestrador e podman,251.6

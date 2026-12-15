@@ -1,0 +1,37 @@
+grade,carga,metodo,M0_mib,M0_mib_ic95,m_mib_por_sessao,m_mib_por_sessao_ic95,r2,pontos
+selenium-grid-4-classic 4.51.0,motionmark,cgroup,632.938,17.033,259.464,5.626,0.997,30
+selenium-grid-4-classic 4.51.0,motionmark,pss,827.201,77.505,288.839,25.599,0.950,30
+selenium-grid-4-classic 4.51.0,motionmark,vm,1014.581,19.497,262.855,6.440,0.996,30
+selenium-grid-4-classic 4.51.0,speedometer,cgroup,689.092,87.527,566.753,28.909,0.983,30
+selenium-grid-4-classic 4.51.0,speedometer,pss,868.785,151.888,555.899,50.167,0.948,30
+selenium-grid-4-classic 4.51.0,speedometer,vm,1081.182,97.316,562.628,32.142,0.979,30
+selenium-grid-4-classic 4.51.0,todomvc,cgroup,581.418,12.011,240.426,3.967,0.998,30
+selenium-grid-4-classic 4.51.0,todomvc,pss,757.628,54.019,297.523,17.842,0.977,30
+selenium-grid-4-classic 4.51.0,todomvc,vm,972.561,15.640,240.853,5.166,0.997,30
+selenium-grid-4-dynamic 4.51.0,motionmark,cgroup,481.146,18.658,539.366,6.163,0.999,30
+selenium-grid-4-dynamic 4.51.0,motionmark,pss,692.040,102.806,552.707,33.956,0.975,30
+selenium-grid-4-dynamic 4.51.0,motionmark,vm,855.141,19.021,537.858,6.282,0.999,30
+selenium-grid-4-dynamic 4.51.0,speedometer,cgroup,639.781,155.705,802.344,65.896,0.967,24
+selenium-grid-4-dynamic 4.51.0,speedometer,pss,841.922,222.903,764.256,94.334,0.928,24
+selenium-grid-4-dynamic 4.51.0,speedometer,vm,1076.548,170.870,778.906,72.313,0.958,24
+selenium-grid-4-dynamic 4.51.0,todomvc,cgroup,506.188,17.300,509.417,5.714,0.999,30
+selenium-grid-4-dynamic 4.51.0,todomvc,pss,703.734,93.974,535.686,31.038,0.978,30
+selenium-grid-4-dynamic 4.51.0,todomvc,vm,895.338,19.935,507.371,6.584,0.999,30
+selenoid-ng,motionmark,cgroup,82.447,32.389,316.138,10.839,0.993,28
+selenoid-ng,motionmark,pss,189.138,71.534,343.613,23.940,0.971,28
+selenoid-ng,motionmark,vm,600.659,31.661,317.280,10.596,0.993,28
+selenoid-ng,speedometer,cgroup,87.888,82.522,687.116,29.389,0.990,26
+selenoid-ng,speedometer,pss,279.255,161.021,643.982,57.344,0.957,26
+selenoid-ng,speedometer,vm,615.629,104.486,674.490,37.211,0.983,26
+selenoid-ng,todomvc,cgroup,40.751,10.540,308.510,3.481,0.999,30
+selenoid-ng,todomvc,pss,184.613,66.568,291.839,21.987,0.964,30
+selenoid-ng,todomvc,vm,558.689,10.994,309.093,3.631,0.999,30
+selenoid-original,motionmark,cgroup,38.267,6.758,280.099,2.232,1.000,30
+selenoid-original,motionmark,pss,158.770,48.095,285.994,15.885,0.980,30
+selenoid-original,motionmark,vm,384.360,7.980,284.575,2.636,0.999,30
+selenoid-original,speedometer,cgroup,78.156,77.616,653.840,28.518,0.989,27
+selenoid-original,speedometer,pss,187.862,107.256,612.235,39.408,0.976,27
+selenoid-original,speedometer,vm,460.722,90.319,665.640,33.185,0.986,27
+selenoid-original,todomvc,cgroup,41.521,5.763,252.777,1.904,1.000,30
+selenoid-original,todomvc,pss,163.213,49.674,256.703,16.407,0.973,30
+selenoid-original,todomvc,vm,389.725,5.544,257.814,1.831,1.000,30

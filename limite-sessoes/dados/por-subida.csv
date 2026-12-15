@@ -1,0 +1,20 @@
+grade,rep,falhou,registro_incompleto,limite,n_ok,n_sustentado,n_falha,causa,detalhe,memtotal_mib,nproc
+selenium-grid-4-classic,1,False,,16,12,12,13,abertura,"ReadTimeoutError: HTTPConnectionPool(host='<lan-39ec>', port=4444): Read timed out. (read timeout=120)",3855,4
+selenium-grid-4-classic,4,False,,16,12,12,13,abertura,"ReadTimeoutError: HTTPConnectionPool(host='<lan-39ec>', port=4444): Read timed out. (read timeout=120)",3855,4
+selenium-grid-4-classic,5,False,,16,12,11,13,abertura,SessionNotCreatedException: Message: Could not start a new session. Could not start a new session. Error while creating session with the driver service. Stopping driver service: Could not start a new session. Response code 500. ,3855,4
+selenium-grid-4-dynamic,1,False,,16,5,5,6,vm_sem_resposta,"TimeoutExpired: Command '['ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=8', '-p', '<porta-ssh>', '<usuario>@<lan-39ec>', ""podman ps --format '{{.Names}}'""]' timed out after 60 seconds",3855,4
+selenium-grid-4-dynamic,2,True,amostrador,16,0,0,,,,3855,4
+selenium-grid-4-dynamic,3,False,amostrador,16,5,5,6,vm_sem_resposta,"TimeoutExpired: Command '['ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=8', '-p', '<porta-ssh>', '<usuario>@<lan-39ec>', ""podman ps --format '{{.Names}}'""]' timed out after 60 seconds",3855,4
+selenium-grid-4-dynamic,4,False,amostrador,16,6,5,7,vm_sem_resposta,"TimeoutExpired: Command '['ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=8', '-p', '<porta-ssh>', '<usuario>@<lan-39ec>', ""podman ps --format '{{.Names}}'""]' timed out after 60 seconds",3855,4
+selenoid-ng,1,False,,16,9,9,10,abertura,"WebDriverException: Message: New session attempts retry count exceeded
+",3854,4
+selenoid-ng,2,False,,16,9,9,10,abertura,"WebDriverException: Message: New session attempts retry count exceeded
+",3854,4
+selenoid-ng,3,False,,16,9,9,10,abertura,"WebDriverException: Message: New session attempts retry count exceeded
+",3854,4
+selenoid-original,1,False,,16,13,13,14,abertura,"WebDriverException: Message: New session attempts retry count exceeded
+",3855,4
+selenoid-original,2,False,,16,13,13,14,abertura,"WebDriverException: Message: New session attempts retry count exceeded
+",3855,4
+selenoid-original,3,False,,16,13,13,14,abertura,"WebDriverException: Message: New session attempts retry count exceeded
+",3855,4

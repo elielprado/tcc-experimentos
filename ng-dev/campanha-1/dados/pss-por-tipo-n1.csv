@@ -1,0 +1,118 @@
+carga,grade,tipo,familia,pss_mib
+motionmark,selenoid-ng,renderer,navegador: renderizador,193.3
+motionmark,selenoid-ng,chrome,navegador: processo principal,119.4
+motionmark,selenoid-ng,utility,navegador: utilitários e zygote,53.9
+motionmark,selenoid-ng,zygote,navegador: utilitários e zygote,41.0
+motionmark,selenoid-ng,Xvfb,"tela, VNC e serviços da imagem",34.9
+motionmark,selenoid-ng,gpu-process,navegador: GPU,33.7
+motionmark,selenoid-ng,selenoid-grid.service,orquestrador e podman,20.2
+motionmark,selenoid-ng,chromedriver,"tela, VNC e serviços da imagem",14.6
+motionmark,selenoid-ng,selenoid-ui.service,orquestrador e podman,12.8
+motionmark,selenoid-ng,podman.service,orquestrador e podman,9.9
+motionmark,selenoid-ng,devtools,"tela, VNC e serviços da imagem",9.3
+motionmark,selenoid-ng,fileserver,"tela, VNC e serviços da imagem",8.7
+motionmark,selenoid-ng,xseld,"tela, VNC e serviços da imagem",8.6
+motionmark,selenoid-ng,fluxbox,"tela, VNC e serviços da imagem",7.6
+motionmark,selenoid-ng,chrome_crashpad,navegador: utilitários e zygote,2.3
+motionmark,selenoid-ng,entrypoint.sh,"tela, VNC e serviços da imagem",1.6
+motionmark,selenoid-ng,conmon,orquestrador e podman,0.9
+motionmark,selenoid-ng,cat,"tela, VNC e serviços da imagem",0.4
+motionmark,selenoid-ng,tini,"tela, VNC e serviços da imagem",0.2
+speedometer,selenoid-ng,renderer,navegador: renderizador,595.5
+speedometer,selenoid-ng,chrome,navegador: processo principal,121.8
+speedometer,selenoid-ng,utility,navegador: utilitários e zygote,52.8
+speedometer,selenoid-ng,zygote,navegador: utilitários e zygote,41.1
+speedometer,selenoid-ng,gpu-process,navegador: GPU,40.6
+speedometer,selenoid-ng,Xvfb,"tela, VNC e serviços da imagem",35.0
+speedometer,selenoid-ng,selenoid-grid.service,orquestrador e podman,17.6
+speedometer,selenoid-ng,chromedriver,"tela, VNC e serviços da imagem",14.4
+speedometer,selenoid-ng,xseld,"tela, VNC e serviços da imagem",10.6
+speedometer,selenoid-ng,podman.service,orquestrador e podman,9.9
+speedometer,selenoid-ng,selenoid-ui.service,orquestrador e podman,9.6
+speedometer,selenoid-ng,fluxbox,"tela, VNC e serviços da imagem",7.4
+speedometer,selenoid-ng,devtools,"tela, VNC e serviços da imagem",7.3
+speedometer,selenoid-ng,fileserver,"tela, VNC e serviços da imagem",6.7
+speedometer,selenoid-ng,chrome_crashpad,navegador: utilitários e zygote,2.4
+speedometer,selenoid-ng,entrypoint.sh,"tela, VNC e serviços da imagem",1.6
+speedometer,selenoid-ng,conmon,orquestrador e podman,1.0
+speedometer,selenoid-ng,cat,"tela, VNC e serviços da imagem",0.4
+speedometer,selenoid-ng,tini,"tela, VNC e serviços da imagem",0.2
+todomvc,selenoid-ng,renderer,navegador: renderizador,132.0
+todomvc,selenoid-ng,chrome,navegador: processo principal,120.0
+todomvc,selenoid-ng,utility,navegador: utilitários e zygote,54.1
+todomvc,selenoid-ng,zygote,navegador: utilitários e zygote,41.2
+todomvc,selenoid-ng,Xvfb,"tela, VNC e serviços da imagem",35.0
+todomvc,selenoid-ng,gpu-process,navegador: GPU,32.7
+todomvc,selenoid-ng,selenoid-grid.service,orquestrador e podman,19.9
+todomvc,selenoid-ng,chromedriver,"tela, VNC e serviços da imagem",15.0
+todomvc,selenoid-ng,selenoid-ui.service,orquestrador e podman,12.8
+todomvc,selenoid-ng,xseld,"tela, VNC e serviços da imagem",10.6
+todomvc,selenoid-ng,podman.service,orquestrador e podman,8.0
+todomvc,selenoid-ng,fluxbox,"tela, VNC e serviços da imagem",7.5
+todomvc,selenoid-ng,devtools,"tela, VNC e serviços da imagem",7.3
+todomvc,selenoid-ng,fileserver,"tela, VNC e serviços da imagem",6.7
+todomvc,selenoid-ng,chrome_crashpad,navegador: utilitários e zygote,2.3
+todomvc,selenoid-ng,entrypoint.sh,"tela, VNC e serviços da imagem",1.6
+todomvc,selenoid-ng,conmon,orquestrador e podman,1.0
+todomvc,selenoid-ng,cat,"tela, VNC e serviços da imagem",0.4
+todomvc,selenoid-ng,tini,"tela, VNC e serviços da imagem",0.2
+todomvc,selenoid-ng-e68c68d,chrome,navegador: processo principal,132.1
+todomvc,selenoid-ng-e68c68d,renderer,navegador: renderizador,131.7
+todomvc,selenoid-ng-e68c68d,Xvfb,"tela, VNC e serviços da imagem",79.4
+todomvc,selenoid-ng-e68c68d,podman.service,orquestrador e podman,74.5
+todomvc,selenoid-ng-e68c68d,utility,navegador: utilitários e zygote,54.4
+todomvc,selenoid-ng-e68c68d,zygote,navegador: utilitários e zygote,40.9
+todomvc,selenoid-ng-e68c68d,gpu-process,navegador: GPU,33.4
+todomvc,selenoid-ng-e68c68d,selenoid-grid.service,orquestrador e podman,21.0
+todomvc,selenoid-ng-e68c68d,chromedriver,"tela, VNC e serviços da imagem",15.1
+todomvc,selenoid-ng-e68c68d,xseld,"tela, VNC e serviços da imagem",10.7
+todomvc,selenoid-ng-e68c68d,selenoid-ui.service,orquestrador e podman,10.6
+todomvc,selenoid-ng-e68c68d,devtools,"tela, VNC e serviços da imagem",9.3
+todomvc,selenoid-ng-e68c68d,fileserver,"tela, VNC e serviços da imagem",8.7
+todomvc,selenoid-ng-e68c68d,fluxbox,"tela, VNC e serviços da imagem",6.9
+todomvc,selenoid-ng-e68c68d,chrome_crashpad,navegador: utilitários e zygote,2.3
+todomvc,selenoid-ng-e68c68d,entrypoint.sh,"tela, VNC e serviços da imagem",1.5
+todomvc,selenoid-ng-e68c68d,conmon,orquestrador e podman,0.6
+todomvc,selenoid-ng-e68c68d,cat,"tela, VNC e serviços da imagem",0.4
+todomvc,selenoid-ng-e68c68d,tini,"tela, VNC e serviços da imagem",0.2
+todomvc,selenoid-original,chrome,navegador: processo principal,134.6
+todomvc,selenoid-original,renderer,navegador: renderizador,86.3
+todomvc,selenoid-original,Xvfb,"tela, VNC e serviços da imagem",68.4
+todomvc,selenoid-original,utility,navegador: utilitários e zygote,45.0
+todomvc,selenoid-original,gpu-process,navegador: GPU,42.5
+todomvc,selenoid-original,zygote,navegador: utilitários e zygote,30.6
+todomvc,selenoid-original,selenoid-ui-upstream.service,orquestrador e podman,20.6
+todomvc,selenoid-original,selenoid-upstream.service,orquestrador e podman,16.3
+todomvc,selenoid-original,chromedriver,"tela, VNC e serviços da imagem",12.2
+todomvc,selenoid-original,podman.service,orquestrador e podman,11.7
+todomvc,selenoid-original,devtools,"tela, VNC e serviços da imagem",8.1
+todomvc,selenoid-original,fluxbox,"tela, VNC e serviços da imagem",7.4
+todomvc,selenoid-original,fileserver,"tela, VNC e serviços da imagem",7.0
+todomvc,selenoid-original,xseld,"tela, VNC e serviços da imagem",6.9
+todomvc,selenoid-original,pulseaudio,"tela, VNC e serviços da imagem",6.7
+todomvc,selenoid-original,chrome_crashpad,navegador: utilitários e zygote,2.3
+todomvc,selenoid-original,entrypoint.sh,"tela, VNC e serviços da imagem",1.5
+todomvc,selenoid-original,conmon,orquestrador e podman,0.6
+todomvc,selenoid-original,cat,"tela, VNC e serviços da imagem",0.4
+todomvc,selenoid-original,xvfb-run,"tela, VNC e serviços da imagem",0.3
+todomvc,selenoid-original,0b290c70165a402e4d7a0255d9638ac9d067aa378495d560fc2d932b113e12ef-70617ba3d332e0ad.service,orquestrador e podman,0.0
+todomvc,selenoid-original-religada,chrome,navegador: processo principal,133.2
+todomvc,selenoid-original-religada,renderer,navegador: renderizador,86.5
+todomvc,selenoid-original-religada,Xvfb,"tela, VNC e serviços da imagem",66.5
+todomvc,selenoid-original-religada,utility,navegador: utilitários e zygote,44.4
+todomvc,selenoid-original-religada,gpu-process,navegador: GPU,40.0
+todomvc,selenoid-original-religada,zygote,navegador: utilitários e zygote,29.9
+todomvc,selenoid-original-religada,selenoid-ui-upstream.service,orquestrador e podman,22.4
+todomvc,selenoid-original-religada,selenoid-upstream.service,orquestrador e podman,15.7
+todomvc,selenoid-original-religada,chromedriver,"tela, VNC e serviços da imagem",12.2
+todomvc,selenoid-original-religada,podman.service,orquestrador e podman,11.8
+todomvc,selenoid-original-religada,devtools,"tela, VNC e serviços da imagem",8.1
+todomvc,selenoid-original-religada,fluxbox,"tela, VNC e serviços da imagem",7.3
+todomvc,selenoid-original-religada,fileserver,"tela, VNC e serviços da imagem",7.0
+todomvc,selenoid-original-religada,xseld,"tela, VNC e serviços da imagem",6.9
+todomvc,selenoid-original-religada,pulseaudio,"tela, VNC e serviços da imagem",6.7
+todomvc,selenoid-original-religada,chrome_crashpad,navegador: utilitários e zygote,2.2
+todomvc,selenoid-original-religada,entrypoint.sh,"tela, VNC e serviços da imagem",1.5
+todomvc,selenoid-original-religada,conmon,orquestrador e podman,0.6
+todomvc,selenoid-original-religada,cat,"tela, VNC e serviços da imagem",0.4
+todomvc,selenoid-original-religada,xvfb-run,"tela, VNC e serviços da imagem",0.3

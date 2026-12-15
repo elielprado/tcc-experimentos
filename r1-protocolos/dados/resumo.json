@@ -1,0 +1,217 @@
+{
+ "2026-10-20": {
+  "selenoid-ng": {
+   "selenium": {
+    "passa": true,
+    "caminhos": [
+     "WebDriver em /wd/hub, browserVersion 151.0"
+    ],
+    "falhas": [
+     {
+      "caminho": "WebDriver sem browserVersion (versão padrão da grade)",
+      "erro": "InvalidArgumentException: Message: versão chrome/cdp-gpu tem protocol \"cdp\"; /wd/hub/session exige \"webdriver\"\n"
+     }
+    ]
+   },
+   "playwright": {
+    "passa": true,
+    "caminhos": [
+     "connect() em /playwright?browser=chromium-pw",
+     "sessão por HTTP em /cdp/session + connect_over_cdp em /devtools/{sid}/browser"
+    ],
+    "falhas": []
+   },
+   "puppeteer": {
+    "passa": true,
+    "caminhos": [
+     "sessão por HTTP em /cdp/session + connect em /devtools/{sid}/browser"
+    ],
+    "falhas": []
+   }
+  },
+  "selenoid-original": {
+   "selenium": {
+    "passa": true,
+    "caminhos": [
+     "WebDriver em /wd/hub, browserVersion 128.0",
+     "WebDriver sem browserVersion (versão padrão da grade)"
+    ],
+    "falhas": []
+   },
+   "playwright": {
+    "passa": true,
+    "caminhos": [
+     "sessão por HTTP em /wd/hub/session + connect_over_cdp em /devtools/{sid}"
+    ],
+    "falhas": []
+   },
+   "puppeteer": {
+    "passa": true,
+    "caminhos": [
+     "sessão por HTTP em /wd/hub/session + connect em /devtools/{sid}"
+    ],
+    "falhas": []
+   }
+  },
+  "selenium-grid-4-dynamic 4.49.0": {
+   "selenium": {
+    "passa": true,
+    "caminhos": [
+     "WebDriver em /"
+    ],
+    "falhas": []
+   },
+   "playwright": {
+    "passa": true,
+    "caminhos": [
+     "sessão por HTTP + connect_over_cdp no caminho de se:cdp pedido ao hub"
+    ],
+    "falhas": [
+     {
+      "caminho": "launch() com SELENIUM_REMOTE_URL",
+      "erro": "TimeoutError: BrowserType.launch: Timeout 90000ms exceeded.\nCall log:\n  - <selenium> connecting to http://<lan-39ec>:4444/\n  - <selenium> connected to sessionId=7c27fdb0b6e224cad10bcf1d451dd5e7\n  - <selenium> using selenium v4\n  - <selenium> retrieved endpoint ws://10.89.0.3:4444/session/7c27fdb0b6e224cad10bcf1d451dd5e7/se/cdp for sessionId=7c27fdb0b6e224cad10bcf1d451dd5e7\n  - <ws connecting> ws://10.89.0.3"
+     },
+     {
+      "caminho": "sessão por HTTP em /session + connect_over_cdp em se:cdp",
+      "erro": "TimeoutError: BrowserType.connect_over_cdp: Timeout 90000ms exceeded.\nCall log:\n  - <ws connecting> ws://10.89.0.3:4444/session/93649780b38f5c72a43608b5ede21542/se/cdp\n"
+     },
+     {
+      "caminho": "launch() com SELENIUM_REMOTE_URL",
+      "erro": "TimeoutError: BrowserType.launch: Timeout 90000ms exceeded.\nCall log:\n  - <selenium> connecting to http://<lan-39ec>:4444/\n  - <selenium> connected to sessionId=4e2de9355835e7ea777ceca371af7fe1\n  - <selenium> using selenium v4\n  - <selenium> retrieved endpoint ws://10.89.0.3:4444/session/4e2de9355835e7ea777ceca371af7fe1/se/cdp for sessionId=4e2de9355835e7ea777ceca371af7fe1\n  - <ws connecting> ws://10.89.0.3"
+     },
+     {
+      "caminho": "sessão por HTTP em /session + connect_over_cdp em se:cdp",
+      "erro": "TimeoutError: BrowserType.connect_over_cdp: Timeout 90000ms exceeded.\nCall log:\n  - <ws connecting> ws://10.89.0.3:4444/session/1dbc505db22ab1fa606e673a1b3b364a/se/cdp\n"
+     }
+    ]
+   },
+   "puppeteer": {
+    "passa": true,
+    "caminhos": [
+     "sessão por HTTP + connect no caminho de se:cdp pedido ao hub"
+    ],
+    "falhas": [
+     {
+      "caminho": "sessão por HTTP em /session + connect em se:cdp",
+      "erro": "RuntimeError: [object Object]"
+     },
+     {
+      "caminho": "sessão por HTTP em /session + connect em se:cdp",
+      "erro": "RuntimeError: {}"
+     }
+    ]
+   }
+  },
+  "selenium-grid-4-classic 4.49.0": {
+   "selenium": {
+    "passa": true,
+    "caminhos": [
+     "WebDriver em /"
+    ],
+    "falhas": []
+   },
+   "playwright": {
+    "passa": true,
+    "caminhos": [
+     "sessão por HTTP + connect_over_cdp no caminho de se:cdp pedido ao hub"
+    ],
+    "falhas": [
+     {
+      "caminho": "launch() com SELENIUM_REMOTE_URL",
+      "erro": "TimeoutError: BrowserType.launch: Timeout 90000ms exceeded.\nCall log:\n  - <selenium> connecting to http://<lan-39ec>:4444/\n  - <selenium> connected to sessionId=20c6acb1298540802aa9ef1ba4db6107\n  - <selenium> using selenium v4\n  - <selenium> retrieved endpoint ws://10.89.0.48:4444/session/20c6acb1298540802aa9ef1ba4db6107/se/cdp for sessionId=20c6acb1298540802aa9ef1ba4db6107\n  - <ws connecting> ws://10.89.0."
+     },
+     {
+      "caminho": "sessão por HTTP em /session + connect_over_cdp em se:cdp",
+      "erro": "TimeoutError: BrowserType.connect_over_cdp: Timeout 90000ms exceeded.\nCall log:\n  - <ws connecting> ws://10.89.0.48:4444/session/ce9c989ad1860c3c09df0c97aa3abdf9/se/cdp\n"
+     }
+    ]
+   },
+   "puppeteer": {
+    "passa": true,
+    "caminhos": [
+     "sessão por HTTP + connect no caminho de se:cdp pedido ao hub"
+    ],
+    "falhas": [
+     {
+      "caminho": "sessão por HTTP em /session + connect em se:cdp",
+      "erro": "RuntimeError: {} (endpoint ws://10.89.0.48:4444/session/9224407f25d1371b1f669bbd8d6f1ce3/se/cdp)"
+     }
+    ]
+   }
+  },
+  "selenium-grid-4-classic 4.51.0": {
+   "selenium": {
+    "passa": true,
+    "caminhos": [
+     "WebDriver em /"
+    ],
+    "falhas": []
+   },
+   "playwright": {
+    "passa": true,
+    "caminhos": [
+     "sessão por HTTP + connect_over_cdp no caminho de se:cdp pedido ao hub"
+    ],
+    "falhas": [
+     {
+      "caminho": "launch() com SELENIUM_REMOTE_URL",
+      "erro": "TimeoutError: BrowserType.launch: Timeout 90000ms exceeded.\nCall log:\n  - <selenium> connecting to http://<lan-39ec>:4444/\n  - <selenium> connected to sessionId=7cab11d9df9d5e59e5e3557638dba156\n  - <selenium> using selenium v4\n  - <selenium> retrieved endpoint ws://10.89.0.51:4444/session/7cab11d9df9d5e59e5e3557638dba156/se/cdp for sessionId=7cab11d9df9d5e59e5e3557638dba156\n  - <ws connecting> ws://10.89.0."
+     },
+     {
+      "caminho": "sessão por HTTP em /session + connect_over_cdp em se:cdp",
+      "erro": "TimeoutError: BrowserType.connect_over_cdp: Timeout 90000ms exceeded.\nCall log:\n  - <ws connecting> ws://10.89.0.51:4444/session/bb1381b09501cd9ca47b96b0bfb7c85e/se/cdp\n"
+     }
+    ]
+   },
+   "puppeteer": {
+    "passa": true,
+    "caminhos": [
+     "sessão por HTTP + connect no caminho de se:cdp pedido ao hub"
+    ],
+    "falhas": [
+     {
+      "caminho": "sessão por HTTP em /session + connect em se:cdp",
+      "erro": "RuntimeError: {} (endpoint ws://10.89.0.51:4444/session/4aa4c5878d974d2b88c81cde165c58d7/se/cdp)"
+     }
+    ]
+   }
+  },
+  "selenium-grid-4-dynamic 4.51.0": {
+   "selenium": {
+    "passa": true,
+    "caminhos": [
+     "WebDriver em /"
+    ],
+    "falhas": []
+   },
+   "playwright": {
+    "passa": true,
+    "caminhos": [
+     "sessão por HTTP + connect_over_cdp no caminho de se:cdp pedido ao hub"
+    ],
+    "falhas": [
+     {
+      "caminho": "launch() com SELENIUM_REMOTE_URL",
+      "erro": "TimeoutError: BrowserType.launch: Timeout 90000ms exceeded.\nCall log:\n  - <selenium> connecting to http://<lan-39ec>:4444/\n  - <selenium> connected to sessionId=35819aa3801e1cfef1fbff21c77470f4\n  - <selenium> using selenium v4\n  - <selenium> retrieved endpoint ws://10.89.0.53:4444/session/35819aa3801e1cfef1fbff21c77470f4/se/cdp for sessionId=35819aa3801e1cfef1fbff21c77470f4\n  - <ws connecting> ws://10.89.0."
+     },
+     {
+      "caminho": "sessão por HTTP em /session + connect_over_cdp em se:cdp",
+      "erro": "TimeoutError: BrowserType.connect_over_cdp: Timeout 90000ms exceeded.\nCall log:\n  - <ws connecting> ws://10.89.0.53:4444/session/a6dfda6a285183df6ad67778fbab1161/se/cdp\n"
+     }
+    ]
+   },
+   "puppeteer": {
+    "passa": true,
+    "caminhos": [
+     "sessão por HTTP + connect no caminho de se:cdp pedido ao hub"
+    ],
+    "falhas": [
+     {
+      "caminho": "sessão por HTTP em /session + connect em se:cdp",
+      "erro": "RuntimeError: {} (endpoint ws://10.89.0.53:4444/session/2c5d287299ba867dd5a86246e8e6372c/se/cdp)"
+     }
+    ]
+   }
+  }
+ }
+}

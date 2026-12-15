@@ -1,0 +1,9 @@
+grade,rep,falhou,registro_incompleto,limite,n_ok,n_sustentado,n_falha,causa,detalhe,memtotal_mib,nproc
+selenoid-ng,1,False,,16,12,12,13,abertura,"WebDriverException: Message: New session attempts retry count exceeded
+",3854,4
+selenoid-ng,2,False,,16,12,11,13,abertura,"WebDriverException: Message: New session attempts retry count exceeded
+",3854,4
+selenoid-ng,3,False,,16,12,11,13,abertura,"WebDriverException: Message: New session attempts retry count exceeded
+",3854,4
+selenoid-ng-e68c68d,1,False,,16,8,8,9,abertura,"WebDriverException: Message: New session attempts retry count exceeded
+",3854,4

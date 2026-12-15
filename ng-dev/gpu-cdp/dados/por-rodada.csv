@@ -1,0 +1,49 @@
+celula,n,n_abertas,rep,falhou,amostras_janela,mem_cgroup_mib,mem_pss_mib,mem_vm_mib,cpu_cgroup_nucleos,cpu_vm_nucleos,vram_mib,vram_max_mib,vram_total_mib,gpu_uso_pct,qps_mediana,qps_min,renderizadores
+ng-cdp,0,0,1,False,30,21.9,28.8,499.0,0.0002,0.0376,0,0,nan,0,nan,nan,
+ng-cdp,0,0,2,False,30,22.6,29.5,512.7,0.0002,0.0371,0,0,nan,0,nan,nan,
+ng-cdp,0,0,3,False,30,22.2,29.2,514.9,0.0002,0.0366,0,0,nan,0,nan,nan,
+ng-cdp,0,0,4,False,30,22.1,27.3,528.4,0.0001,0.0359,0,0,nan,0,nan,nan,
+ng-cdp,1,1,1,False,30,516.3,851.9,1079.0,2.9243,2.9922,0,0,nan,0,37.87,37.87,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,1,1,2,False,30,494.9,787.6,996.1,2.9196,2.9875,0,0,nan,0,37.54,37.54,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,1,1,3,False,30,518.7,854.6,1014.6,2.9197,2.9841,0,0,nan,0,37.64,37.64,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,1,1,4,False,30,490.3,781.9,999.7,2.9242,2.9861,0,0,nan,0,37.84,37.84,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,2,2,1,False,30,932.5,1225.7,1498.9,3.5067,3.5996,0,0,nan,0,21.34,21.30,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,2,2,2,False,30,930.6,1214.1,1420.9,3.4978,3.5978,0,0,nan,0,21.55,21.48,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,2,2,3,False,30,945.5,1271.7,1440.6,3.4975,3.5883,0,0,nan,0,22.00,21.52,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,2,2,4,False,30,929.2,1211.8,1432.2,3.4991,3.5934,0,0,nan,0,22.18,22.01,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,3,3,1,False,30,1368.7,1646.9,1867.3,3.6466,3.8512,0,0,nan,0,14.84,14.63,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,3,3,2,False,30,1384.4,1655.8,1889.0,3.6504,3.8447,0,0,nan,0,14.74,14.63,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,3,3,3,False,30,1365.2,1633.9,1863.7,3.6548,3.8412,0,0,nan,0,14.59,14.14,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,3,3,4,False,30,1357.9,1632.2,1868.5,3.6615,3.8469,0,0,nan,0,14.96,14.83,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,4,4,1,False,30,1798.5,2056.9,2372.7,3.7148,3.9270,0,0,nan,0,10.97,10.93,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,4,4,2,False,30,1746.1,1999.1,2248.6,3.6945,3.9317,0,0,nan,0,10.99,10.93,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,4,4,3,False,30,1787.4,2042.9,2280.1,3.6965,3.9288,0,0,nan,0,11.08,10.84,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,4,3,4,True,30,1373.9,1639.3,1885.1,3.6688,3.8442,0,0,nan,0,14.84,14.83,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,5,5,1,False,30,2144.1,2394.2,2634.1,3.6845,3.9576,0,0,nan,0,8.59,8.53,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,5,5,2,False,30,2158.0,2428.5,2697.2,3.6819,3.9580,0,0,nan,0,8.78,8.56,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,5,4,3,True,30,1753.4,2005.5,2257.6,3.6831,3.9211,0,0,nan,0,10.54,10.24,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp,5,5,4,False,30,2110.1,2356.8,2636.6,3.6845,3.9570,0,0,nan,0,8.80,8.43,"ANGLE (Mesa, llvmpipe (LLVM 19.1.7 128 bits), OpenGL 4.5)"
+ng-cdp-gpu,0,0,1,False,30,22.5,29.4,499.0,0.0002,0.0360,0,0,1024,0,nan,nan,
+ng-cdp-gpu,0,0,2,False,30,22.1,29.1,570.2,0.0002,0.0364,0,0,1024,0,nan,nan,
+ng-cdp-gpu,0,0,3,False,30,22.6,28.1,519.5,0.0002,0.0372,0,0,1024,0,nan,nan,
+ng-cdp-gpu,0,0,4,False,30,22.6,28.2,610.7,0.0002,0.0357,0,0,1024,0,nan,nan,
+ng-cdp-gpu,1,1,1,False,30,544.2,922.6,1063.7,1.6501,1.7491,103,104,1024,18,59.70,59.70,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,1,1,2,False,30,522.2,854.3,1080.4,1.6791,1.7749,102,103,1024,32,59.64,59.64,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,1,1,3,False,30,549.4,920.6,1116.8,1.6774,1.7722,103,105,1024,22,59.68,59.68,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,1,1,4,False,30,534.8,868.8,1070.6,1.6701,1.7818,102,103,1024,32,59.77,59.77,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,2,2,1,False,30,1023.3,1374.7,1636.5,3.0867,3.2231,179,215,1024,36,57.51,57.26,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,2,2,2,False,30,1022.9,1370.5,1645.9,3.0853,3.2192,179,203,1024,37,57.81,57.79,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,2,2,3,False,30,1038.1,1423.6,1637.0,3.0815,3.2122,180,207,1024,37,58.02,57.71,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,2,2,4,False,30,1004.1,1359.4,1584.2,3.0929,3.2363,180,210,1024,36,57.27,57.25,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,3,3,1,False,30,1484.4,1847.2,2119.1,3.6606,3.9135,269,288,1024,42,43.08,42.10,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,3,3,2,False,30,1504.6,1865.9,2115.3,3.6641,3.9031,269,291,1024,43,43.51,43.29,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,3,3,3,False,30,1480.3,1842.4,2114.7,3.6589,3.9105,269,296,1024,42,43.55,41.85,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,3,3,4,False,30,1497.0,1853.3,2105.0,3.6830,3.9131,269,283,1024,43,43.78,42.88,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,4,4,1,False,30,1951.3,2326.8,2612.3,3.6999,3.9724,356,372,1024,42,31.96,31.23,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,4,4,2,False,30,1929.0,2300.6,2580.0,3.7084,3.9793,359,381,1024,42,32.12,31.66,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,4,4,3,False,30,1974.2,2337.3,2686.0,3.6881,3.9732,359,369,1024,40,31.81,30.97,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,4,4,4,False,30,1969.1,2327.7,2600.0,3.7118,3.9775,359,370,1024,41,32.20,31.75,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,5,5,1,False,30,2441.9,2813.4,3082.5,3.6483,3.9888,441,454,1024,40,25.30,23.35,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,5,5,2,False,30,2445.2,2861.2,3094.4,3.6491,3.9847,445,458,1024,38,24.88,24.06,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,5,5,3,False,30,2416.4,2796.5,3068.6,3.6569,3.9880,445,469,1024,40,25.06,23.25,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"
+ng-cdp-gpu,5,5,4,False,30,2413.8,2791.9,3072.6,3.6671,3.9837,440,455,1024,40,25.72,24.69,"ANGLE (NVIDIA Corporation, <placa-de-video>/PCI/SSE2, OpenGL 4.5.0)"

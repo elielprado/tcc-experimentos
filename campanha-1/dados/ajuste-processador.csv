@@ -1,0 +1,25 @@
+grade,carga,metodo,c0_nucleos,c0_nucleos_ic95,c_nucleos_por_sessao,c_nucleos_por_sessao_ic95,r2,pontos
+selenium-grid-4-classic 4.51.0,motionmark,cgroup,0.048,0.024,0.487,0.008,0.998,30
+selenium-grid-4-classic 4.51.0,motionmark,vm,0.099,0.037,0.519,0.012,0.996,30
+selenium-grid-4-classic 4.51.0,speedometer,cgroup,1.022,0.519,0.610,0.171,0.655,30
+selenium-grid-4-classic 4.51.0,speedometer,vm,0.928,0.439,0.759,0.145,0.804,30
+selenium-grid-4-classic 4.51.0,todomvc,cgroup,-0.005,0.015,0.194,0.005,0.996,30
+selenium-grid-4-classic 4.51.0,todomvc,vm,0.029,0.016,0.246,0.005,0.997,30
+selenium-grid-4-dynamic 4.51.0,motionmark,cgroup,-0.019,0.021,0.576,0.007,0.999,30
+selenium-grid-4-dynamic 4.51.0,motionmark,vm,0.001,0.036,0.626,0.012,0.998,30
+selenium-grid-4-dynamic 4.51.0,speedometer,cgroup,0.797,0.554,0.720,0.234,0.648,24
+selenium-grid-4-dynamic 4.51.0,speedometer,vm,0.606,0.396,1.021,0.167,0.879,24
+selenium-grid-4-dynamic 4.51.0,todomvc,cgroup,0.002,0.011,0.219,0.003,0.998,30
+selenium-grid-4-dynamic 4.51.0,todomvc,vm,0.032,0.020,0.263,0.007,0.996,30
+selenoid-ng,motionmark,cgroup,0.015,0.014,0.522,0.005,1.000,28
+selenoid-ng,motionmark,vm,0.051,0.022,0.550,0.007,0.999,28
+selenoid-ng,speedometer,cgroup,0.885,0.537,0.690,0.191,0.697,26
+selenoid-ng,speedometer,vm,0.794,0.445,0.826,0.159,0.828,26
+selenoid-ng,todomvc,cgroup,-0.012,0.010,0.167,0.003,0.997,30
+selenoid-ng,todomvc,vm,0.012,0.012,0.211,0.004,0.998,30
+selenoid-original,motionmark,cgroup,-0.030,0.016,0.463,0.005,0.999,30
+selenoid-original,motionmark,vm,-0.013,0.016,0.477,0.005,0.999,30
+selenoid-original,speedometer,cgroup,0.644,0.405,0.815,0.149,0.835,27
+selenoid-original,speedometer,vm,0.614,0.354,0.874,0.130,0.884,27
+selenoid-original,todomvc,cgroup,-0.001,0.002,0.076,0.001,0.999,30
+selenoid-original,todomvc,vm,0.016,0.004,0.090,0.001,0.998,30

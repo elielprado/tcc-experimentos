@@ -1,0 +1,25 @@
+data,protocolo,grade,rep,inicio_rapido,n_ok,n_falha,causa,detalhe,parada,n_max_abertas,n_ritmo,abertas_no_ritmo,piloto,previsto_cpu,previsto_mem,valida,roubado_max_degrau
+2026-11-04,limite,selenoid-ng,1,,86,87,abertura,WebDriverException: Message: New session attempts retry count exceeded,,,82,82,False,75.8,206.0,True,0.0006
+2026-11-04,limite,selenoid-original,1,,195,196,abertura,SessionNotCreatedException: Message: start container: Error response from daemon: crun: cr,aberturas_seguidas,195,135,135,False,177.6,247.7,True,0.00121
+2026-11-04,limite-rapido,selenoid-ng,1,70,88,89,abertura,WebDriverException: Message: New session attempts retry count exceeded,aberturas_seguidas,88,81,81,True,75.8,206.0,True,0.00062
+2026-11-04,limite-rapido,selenoid-ng-16cpus,1,100,127,,,,atraso,127,106,106,True,75.8,206.0,True,0.00128
+2026-11-05,limite,selenium-grid-4-classic,1,,42,43,abertura,SessionNotCreatedException: Message: Could not start a new session. Could not start a new ,aberturas_seguidas,42,45,42,True,64.9,262.7,True,0.00333
+2026-11-05,limite-rapido,selenium-grid-4-classic,1,50,0,,,,,0,,,True,64.9,262.7,False,
+2026-11-05,limite-rapido,selenium-grid-4-dynamic,1,40,83,84,abertura,"ReadTimeoutError: HTTPConnectionPool(host='<lan-39ec>', port=4444): Read timed out. (r",atraso,84,81,81,True,60.7,124.9,True,0.01006
+2026-11-05,limite-rapido,selenoid-ng-16cpus-sem-sandbox,1,100,130,,,,atraso,130,112,112,True,75.8,206.0,True,0.00134
+2026-11-07,limite,selenoid-ng,2,,84,85,abertura,WebDriverException: Message: New session attempts retry count exceeded,aberturas_seguidas,84,79,79,False,75.8,206.0,True,0.00058
+2026-11-07,limite,selenoid-ng,3,,82,83,abertura,WebDriverException: Message: New session attempts retry count exceeded,aberturas_seguidas,85,79,79,False,75.8,206.0,True,0.00059
+2026-11-07,limite,selenoid-ng-16cpus,1,,125,,,,atraso,125,106,106,False,75.8,206.0,True,0.00133
+2026-11-07,limite,selenoid-ng-16cpus-sem-sandbox,1,,127,,,,atraso,127,109,109,False,75.8,206.0,True,0.0013
+2026-11-07,limite,selenoid-ng-16cpus-vnc,1,,127,,,,atraso,127,107,107,False,,,False,
+2026-11-07,limite,selenoid-ng-16cpus-vnc,2,,123,,,,atraso,123,105,105,False,75.8,206.0,True,0.00109
+2026-11-07,limite,selenoid-ng-vnc,1,,87,88,abertura,WebDriverException: Message: New session attempts retry count exceeded,aberturas_seguidas,87,82,82,False,75.8,206.0,True,0.00056
+2026-11-07,limite,selenoid-ng-vnc,2,,84,85,abertura,WebDriverException: Message: New session attempts retry count exceeded,aberturas_seguidas,85,79,79,False,75.8,206.0,True,0.00049
+2026-11-08,limite,selenium-grid-4-classic,1,,42,43,abertura,SessionNotCreatedException: Message: Could not start a new session. Could not start a new ,aberturas_seguidas,42,45,42,False,64.9,262.7,True,0.00394
+2026-11-08,limite,selenium-grid-4-classic-sem-vnc,1,,43,44,abertura,SessionNotCreatedException: Message: Could not start a new session. Could not start a new ,aberturas_seguidas,43,46,43,False,64.9,262.7,True,0.00283
+2026-11-08,limite,selenium-grid-4-dynamic-sem-vnc,1,,88,89,abertura,"ReadTimeoutError: HTTPConnectionPool(host='<lan-39ec>', port=4444): Read timed out. (r",atraso,90,86,86,False,60.7,124.9,True,0.00993
+2026-11-08,limite,selenoid-ng-16cpus-imagem-original-sem-coletor,1,,150,,,,atraso,150,128,128,False,75.8,206.0,True,0.0012
+2026-11-08,limite,selenoid-original,2,,157,,,,atraso,157,134,134,False,177.6,247.7,True,0.00115
+2026-11-08,limite,selenoid-original-vnc,1,,151,,,,atraso,151,127,127,False,177.6,247.7,True,0.00113
+2026-11-09,limite,selenium-grid-4-dynamic,1,,85,86,abertura,"ReadTimeoutError: HTTPConnectionPool(host='<lan-39ec>', port=4444): Read timed out. (r",aberturas_seguidas,85,82,82,False,60.7,124.9,True,0.00942
+2026-11-09,limite,selenoid-ng-16cpus-imagem-original-sem-coletor,2,,149,,,,atraso,149,127,127,False,75.8,206.0,True,0.00133

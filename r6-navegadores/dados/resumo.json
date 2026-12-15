@@ -1,0 +1,326 @@
+{
+ "2026-10-20": {
+  "grades": {
+   "selenoid-ng": {
+    "vm": 810,
+    "orquestrador": "Git Revision: e68c68d | UTC Build Time: 2026-10-14T04:03:38Z | fde773aacd09e556848c1ec6b368dbb3bca86757415fe2dfdb100a26abc2e967  <home>/grid/ng",
+    "imagens": [
+     {
+      "imagem": "localhost/selenoid-ng/chrome:dev",
+      "criada": "2026-10-14",
+      "navegador": "Google Chrome 155.0.8059.79",
+      "driver": "ChromeDriver 155.0.8059.79",
+      "base": "Debian GNU/Linux 13 (trixie)"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/chrome:gpu",
+      "criada": "2026-10-14",
+      "navegador": "Google Chrome 155.0.8059.79",
+      "driver": "ChromeDriver 155.0.8059.79",
+      "base": "Debian GNU/Linux 13 (trixie)"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/chromium:dev",
+      "criada": "2026-10-14",
+      "navegador": "Chromium 155.0.8059.39",
+      "driver": "ChromeDriver 155.0.8059.39",
+      "base": "Debian GNU/Linux 13 (trixie)"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/firefox:dev",
+      "criada": "2026-10-14",
+      "navegador": "Mozilla Firefox 153.4.0esr",
+      "driver": "geckodriver 0.37.1",
+      "base": "Debian GNU/Linux 13 (trixie)"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/playwright-chromium:dev",
+      "criada": "2026-10-14",
+      "navegador": "Playwright 1.62.0",
+      "driver": "chromium 1234, firefox 1538, webkit 2336",
+      "base": "Ubuntu 24.04.4 LTS"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/playwright-firefox:dev",
+      "criada": "2026-10-14",
+      "navegador": "Playwright 1.62.0",
+      "driver": "chromium 1234, firefox 1538, webkit 2336",
+      "base": "Ubuntu 24.04.4 LTS"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/playwright-webkit:dev",
+      "criada": "2026-10-14",
+      "navegador": "Playwright 1.62.0",
+      "driver": "chromium 1234, firefox 1538, webkit 2336",
+      "base": "Ubuntu 24.04.4 LTS"
+     }
+    ]
+   },
+   "selenoid-original": {
+    "vm": 820,
+    "orquestrador": "Git Revision: 1.11.3 | UTC Build Time: 2024-05-25_12:34:40PM | c80fd589cb8d1f3503582cda6d84cc9bcdac7837bac1d8f808bc7d8726921c55  <home>/selenoid/selenoid",
+    "imagens": [
+     {
+      "imagem": "docker.io/selenoid/vnc_chrome:128.0",
+      "criada": "2024-09-11",
+      "navegador": "Google Chrome 128.0.6613.137",
+      "driver": "ChromeDriver 128.0.6613.18",
+      "base": "Ubuntu 22.04.3 LTS"
+     },
+     {
+      "imagem": "docker.io/selenoid/vnc_firefox:125.0",
+      "criada": "2024-04-24",
+      "navegador": "Mozilla Firefox 125.0.2",
+      "driver": "geckodriver 0.34.0",
+      "base": "Ubuntu 22.04.3 LTS"
+     }
+    ]
+   },
+   "selenium-grid-4": {
+    "vm": 830,
+    "orquestrador": "inválido (saída sem versão: 'Selenium Server commands\\n\\nA list of all the commands availab')",
+    "imagens": [
+     {
+      "imagem": "docker.io/selenium/node-chrome:4.49.0-20260909",
+      "criada": "2026-09-16",
+      "navegador": "Google Chrome 153.0.8010.47",
+      "driver": "ChromeDriver 153.0.8010.47",
+      "base": "Ubuntu 24.04.5 LTS"
+     },
+     {
+      "imagem": "docker.io/selenium/standalone-chrome:4.49.0-20260909",
+      "criada": "2026-09-16",
+      "navegador": "Google Chrome 153.0.8010.47",
+      "driver": "ChromeDriver 153.0.8010.47",
+      "base": "Ubuntu 24.04.5 LTS"
+     }
+    ]
+   }
+  },
+  "atual": {
+   "Chrome estável (Linux)": "155.0.8059.84",
+   "Firefox": "158.0.1",
+   "Firefox ESR": "153.5.1esr",
+   "Playwright (npm)": "1.64.1",
+   "Selenium": "selenium-4.51.0 (2026-10-09)",
+   "Selenoid (Aerokube)": "1.11.3 (2024-05-25); repositório arquivado: True, último push 2024-12-17",
+   "selenoid/vnc_chrome (Docker Hub)": "128.0 (2024-09-11), 127.0 (2024-08-06), 126.0 (2024-07-12)"
+  }
+ },
+ "2026-10-20T1418": {
+  "grades": {
+   "selenoid-ng": {
+    "vm": 810,
+    "orquestrador": "Git Revision: e68c68d | UTC Build Time: 2026-10-14T04:03:38Z | fde773aacd09e556848c1ec6b368dbb3bca86757415fe2dfdb100a26abc2e967  <home>/grid/ng",
+    "imagens": [
+     {
+      "imagem": "localhost/selenoid-ng/chrome:dev",
+      "criada": "2026-10-14",
+      "navegador": "Google Chrome 155.0.8059.79",
+      "driver": "ChromeDriver 155.0.8059.79",
+      "base": "Debian GNU/Linux 13 (trixie)"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/chrome:gpu",
+      "criada": "2026-10-14",
+      "navegador": "Google Chrome 155.0.8059.79",
+      "driver": "ChromeDriver 155.0.8059.79",
+      "base": "Debian GNU/Linux 13 (trixie)"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/chromium:dev",
+      "criada": "2026-10-14",
+      "navegador": "Chromium 155.0.8059.39",
+      "driver": "ChromeDriver 155.0.8059.39",
+      "base": "Debian GNU/Linux 13 (trixie)"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/firefox:dev",
+      "criada": "2026-10-14",
+      "navegador": "Mozilla Firefox 153.4.0esr",
+      "driver": "geckodriver 0.37.1",
+      "base": "Debian GNU/Linux 13 (trixie)"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/playwright-chromium:dev",
+      "criada": "2026-10-14",
+      "navegador": "Playwright 1.62.0",
+      "driver": "chromium 1234, firefox 1538, webkit 2336",
+      "base": "Ubuntu 24.04.4 LTS"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/playwright-firefox:dev",
+      "criada": "2026-10-14",
+      "navegador": "Playwright 1.62.0",
+      "driver": "chromium 1234, firefox 1538, webkit 2336",
+      "base": "Ubuntu 24.04.4 LTS"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/playwright-webkit:dev",
+      "criada": "2026-10-14",
+      "navegador": "Playwright 1.62.0",
+      "driver": "chromium 1234, firefox 1538, webkit 2336",
+      "base": "Ubuntu 24.04.4 LTS"
+     }
+    ]
+   },
+   "selenoid-original": {
+    "vm": 820,
+    "orquestrador": "Git Revision: 1.11.3 | UTC Build Time: 2024-05-25_12:34:40PM | c80fd589cb8d1f3503582cda6d84cc9bcdac7837bac1d8f808bc7d8726921c55  <home>/selenoid/selenoid",
+    "imagens": [
+     {
+      "imagem": "docker.io/selenoid/vnc_chrome:128.0",
+      "criada": "2024-09-11",
+      "navegador": "Google Chrome 128.0.6613.137",
+      "driver": "ChromeDriver 128.0.6613.18",
+      "base": "Ubuntu 22.04.3 LTS"
+     },
+     {
+      "imagem": "docker.io/selenoid/vnc_firefox:125.0",
+      "criada": "2024-04-24",
+      "navegador": "Mozilla Firefox 125.0.2",
+      "driver": "geckodriver 0.34.0",
+      "base": "Ubuntu 22.04.3 LTS"
+     }
+    ]
+   },
+   "selenium-grid-4": {
+    "vm": 830,
+    "orquestrador": "Selenium Grid, 1 nó(s) registrado(s), versão 4.49.0 (revision bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720)",
+    "imagens": [
+     {
+      "imagem": "docker.io/selenium/node-chrome:4.49.0-20260909",
+      "criada": "2026-09-16",
+      "navegador": "Google Chrome 153.0.8010.47",
+      "driver": "ChromeDriver 153.0.8010.47",
+      "base": "Ubuntu 24.04.5 LTS"
+     },
+     {
+      "imagem": "docker.io/selenium/standalone-chrome:4.49.0-20260909",
+      "criada": "2026-09-16",
+      "navegador": "Google Chrome 153.0.8010.47",
+      "driver": "ChromeDriver 153.0.8010.47",
+      "base": "Ubuntu 24.04.5 LTS"
+     }
+    ]
+   }
+  },
+  "atual": {
+   "Chrome estável (Linux)": "155.0.8059.84",
+   "Firefox": "158.0.1",
+   "Firefox ESR": "153.5.1esr",
+   "Playwright (npm)": "1.64.1",
+   "Selenium": "selenium-4.51.0 (2026-10-09)",
+   "Selenoid (Aerokube)": "1.11.3 (2024-05-25); repositório arquivado: True, último push 2024-12-17",
+   "selenoid/vnc_chrome (Docker Hub)": "128.0 (2024-09-11), 127.0 (2024-08-06), 126.0 (2024-07-12)"
+  }
+ },
+ "2026-10-20T1833": {
+  "grades": {
+   "selenoid-ng": {
+    "vm": 810,
+    "orquestrador": "Git Revision: e68c68d | UTC Build Time: 2026-10-14T04:03:38Z | fde773aacd09e556848c1ec6b368dbb3bca86757415fe2dfdb100a26abc2e967  <home>/grid/ng",
+    "imagens": [
+     {
+      "imagem": "localhost/selenoid-ng/chrome:dev",
+      "criada": "2026-10-14",
+      "navegador": "Google Chrome 155.0.8059.79",
+      "driver": "ChromeDriver 155.0.8059.79",
+      "base": "Debian GNU/Linux 13 (trixie)"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/chrome:gpu",
+      "criada": "2026-10-14",
+      "navegador": "Google Chrome 155.0.8059.79",
+      "driver": "ChromeDriver 155.0.8059.79",
+      "base": "Debian GNU/Linux 13 (trixie)"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/chromium:dev",
+      "criada": "2026-10-14",
+      "navegador": "Chromium 155.0.8059.39",
+      "driver": "ChromeDriver 155.0.8059.39",
+      "base": "Debian GNU/Linux 13 (trixie)"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/firefox:dev",
+      "criada": "2026-10-14",
+      "navegador": "Mozilla Firefox 153.4.0esr",
+      "driver": "geckodriver 0.37.1",
+      "base": "Debian GNU/Linux 13 (trixie)"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/playwright-chromium:dev",
+      "criada": "2026-10-14",
+      "navegador": "Playwright 1.62.0",
+      "driver": "chromium 1234, firefox 1538, webkit 2336",
+      "base": "Ubuntu 24.04.4 LTS"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/playwright-firefox:dev",
+      "criada": "2026-10-14",
+      "navegador": "Playwright 1.62.0",
+      "driver": "chromium 1234, firefox 1538, webkit 2336",
+      "base": "Ubuntu 24.04.4 LTS"
+     },
+     {
+      "imagem": "localhost/selenoid-ng/playwright-webkit:dev",
+      "criada": "2026-10-14",
+      "navegador": "Playwright 1.62.0",
+      "driver": "chromium 1234, firefox 1538, webkit 2336",
+      "base": "Ubuntu 24.04.4 LTS"
+     }
+    ]
+   },
+   "selenoid-original": {
+    "vm": 820,
+    "orquestrador": "Git Revision: 1.11.3 | UTC Build Time: 2024-05-25_12:34:40PM | c80fd589cb8d1f3503582cda6d84cc9bcdac7837bac1d8f808bc7d8726921c55  <home>/selenoid/selenoid",
+    "imagens": [
+     {
+      "imagem": "docker.io/selenoid/vnc_chrome:128.0",
+      "criada": "2024-09-11",
+      "navegador": "Google Chrome 128.0.6613.137",
+      "driver": "ChromeDriver 128.0.6613.18",
+      "base": "Ubuntu 22.04.3 LTS"
+     },
+     {
+      "imagem": "docker.io/selenoid/vnc_firefox:125.0",
+      "criada": "2024-04-24",
+      "navegador": "Mozilla Firefox 125.0.2",
+      "driver": "geckodriver 0.34.0",
+      "base": "Ubuntu 22.04.3 LTS"
+     }
+    ]
+   },
+   "selenium-grid-4": {
+    "vm": 830,
+    "orquestrador": "Selenium Grid, 1 nó(s) registrado(s), versão 4.51.0 (revision 35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015)",
+    "imagens": [
+     {
+      "imagem": "docker.io/selenium/node-chrome:4.51.0-20261010",
+      "criada": "2026-10-14",
+      "navegador": "Google Chrome 155.0.8059.79",
+      "driver": "ChromeDriver 155.0.8059.79",
+      "base": "Ubuntu 24.04.5 LTS"
+     },
+     {
+      "imagem": "docker.io/selenium/standalone-chrome:4.51.0-20261010",
+      "criada": "2026-10-14",
+      "navegador": "Google Chrome 155.0.8059.79",
+      "driver": "ChromeDriver 155.0.8059.79",
+      "base": "Ubuntu 24.04.5 LTS"
+     }
+    ]
+   }
+  },
+  "atual": {
+   "Chrome estável (Linux)": "156.0.8078.47",
+   "Firefox": "158.0.1",
+   "Firefox ESR": "153.5.1esr",
+   "Playwright (npm)": "1.64.1",
+   "Selenium": "selenium-4.51.0 (2026-10-09)",
+   "Selenoid (Aerokube)": "1.11.3 (2024-05-25); repositório arquivado: True, último push 2024-12-17",
+   "selenoid/vnc_chrome (Docker Hub)": "128.0 (2024-09-11), 127.0 (2024-08-06), 126.0 (2024-07-12)"
+  }
+ }
+}

@@ -1,0 +1,7 @@
+data,grade,recurso,pontos,k_ate,a,b,r2,n_previsto_16vcpu_62_7gib
+2026-11-07,selenoid-ng-16cpus,processador,106,106,0.6210,0.14740,0.9984,104.3
+2026-11-07,selenoid-ng-16cpus,memoria,106,106,0.5505,0.45171,0.9999,137.7
+2026-11-04,selenoid-original,processador,135,135,0.0324,0.11980,0.9992,133.3
+2026-11-04,selenoid-original,memoria,135,135,0.6287,0.27634,0.9999,224.7
+2026-11-08,selenium-grid-4-dynamic-sem-vnc,processador,86,86,1.1587,0.16972,0.9993,87.4
+2026-11-08,selenium-grid-4-dynamic-sem-vnc,memoria,86,86,0.8709,0.60493,0.9997,102.3

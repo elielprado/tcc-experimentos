@@ -1,0 +1,8 @@
+rodada,servicos_b_falham,servicos_b_aplicaveis,infra_falham,infra_aplicaveis,hospedeiro_falham,hospedeiro_aplicaveis,total_falham,total_aplicaveis,rota_estado_expoe_b,rota_estado_http,lan,erros
+selenoid-original,21,21,0,0,4,12,25,33,True,200;sem conexão,—,0
+selenium-grid-4-classic,4,4,4,4,7,9,15,17,True,200,—,0
+selenium-grid-4-dynamic,4,4,4,5,7,9,15,18,True,200,—,0
+selenoid-ng-congelado,25,25,0,0,4,12,29,37,False,401;sem conexão,pede credencial (HTTP 401),0
+selenoid-ng-congelado-cdp-gpu,25,25,0,0,4,12,29,37,False,401;sem conexão,pede credencial (HTTP 401),0
+selenoid-ng-corrigido,0,25,0,0,0,12,0,37,False,sem conexão,pede credencial (HTTP 401),0
+selenoid-ng-corrigido-cdp-gpu,0,25,0,0,0,12,0,37,False,sem conexão,pede credencial (HTTP 401),0

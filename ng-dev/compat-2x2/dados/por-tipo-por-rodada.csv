@@ -1,0 +1,1630 @@
+celula,n,rep,falhou,tipo,familia,cpu_nucleos,pss_mib
+ng-imagem-aerokube,0,1,False,podman.service,orquestrador e podman,0.0000,0.0
+ng-imagem-aerokube,0,1,False,selenoid-grid.service,orquestrador e podman,0.0001,18.9
+ng-imagem-aerokube,0,1,False,selenoid-ui.service,orquestrador e podman,0.0000,9.1
+ng-imagem-aerokube,0,2,False,podman.service,orquestrador e podman,0.0000,0.0
+ng-imagem-aerokube,0,2,False,selenoid-grid.service,orquestrador e podman,0.0001,19.1
+ng-imagem-aerokube,0,2,False,selenoid-ui.service,orquestrador e podman,0.0001,9.1
+ng-imagem-aerokube,0,3,False,podman.service,orquestrador e podman,0.0000,0.0
+ng-imagem-aerokube,0,3,False,selenoid-grid.service,orquestrador e podman,0.0001,19.2
+ng-imagem-aerokube,0,3,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-aerokube,0,4,False,podman.service,orquestrador e podman,0.0000,0.0
+ng-imagem-aerokube,0,4,False,selenoid-grid.service,orquestrador e podman,0.0001,18.7
+ng-imagem-aerokube,0,4,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-aerokube,1,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0007,68.0
+ng-imagem-aerokube,1,1,False,cat,"tela, VNC e serviços da imagem",0.0000,0.3
+ng-imagem-aerokube,1,1,False,chrome,navegador: processo principal,0.0191,133.6
+ng-imagem-aerokube,1,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.3
+ng-imagem-aerokube,1,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0134,12.4
+ng-imagem-aerokube,1,1,False,conmon,orquestrador e podman,0.0000,1.1
+ng-imagem-aerokube,1,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,8.1
+ng-imagem-aerokube,1,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.5
+ng-imagem-aerokube,1,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,7.0
+ng-imagem-aerokube,1,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.4
+ng-imagem-aerokube,1,1,False,gpu-process,navegador: GPU,0.0071,44.0
+ng-imagem-aerokube,1,1,False,podman.service,orquestrador e podman,0.0054,69.1
+ng-imagem-aerokube,1,1,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,6.7
+ng-imagem-aerokube,1,1,False,renderer,navegador: renderizador,0.0333,87.2
+ng-imagem-aerokube,1,1,False,selenoid-grid.service,orquestrador e podman,0.0016,19.1
+ng-imagem-aerokube,1,1,False,selenoid-ui.service,orquestrador e podman,0.0000,9.1
+ng-imagem-aerokube,1,1,False,utility,navegador: utilitários e zygote,0.0000,44.8
+ng-imagem-aerokube,1,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,6.9
+ng-imagem-aerokube,1,1,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.3
+ng-imagem-aerokube,1,1,False,zygote,navegador: utilitários e zygote,0.0000,31.7
+ng-imagem-aerokube,1,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0009,67.6
+ng-imagem-aerokube,1,2,False,cat,"tela, VNC e serviços da imagem",0.0000,0.3
+ng-imagem-aerokube,1,2,False,chrome,navegador: processo principal,0.0205,134.3
+ng-imagem-aerokube,1,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.3
+ng-imagem-aerokube,1,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0140,12.7
+ng-imagem-aerokube,1,2,False,conmon,orquestrador e podman,0.0000,1.1
+ng-imagem-aerokube,1,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,8.1
+ng-imagem-aerokube,1,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.5
+ng-imagem-aerokube,1,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,7.0
+ng-imagem-aerokube,1,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.3
+ng-imagem-aerokube,1,2,False,gpu-process,navegador: GPU,0.0071,42.8
+ng-imagem-aerokube,1,2,False,podman.service,orquestrador e podman,0.0008,10.0
+ng-imagem-aerokube,1,2,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,6.9
+ng-imagem-aerokube,1,2,False,renderer,navegador: renderizador,0.0350,87.3
+ng-imagem-aerokube,1,2,False,selenoid-grid.service,orquestrador e podman,0.0015,18.4
+ng-imagem-aerokube,1,2,False,selenoid-ui.service,orquestrador e podman,0.0000,9.1
+ng-imagem-aerokube,1,2,False,utility,navegador: utilitários e zygote,0.0002,45.3
+ng-imagem-aerokube,1,2,False,xseld,"tela, VNC e serviços da imagem",0.0002,6.9
+ng-imagem-aerokube,1,2,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.3
+ng-imagem-aerokube,1,2,False,zygote,navegador: utilitários e zygote,0.0000,30.7
+ng-imagem-aerokube,1,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0007,67.9
+ng-imagem-aerokube,1,3,False,cat,"tela, VNC e serviços da imagem",0.0000,0.4
+ng-imagem-aerokube,1,3,False,chrome,navegador: processo principal,0.0193,134.1
+ng-imagem-aerokube,1,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.3
+ng-imagem-aerokube,1,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0133,12.2
+ng-imagem-aerokube,1,3,False,conmon,orquestrador e podman,0.0000,1.1
+ng-imagem-aerokube,1,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,8.1
+ng-imagem-aerokube,1,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.5
+ng-imagem-aerokube,1,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,7.0
+ng-imagem-aerokube,1,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.4
+ng-imagem-aerokube,1,3,False,gpu-process,navegador: GPU,0.0074,42.8
+ng-imagem-aerokube,1,3,False,podman.service,orquestrador e podman,0.0054,71.3
+ng-imagem-aerokube,1,3,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,6.9
+ng-imagem-aerokube,1,3,False,renderer,navegador: renderizador,0.0340,87.6
+ng-imagem-aerokube,1,3,False,selenoid-grid.service,orquestrador e podman,0.0016,19.2
+ng-imagem-aerokube,1,3,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-aerokube,1,3,False,utility,navegador: utilitários e zygote,0.0000,45.2
+ng-imagem-aerokube,1,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,6.9
+ng-imagem-aerokube,1,3,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.3
+ng-imagem-aerokube,1,3,False,zygote,navegador: utilitários e zygote,0.0000,30.8
+ng-imagem-aerokube,1,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0007,67.8
+ng-imagem-aerokube,1,4,False,cat,"tela, VNC e serviços da imagem",0.0000,0.4
+ng-imagem-aerokube,1,4,False,chrome,navegador: processo principal,0.0183,133.5
+ng-imagem-aerokube,1,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.3
+ng-imagem-aerokube,1,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0133,12.2
+ng-imagem-aerokube,1,4,False,conmon,orquestrador e podman,0.0000,1.1
+ng-imagem-aerokube,1,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,8.1
+ng-imagem-aerokube,1,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.6
+ng-imagem-aerokube,1,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,7.0
+ng-imagem-aerokube,1,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.4
+ng-imagem-aerokube,1,4,False,gpu-process,navegador: GPU,0.0069,42.2
+ng-imagem-aerokube,1,4,False,podman.service,orquestrador e podman,0.0007,10.0
+ng-imagem-aerokube,1,4,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,6.9
+ng-imagem-aerokube,1,4,False,renderer,navegador: renderizador,0.0340,85.8
+ng-imagem-aerokube,1,4,False,selenoid-grid.service,orquestrador e podman,0.0014,18.7
+ng-imagem-aerokube,1,4,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-aerokube,1,4,False,utility,navegador: utilitários e zygote,0.0000,45.8
+ng-imagem-aerokube,1,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,6.9
+ng-imagem-aerokube,1,4,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.3
+ng-imagem-aerokube,1,4,False,zygote,navegador: utilitários e zygote,0.0000,30.4
+ng-imagem-aerokube,2,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0017,112.4
+ng-imagem-aerokube,2,1,False,cat,"tela, VNC e serviços da imagem",0.0000,0.5
+ng-imagem-aerokube,2,1,False,chrome,navegador: processo principal,0.0548,186.3
+ng-imagem-aerokube,2,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.1
+ng-imagem-aerokube,2,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0278,14.9
+ng-imagem-aerokube,2,1,False,conmon,orquestrador e podman,0.0000,1.6
+ng-imagem-aerokube,2,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,16.1
+ng-imagem-aerokube,2,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.9
+ng-imagem-aerokube,2,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,14.0
+ng-imagem-aerokube,2,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,9.8
+ng-imagem-aerokube,2,1,False,gpu-process,navegador: GPU,0.0147,65.5
+ng-imagem-aerokube,2,1,False,podman.service,orquestrador e podman,0.0012,17.0
+ng-imagem-aerokube,2,1,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,8.9
+ng-imagem-aerokube,2,1,False,renderer,navegador: renderizador,0.0717,122.7
+ng-imagem-aerokube,2,1,False,selenoid-grid.service,orquestrador e podman,0.0026,18.6
+ng-imagem-aerokube,2,1,False,selenoid-ui.service,orquestrador e podman,0.0001,9.1
+ng-imagem-aerokube,2,1,False,utility,navegador: utilitários e zygote,0.0074,65.2
+ng-imagem-aerokube,2,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,13.8
+ng-imagem-aerokube,2,1,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.4
+ng-imagem-aerokube,2,1,False,zygote,navegador: utilitários e zygote,0.0002,42.3
+ng-imagem-aerokube,2,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0014,112.0
+ng-imagem-aerokube,2,2,False,cat,"tela, VNC e serviços da imagem",0.0000,0.5
+ng-imagem-aerokube,2,2,False,chrome,navegador: processo principal,0.0494,184.6
+ng-imagem-aerokube,2,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.0
+ng-imagem-aerokube,2,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0268,14.8
+ng-imagem-aerokube,2,2,False,conmon,orquestrador e podman,0.0000,1.6
+ng-imagem-aerokube,2,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,16.1
+ng-imagem-aerokube,2,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.8
+ng-imagem-aerokube,2,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,14.0
+ng-imagem-aerokube,2,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,9.9
+ng-imagem-aerokube,2,2,False,gpu-process,navegador: GPU,0.0140,68.4
+ng-imagem-aerokube,2,2,False,podman.service,orquestrador e podman,0.0011,18.9
+ng-imagem-aerokube,2,2,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,8.9
+ng-imagem-aerokube,2,2,False,renderer,navegador: renderizador,0.0686,118.7
+ng-imagem-aerokube,2,2,False,selenoid-grid.service,orquestrador e podman,0.0024,18.4
+ng-imagem-aerokube,2,2,False,selenoid-ui.service,orquestrador e podman,0.0000,9.1
+ng-imagem-aerokube,2,2,False,utility,navegador: utilitários e zygote,0.0067,64.9
+ng-imagem-aerokube,2,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,13.7
+ng-imagem-aerokube,2,2,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.5
+ng-imagem-aerokube,2,2,False,zygote,navegador: utilitários e zygote,0.0000,42.3
+ng-imagem-aerokube,2,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0016,112.8
+ng-imagem-aerokube,2,3,False,cat,"tela, VNC e serviços da imagem",0.0000,0.6
+ng-imagem-aerokube,2,3,False,chrome,navegador: processo principal,0.0534,187.1
+ng-imagem-aerokube,2,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.0
+ng-imagem-aerokube,2,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0269,14.7
+ng-imagem-aerokube,2,3,False,conmon,orquestrador e podman,0.0000,1.5
+ng-imagem-aerokube,2,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,16.1
+ng-imagem-aerokube,2,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.9
+ng-imagem-aerokube,2,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,14.0
+ng-imagem-aerokube,2,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,9.9
+ng-imagem-aerokube,2,3,False,gpu-process,navegador: GPU,0.0138,70.3
+ng-imagem-aerokube,2,3,False,podman.service,orquestrador e podman,0.0011,19.0
+ng-imagem-aerokube,2,3,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,8.9
+ng-imagem-aerokube,2,3,False,renderer,navegador: renderizador,0.0694,119.9
+ng-imagem-aerokube,2,3,False,selenoid-grid.service,orquestrador e podman,0.0025,18.8
+ng-imagem-aerokube,2,3,False,selenoid-ui.service,orquestrador e podman,0.0001,9.4
+ng-imagem-aerokube,2,3,False,utility,navegador: utilitários e zygote,0.0083,66.6
+ng-imagem-aerokube,2,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,13.8
+ng-imagem-aerokube,2,3,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.5
+ng-imagem-aerokube,2,3,False,zygote,navegador: utilitários e zygote,0.0000,42.2
+ng-imagem-aerokube,2,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0014,113.2
+ng-imagem-aerokube,2,4,False,cat,"tela, VNC e serviços da imagem",0.0000,0.5
+ng-imagem-aerokube,2,4,False,chrome,navegador: processo principal,0.0541,184.6
+ng-imagem-aerokube,2,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.0
+ng-imagem-aerokube,2,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0271,14.5
+ng-imagem-aerokube,2,4,False,conmon,orquestrador e podman,0.0000,1.5
+ng-imagem-aerokube,2,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,16.1
+ng-imagem-aerokube,2,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.8
+ng-imagem-aerokube,2,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,14.0
+ng-imagem-aerokube,2,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,10.0
+ng-imagem-aerokube,2,4,False,gpu-process,navegador: GPU,0.0140,68.5
+ng-imagem-aerokube,2,4,False,podman.service,orquestrador e podman,0.0011,21.0
+ng-imagem-aerokube,2,4,False,pulseaudio,"tela, VNC e serviços da imagem",0.0003,8.9
+ng-imagem-aerokube,2,4,False,renderer,navegador: renderizador,0.0686,121.2
+ng-imagem-aerokube,2,4,False,selenoid-grid.service,orquestrador e podman,0.0024,19.0
+ng-imagem-aerokube,2,4,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-aerokube,2,4,False,utility,navegador: utilitários e zygote,0.0074,64.9
+ng-imagem-aerokube,2,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,13.8
+ng-imagem-aerokube,2,4,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.4
+ng-imagem-aerokube,2,4,False,zygote,navegador: utilitários e zygote,0.0000,42.3
+ng-imagem-aerokube,3,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0021,155.7
+ng-imagem-aerokube,3,1,False,cat,"tela, VNC e serviços da imagem",0.0000,0.7
+ng-imagem-aerokube,3,1,False,chrome,navegador: processo principal,0.0838,235.9
+ng-imagem-aerokube,3,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.7
+ng-imagem-aerokube,3,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0410,16.7
+ng-imagem-aerokube,3,1,False,conmon,orquestrador e podman,0.0000,1.9
+ng-imagem-aerokube,3,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,24.2
+ng-imagem-aerokube,3,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.1
+ng-imagem-aerokube,3,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,21.0
+ng-imagem-aerokube,3,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.4
+ng-imagem-aerokube,3,1,False,gpu-process,navegador: GPU,0.0210,91.4
+ng-imagem-aerokube,3,1,False,podman.service,orquestrador e podman,0.0016,26.0
+ng-imagem-aerokube,3,1,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,10.9
+ng-imagem-aerokube,3,1,False,renderer,navegador: renderizador,0.1043,153.9
+ng-imagem-aerokube,3,1,False,selenoid-grid.service,orquestrador e podman,0.0038,19.0
+ng-imagem-aerokube,3,1,False,selenoid-ui.service,orquestrador e podman,0.0000,9.1
+ng-imagem-aerokube,3,1,False,utility,navegador: utilitários e zygote,0.0138,84.4
+ng-imagem-aerokube,3,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,20.6
+ng-imagem-aerokube,3,1,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.6
+ng-imagem-aerokube,3,1,False,zygote,navegador: utilitários e zygote,0.0002,53.6
+ng-imagem-aerokube,3,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0022,154.7
+ng-imagem-aerokube,3,2,False,cat,"tela, VNC e serviços da imagem",0.0000,0.7
+ng-imagem-aerokube,3,2,False,chrome,navegador: processo principal,0.0815,236.7
+ng-imagem-aerokube,3,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.7
+ng-imagem-aerokube,3,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0410,16.7
+ng-imagem-aerokube,3,2,False,conmon,orquestrador e podman,0.0000,1.9
+ng-imagem-aerokube,3,2,False,devtools,"tela, VNC e serviços da imagem",0.0002,24.2
+ng-imagem-aerokube,3,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.1
+ng-imagem-aerokube,3,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,20.9
+ng-imagem-aerokube,3,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.4
+ng-imagem-aerokube,3,2,False,gpu-process,navegador: GPU,0.0214,94.0
+ng-imagem-aerokube,3,2,False,podman.service,orquestrador e podman,0.0015,24.0
+ng-imagem-aerokube,3,2,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,10.9
+ng-imagem-aerokube,3,2,False,renderer,navegador: renderizador,0.1062,154.9
+ng-imagem-aerokube,3,2,False,selenoid-grid.service,orquestrador e podman,0.0037,18.7
+ng-imagem-aerokube,3,2,False,selenoid-ui.service,orquestrador e podman,0.0001,9.1
+ng-imagem-aerokube,3,2,False,utility,navegador: utilitários e zygote,0.0126,84.1
+ng-imagem-aerokube,3,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,20.6
+ng-imagem-aerokube,3,2,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.6
+ng-imagem-aerokube,3,2,False,zygote,navegador: utilitários e zygote,0.0002,53.5
+ng-imagem-aerokube,3,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0021,155.8
+ng-imagem-aerokube,3,3,False,cat,"tela, VNC e serviços da imagem",0.0000,0.7
+ng-imagem-aerokube,3,3,False,chrome,navegador: processo principal,0.0865,235.6
+ng-imagem-aerokube,3,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.7
+ng-imagem-aerokube,3,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0416,16.7
+ng-imagem-aerokube,3,3,False,conmon,orquestrador e podman,0.0000,2.0
+ng-imagem-aerokube,3,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,24.2
+ng-imagem-aerokube,3,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.1
+ng-imagem-aerokube,3,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,21.0
+ng-imagem-aerokube,3,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.5
+ng-imagem-aerokube,3,3,False,gpu-process,navegador: GPU,0.0209,91.6
+ng-imagem-aerokube,3,3,False,podman.service,orquestrador e podman,0.0015,26.0
+ng-imagem-aerokube,3,3,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,11.0
+ng-imagem-aerokube,3,3,False,renderer,navegador: renderizador,0.1053,155.4
+ng-imagem-aerokube,3,3,False,selenoid-grid.service,orquestrador e podman,0.0036,18.8
+ng-imagem-aerokube,3,3,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-aerokube,3,3,False,utility,navegador: utilitários e zygote,0.0152,85.8
+ng-imagem-aerokube,3,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,20.6
+ng-imagem-aerokube,3,3,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.6
+ng-imagem-aerokube,3,3,False,zygote,navegador: utilitários e zygote,0.0000,53.5
+ng-imagem-aerokube,3,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0024,155.5
+ng-imagem-aerokube,3,4,False,cat,"tela, VNC e serviços da imagem",0.0000,0.7
+ng-imagem-aerokube,3,4,False,chrome,navegador: processo principal,0.0852,235.8
+ng-imagem-aerokube,3,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.7
+ng-imagem-aerokube,3,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0402,16.6
+ng-imagem-aerokube,3,4,False,conmon,orquestrador e podman,0.0000,2.0
+ng-imagem-aerokube,3,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,24.1
+ng-imagem-aerokube,3,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.2
+ng-imagem-aerokube,3,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,21.0
+ng-imagem-aerokube,3,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.4
+ng-imagem-aerokube,3,4,False,gpu-process,navegador: GPU,0.0210,93.1
+ng-imagem-aerokube,3,4,False,podman.service,orquestrador e podman,0.0084,85.3
+ng-imagem-aerokube,3,4,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,10.9
+ng-imagem-aerokube,3,4,False,renderer,navegador: renderizador,0.1019,155.2
+ng-imagem-aerokube,3,4,False,selenoid-grid.service,orquestrador e podman,0.0040,19.2
+ng-imagem-aerokube,3,4,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-aerokube,3,4,False,utility,navegador: utilitários e zygote,0.0147,84.4
+ng-imagem-aerokube,3,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,20.6
+ng-imagem-aerokube,3,4,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.6
+ng-imagem-aerokube,3,4,False,zygote,navegador: utilitários e zygote,0.0003,53.5
+ng-imagem-aerokube,4,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0031,198.6
+ng-imagem-aerokube,4,1,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+ng-imagem-aerokube,4,1,False,chrome,navegador: processo principal,0.1174,283.7
+ng-imagem-aerokube,4,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+ng-imagem-aerokube,4,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0548,18.6
+ng-imagem-aerokube,4,1,False,conmon,orquestrador e podman,0.0000,2.3
+ng-imagem-aerokube,4,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,32.2
+ng-imagem-aerokube,4,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.4
+ng-imagem-aerokube,4,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,28.0
+ng-imagem-aerokube,4,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,14.9
+ng-imagem-aerokube,4,1,False,gpu-process,navegador: GPU,0.0284,118.4
+ng-imagem-aerokube,4,1,False,podman.service,orquestrador e podman,0.0093,96.0
+ng-imagem-aerokube,4,1,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,13.0
+ng-imagem-aerokube,4,1,False,renderer,navegador: renderizador,0.1410,189.9
+ng-imagem-aerokube,4,1,False,selenoid-grid.service,orquestrador e podman,0.0054,19.1
+ng-imagem-aerokube,4,1,False,selenoid-ui.service,orquestrador e podman,0.0001,9.1
+ng-imagem-aerokube,4,1,False,utility,navegador: utilitários e zygote,0.0210,103.5
+ng-imagem-aerokube,4,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,27.4
+ng-imagem-aerokube,4,1,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.7
+ng-imagem-aerokube,4,1,False,zygote,navegador: utilitários e zygote,0.0003,64.9
+ng-imagem-aerokube,4,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0029,199.0
+ng-imagem-aerokube,4,2,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+ng-imagem-aerokube,4,2,False,chrome,navegador: processo principal,0.1145,283.7
+ng-imagem-aerokube,4,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+ng-imagem-aerokube,4,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0540,18.3
+ng-imagem-aerokube,4,2,False,conmon,orquestrador e podman,0.0000,2.3
+ng-imagem-aerokube,4,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,32.2
+ng-imagem-aerokube,4,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.5
+ng-imagem-aerokube,4,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,27.9
+ng-imagem-aerokube,4,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,14.9
+ng-imagem-aerokube,4,2,False,gpu-process,navegador: GPU,0.0281,119.3
+ng-imagem-aerokube,4,2,False,podman.service,orquestrador e podman,0.0092,99.5
+ng-imagem-aerokube,4,2,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,13.0
+ng-imagem-aerokube,4,2,False,renderer,navegador: renderizador,0.1353,186.0
+ng-imagem-aerokube,4,2,False,selenoid-grid.service,orquestrador e podman,0.0052,19.1
+ng-imagem-aerokube,4,2,False,selenoid-ui.service,orquestrador e podman,0.0001,9.1
+ng-imagem-aerokube,4,2,False,utility,navegador: utilitários e zygote,0.0214,103.0
+ng-imagem-aerokube,4,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,27.5
+ng-imagem-aerokube,4,2,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.7
+ng-imagem-aerokube,4,2,False,zygote,navegador: utilitários e zygote,0.0002,65.0
+ng-imagem-aerokube,4,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0031,199.2
+ng-imagem-aerokube,4,3,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+ng-imagem-aerokube,4,3,False,chrome,navegador: processo principal,0.1153,282.2
+ng-imagem-aerokube,4,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+ng-imagem-aerokube,4,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0543,18.5
+ng-imagem-aerokube,4,3,False,conmon,orquestrador e podman,0.0000,2.3
+ng-imagem-aerokube,4,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,32.2
+ng-imagem-aerokube,4,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.5
+ng-imagem-aerokube,4,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,28.0
+ng-imagem-aerokube,4,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,14.9
+ng-imagem-aerokube,4,3,False,gpu-process,navegador: GPU,0.0286,115.3
+ng-imagem-aerokube,4,3,False,podman.service,orquestrador e podman,0.0019,32.9
+ng-imagem-aerokube,4,3,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,13.0
+ng-imagem-aerokube,4,3,False,renderer,navegador: renderizador,0.1395,188.8
+ng-imagem-aerokube,4,3,False,selenoid-grid.service,orquestrador e podman,0.0048,19.0
+ng-imagem-aerokube,4,3,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-aerokube,4,3,False,utility,navegador: utilitários e zygote,0.0209,103.7
+ng-imagem-aerokube,4,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,27.4
+ng-imagem-aerokube,4,3,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.7
+ng-imagem-aerokube,4,3,False,zygote,navegador: utilitários e zygote,0.0003,64.8
+ng-imagem-aerokube,4,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0031,198.3
+ng-imagem-aerokube,4,4,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+ng-imagem-aerokube,4,4,False,chrome,navegador: processo principal,0.1105,284.6
+ng-imagem-aerokube,4,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+ng-imagem-aerokube,4,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0541,18.6
+ng-imagem-aerokube,4,4,False,conmon,orquestrador e podman,0.0000,2.3
+ng-imagem-aerokube,4,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,32.2
+ng-imagem-aerokube,4,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.4
+ng-imagem-aerokube,4,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,27.9
+ng-imagem-aerokube,4,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,14.9
+ng-imagem-aerokube,4,4,False,gpu-process,navegador: GPU,0.0279,120.6
+ng-imagem-aerokube,4,4,False,podman.service,orquestrador e podman,0.0019,31.1
+ng-imagem-aerokube,4,4,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,12.9
+ng-imagem-aerokube,4,4,False,renderer,navegador: renderizador,0.1386,188.1
+ng-imagem-aerokube,4,4,False,selenoid-grid.service,orquestrador e podman,0.0047,18.9
+ng-imagem-aerokube,4,4,False,selenoid-ui.service,orquestrador e podman,0.0001,9.4
+ng-imagem-aerokube,4,4,False,utility,navegador: utilitários e zygote,0.0183,103.6
+ng-imagem-aerokube,4,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,27.5
+ng-imagem-aerokube,4,4,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.7
+ng-imagem-aerokube,4,4,False,zygote,navegador: utilitários e zygote,0.0002,65.1
+ng-imagem-aerokube,5,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0036,241.9
+ng-imagem-aerokube,5,1,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+ng-imagem-aerokube,5,1,False,chrome,navegador: processo principal,0.1489,332.9
+ng-imagem-aerokube,5,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.1
+ng-imagem-aerokube,5,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0685,20.4
+ng-imagem-aerokube,5,1,False,conmon,orquestrador e podman,0.0000,2.7
+ng-imagem-aerokube,5,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,40.2
+ng-imagem-aerokube,5,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.7
+ng-imagem-aerokube,5,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,34.9
+ng-imagem-aerokube,5,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,17.4
+ng-imagem-aerokube,5,1,False,gpu-process,navegador: GPU,0.0358,143.0
+ng-imagem-aerokube,5,1,False,podman.service,orquestrador e podman,0.0023,35.8
+ng-imagem-aerokube,5,1,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,15.0
+ng-imagem-aerokube,5,1,False,renderer,navegador: renderizador,0.1754,224.8
+ng-imagem-aerokube,5,1,False,selenoid-grid.service,orquestrador e podman,0.0061,18.8
+ng-imagem-aerokube,5,1,False,selenoid-ui.service,orquestrador e podman,0.0001,9.1
+ng-imagem-aerokube,5,1,False,utility,navegador: utilitários e zygote,0.0279,123.2
+ng-imagem-aerokube,5,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,34.3
+ng-imagem-aerokube,5,1,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.8
+ng-imagem-aerokube,5,1,False,zygote,navegador: utilitários e zygote,0.0007,76.4
+ng-imagem-aerokube,5,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0038,241.3
+ng-imagem-aerokube,5,2,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+ng-imagem-aerokube,5,2,False,chrome,navegador: processo principal,0.1461,331.9
+ng-imagem-aerokube,5,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.1
+ng-imagem-aerokube,5,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0684,20.4
+ng-imagem-aerokube,5,2,False,conmon,orquestrador e podman,0.0000,2.6
+ng-imagem-aerokube,5,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,40.2
+ng-imagem-aerokube,5,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.7
+ng-imagem-aerokube,5,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,34.9
+ng-imagem-aerokube,5,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,17.4
+ng-imagem-aerokube,5,2,False,gpu-process,navegador: GPU,0.0351,142.8
+ng-imagem-aerokube,5,2,False,podman.service,orquestrador e podman,0.0023,43.9
+ng-imagem-aerokube,5,2,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,15.0
+ng-imagem-aerokube,5,2,False,renderer,navegador: renderizador,0.1725,219.2
+ng-imagem-aerokube,5,2,False,selenoid-grid.service,orquestrador e podman,0.0059,18.9
+ng-imagem-aerokube,5,2,False,selenoid-ui.service,orquestrador e podman,0.0000,9.1
+ng-imagem-aerokube,5,2,False,utility,navegador: utilitários e zygote,0.0273,122.2
+ng-imagem-aerokube,5,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,34.3
+ng-imagem-aerokube,5,2,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.8
+ng-imagem-aerokube,5,2,False,zygote,navegador: utilitários e zygote,0.0003,76.4
+ng-imagem-aerokube,5,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0033,241.8
+ng-imagem-aerokube,5,3,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+ng-imagem-aerokube,5,3,False,chrome,navegador: processo principal,0.1458,332.1
+ng-imagem-aerokube,5,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.1
+ng-imagem-aerokube,5,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0675,20.4
+ng-imagem-aerokube,5,3,False,conmon,orquestrador e podman,0.0000,2.6
+ng-imagem-aerokube,5,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,40.2
+ng-imagem-aerokube,5,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.7
+ng-imagem-aerokube,5,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,34.9
+ng-imagem-aerokube,5,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,17.4
+ng-imagem-aerokube,5,3,False,gpu-process,navegador: GPU,0.0356,140.6
+ng-imagem-aerokube,5,3,False,podman.service,orquestrador e podman,0.0023,37.9
+ng-imagem-aerokube,5,3,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,15.0
+ng-imagem-aerokube,5,3,False,renderer,navegador: renderizador,0.1709,221.3
+ng-imagem-aerokube,5,3,False,selenoid-grid.service,orquestrador e podman,0.0059,19.1
+ng-imagem-aerokube,5,3,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-aerokube,5,3,False,utility,navegador: utilitários e zygote,0.0277,124.1
+ng-imagem-aerokube,5,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,34.2
+ng-imagem-aerokube,5,3,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.8
+ng-imagem-aerokube,5,3,False,zygote,navegador: utilitários e zygote,0.0002,77.5
+ng-imagem-aerokube,5,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0035,241.6
+ng-imagem-aerokube,5,4,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+ng-imagem-aerokube,5,4,False,chrome,navegador: processo principal,0.1489,332.3
+ng-imagem-aerokube,5,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.1
+ng-imagem-aerokube,5,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0682,20.2
+ng-imagem-aerokube,5,4,False,conmon,orquestrador e podman,0.0000,2.6
+ng-imagem-aerokube,5,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,40.2
+ng-imagem-aerokube,5,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.7
+ng-imagem-aerokube,5,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,34.9
+ng-imagem-aerokube,5,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,17.4
+ng-imagem-aerokube,5,4,False,gpu-process,navegador: GPU,0.0356,145.2
+ng-imagem-aerokube,5,4,False,podman.service,orquestrador e podman,0.0023,41.8
+ng-imagem-aerokube,5,4,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,15.0
+ng-imagem-aerokube,5,4,False,renderer,navegador: renderizador,0.1753,220.8
+ng-imagem-aerokube,5,4,False,selenoid-grid.service,orquestrador e podman,0.0060,19.1
+ng-imagem-aerokube,5,4,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-aerokube,5,4,False,utility,navegador: utilitários e zygote,0.0285,122.6
+ng-imagem-aerokube,5,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,34.3
+ng-imagem-aerokube,5,4,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.8
+ng-imagem-aerokube,5,4,False,zygote,navegador: utilitários e zygote,0.0003,76.4
+ng-imagem-ng,0,1,False,podman.service,orquestrador e podman,0.0000,0.0
+ng-imagem-ng,0,1,False,selenoid-grid.service,orquestrador e podman,0.0001,19.0
+ng-imagem-ng,0,1,False,selenoid-ui.service,orquestrador e podman,0.0000,9.1
+ng-imagem-ng,0,2,False,podman.service,orquestrador e podman,0.0000,0.0
+ng-imagem-ng,0,2,False,selenoid-grid.service,orquestrador e podman,0.0001,18.8
+ng-imagem-ng,0,2,False,selenoid-ui.service,orquestrador e podman,0.0001,9.1
+ng-imagem-ng,0,3,False,podman.service,orquestrador e podman,0.0000,0.0
+ng-imagem-ng,0,3,False,selenoid-grid.service,orquestrador e podman,0.0001,19.2
+ng-imagem-ng,0,3,False,selenoid-ui.service,orquestrador e podman,0.0001,9.4
+ng-imagem-ng,0,4,False,podman.service,orquestrador e podman,0.0000,0.0
+ng-imagem-ng,0,4,False,selenoid-grid.service,orquestrador e podman,0.0002,19.2
+ng-imagem-ng,0,4,False,selenoid-ui.service,orquestrador e podman,0.0001,9.4
+ng-imagem-ng,1,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0009,35.1
+ng-imagem-ng,1,1,False,cat,"tela, VNC e serviços da imagem",0.0000,0.4
+ng-imagem-ng,1,1,False,chrome,navegador: processo principal,0.0234,120.3
+ng-imagem-ng,1,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.2
+ng-imagem-ng,1,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0122,15.1
+ng-imagem-ng,1,1,False,conmon,orquestrador e podman,0.0000,1.0
+ng-imagem-ng,1,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,9.2
+ng-imagem-ng,1,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.6
+ng-imagem-ng,1,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,8.7
+ng-imagem-ng,1,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.5
+ng-imagem-ng,1,1,False,gpu-process,navegador: GPU,0.0084,32.3
+ng-imagem-ng,1,1,False,podman.service,orquestrador e podman,0.0054,70.1
+ng-imagem-ng,1,1,False,renderer,navegador: renderizador,0.0381,132.2
+ng-imagem-ng,1,1,False,selenoid-grid.service,orquestrador e podman,0.0016,19.1
+ng-imagem-ng,1,1,False,selenoid-ui.service,orquestrador e podman,0.0000,9.1
+ng-imagem-ng,1,1,False,tini,"tela, VNC e serviços da imagem",0.0000,0.2
+ng-imagem-ng,1,1,False,utility,navegador: utilitários e zygote,0.0007,53.7
+ng-imagem-ng,1,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,8.6
+ng-imagem-ng,1,1,False,zygote,navegador: utilitários e zygote,0.0000,39.4
+ng-imagem-ng,1,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0009,35.0
+ng-imagem-ng,1,2,False,cat,"tela, VNC e serviços da imagem",0.0000,0.4
+ng-imagem-ng,1,2,False,chrome,navegador: processo principal,0.0231,121.5
+ng-imagem-ng,1,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.3
+ng-imagem-ng,1,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0122,15.0
+ng-imagem-ng,1,2,False,conmon,orquestrador e podman,0.0000,1.1
+ng-imagem-ng,1,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,9.2
+ng-imagem-ng,1,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.6
+ng-imagem-ng,1,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,8.7
+ng-imagem-ng,1,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.5
+ng-imagem-ng,1,2,False,gpu-process,navegador: GPU,0.0083,33.3
+ng-imagem-ng,1,2,False,podman.service,orquestrador e podman,0.0008,7.9
+ng-imagem-ng,1,2,False,renderer,navegador: renderizador,0.0372,132.7
+ng-imagem-ng,1,2,False,selenoid-grid.service,orquestrador e podman,0.0013,18.8
+ng-imagem-ng,1,2,False,selenoid-ui.service,orquestrador e podman,0.0001,9.1
+ng-imagem-ng,1,2,False,tini,"tela, VNC e serviços da imagem",0.0000,0.2
+ng-imagem-ng,1,2,False,utility,navegador: utilitários e zygote,0.0005,55.0
+ng-imagem-ng,1,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,8.6
+ng-imagem-ng,1,2,False,zygote,navegador: utilitários e zygote,0.0000,42.1
+ng-imagem-ng,1,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0009,35.1
+ng-imagem-ng,1,3,False,cat,"tela, VNC e serviços da imagem",0.0000,0.4
+ng-imagem-ng,1,3,False,chrome,navegador: processo principal,0.0231,120.4
+ng-imagem-ng,1,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.3
+ng-imagem-ng,1,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0121,15.0
+ng-imagem-ng,1,3,False,conmon,orquestrador e podman,0.0000,1.1
+ng-imagem-ng,1,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,9.2
+ng-imagem-ng,1,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.6
+ng-imagem-ng,1,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,8.7
+ng-imagem-ng,1,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.5
+ng-imagem-ng,1,3,False,gpu-process,navegador: GPU,0.0084,33.6
+ng-imagem-ng,1,3,False,podman.service,orquestrador e podman,0.0057,65.9
+ng-imagem-ng,1,3,False,renderer,navegador: renderizador,0.0372,133.0
+ng-imagem-ng,1,3,False,selenoid-grid.service,orquestrador e podman,0.0016,19.2
+ng-imagem-ng,1,3,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-ng,1,3,False,tini,"tela, VNC e serviços da imagem",0.0000,0.2
+ng-imagem-ng,1,3,False,utility,navegador: utilitários e zygote,0.0009,53.4
+ng-imagem-ng,1,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,10.6
+ng-imagem-ng,1,3,False,zygote,navegador: utilitários e zygote,0.0000,41.2
+ng-imagem-ng,1,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0009,34.9
+ng-imagem-ng,1,4,False,cat,"tela, VNC e serviços da imagem",0.0000,0.4
+ng-imagem-ng,1,4,False,chrome,navegador: processo principal,0.0228,120.9
+ng-imagem-ng,1,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.3
+ng-imagem-ng,1,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0121,15.0
+ng-imagem-ng,1,4,False,conmon,orquestrador e podman,0.0000,1.1
+ng-imagem-ng,1,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,7.2
+ng-imagem-ng,1,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.6
+ng-imagem-ng,1,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,8.7
+ng-imagem-ng,1,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.4
+ng-imagem-ng,1,4,False,gpu-process,navegador: GPU,0.0083,32.7
+ng-imagem-ng,1,4,False,podman.service,orquestrador e podman,0.0007,7.9
+ng-imagem-ng,1,4,False,renderer,navegador: renderizador,0.0369,135.5
+ng-imagem-ng,1,4,False,selenoid-grid.service,orquestrador e podman,0.0013,18.6
+ng-imagem-ng,1,4,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-ng,1,4,False,tini,"tela, VNC e serviços da imagem",0.0000,0.2
+ng-imagem-ng,1,4,False,utility,navegador: utilitários e zygote,0.0009,53.2
+ng-imagem-ng,1,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,10.6
+ng-imagem-ng,1,4,False,zygote,navegador: utilitários e zygote,0.0000,40.1
+ng-imagem-ng,2,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0016,66.5
+ng-imagem-ng,2,1,False,cat,"tela, VNC e serviços da imagem",0.0000,0.7
+ng-imagem-ng,2,1,False,chrome,navegador: processo principal,0.0458,172.2
+ng-imagem-ng,2,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.1
+ng-imagem-ng,2,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0246,17.9
+ng-imagem-ng,2,1,False,conmon,orquestrador e podman,0.0000,1.5
+ng-imagem-ng,2,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,13.6
+ng-imagem-ng,2,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.0
+ng-imagem-ng,2,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,9.0
+ng-imagem-ng,2,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,9.9
+ng-imagem-ng,2,1,False,gpu-process,navegador: GPU,0.0166,51.9
+ng-imagem-ng,2,1,False,podman.service,orquestrador e podman,0.0012,16.9
+ng-imagem-ng,2,1,False,renderer,navegador: renderizador,0.0759,198.0
+ng-imagem-ng,2,1,False,selenoid-grid.service,orquestrador e podman,0.0025,19.0
+ng-imagem-ng,2,1,False,selenoid-ui.service,orquestrador e podman,0.0000,9.1
+ng-imagem-ng,2,1,False,tini,"tela, VNC e serviços da imagem",0.0000,0.3
+ng-imagem-ng,2,1,False,utility,navegador: utilitários e zygote,0.0014,77.8
+ng-imagem-ng,2,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,16.9
+ng-imagem-ng,2,1,False,zygote,navegador: utilitários e zygote,0.0000,56.8
+ng-imagem-ng,2,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0019,66.4
+ng-imagem-ng,2,2,False,cat,"tela, VNC e serviços da imagem",0.0000,0.7
+ng-imagem-ng,2,2,False,chrome,navegador: processo principal,0.0471,166.2
+ng-imagem-ng,2,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.0
+ng-imagem-ng,2,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0247,18.3
+ng-imagem-ng,2,2,False,conmon,orquestrador e podman,0.0000,1.6
+ng-imagem-ng,2,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,13.6
+ng-imagem-ng,2,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.0
+ng-imagem-ng,2,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,13.0
+ng-imagem-ng,2,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,9.9
+ng-imagem-ng,2,2,False,gpu-process,navegador: GPU,0.0171,53.2
+ng-imagem-ng,2,2,False,podman.service,orquestrador e podman,0.0012,18.9
+ng-imagem-ng,2,2,False,renderer,navegador: renderizador,0.0775,201.7
+ng-imagem-ng,2,2,False,selenoid-grid.service,orquestrador e podman,0.0026,18.9
+ng-imagem-ng,2,2,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-ng,2,2,False,tini,"tela, VNC e serviços da imagem",0.0000,0.3
+ng-imagem-ng,2,2,False,utility,navegador: utilitários e zygote,0.0010,76.5
+ng-imagem-ng,2,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,14.9
+ng-imagem-ng,2,2,False,zygote,navegador: utilitários e zygote,0.0000,57.7
+ng-imagem-ng,2,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0017,66.6
+ng-imagem-ng,2,3,False,cat,"tela, VNC e serviços da imagem",0.0000,0.7
+ng-imagem-ng,2,3,False,chrome,navegador: processo principal,0.0629,172.9
+ng-imagem-ng,2,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.1
+ng-imagem-ng,2,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0248,17.8
+ng-imagem-ng,2,3,False,conmon,orquestrador e podman,0.0000,1.6
+ng-imagem-ng,2,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,11.6
+ng-imagem-ng,2,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.0
+ng-imagem-ng,2,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,13.0
+ng-imagem-ng,2,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,9.8
+ng-imagem-ng,2,3,False,gpu-process,navegador: GPU,0.0169,53.1
+ng-imagem-ng,2,3,False,podman.service,orquestrador e podman,0.0012,19.0
+ng-imagem-ng,2,3,False,renderer,navegador: renderizador,0.0759,202.9
+ng-imagem-ng,2,3,False,selenoid-grid.service,orquestrador e podman,0.0026,18.9
+ng-imagem-ng,2,3,False,selenoid-ui.service,orquestrador e podman,0.0001,9.4
+ng-imagem-ng,2,3,False,tini,"tela, VNC e serviços da imagem",0.0000,0.3
+ng-imagem-ng,2,3,False,utility,navegador: utilitários e zygote,0.0076,77.1
+ng-imagem-ng,2,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,14.9
+ng-imagem-ng,2,3,False,zygote,navegador: utilitários e zygote,0.0000,58.5
+ng-imagem-ng,2,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0017,66.6
+ng-imagem-ng,2,4,False,cat,"tela, VNC e serviços da imagem",0.0000,0.7
+ng-imagem-ng,2,4,False,chrome,navegador: processo principal,0.0591,166.3
+ng-imagem-ng,2,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.1
+ng-imagem-ng,2,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0240,18.4
+ng-imagem-ng,2,4,False,conmon,orquestrador e podman,0.0000,1.5
+ng-imagem-ng,2,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,13.6
+ng-imagem-ng,2,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.0
+ng-imagem-ng,2,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,11.0
+ng-imagem-ng,2,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,9.8
+ng-imagem-ng,2,4,False,gpu-process,navegador: GPU,0.0166,52.4
+ng-imagem-ng,2,4,False,podman.service,orquestrador e podman,0.0011,16.9
+ng-imagem-ng,2,4,False,renderer,navegador: renderizador,0.0743,199.0
+ng-imagem-ng,2,4,False,selenoid-grid.service,orquestrador e podman,0.0025,18.9
+ng-imagem-ng,2,4,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-ng,2,4,False,tini,"tela, VNC e serviços da imagem",0.0000,0.3
+ng-imagem-ng,2,4,False,utility,navegador: utilitários e zygote,0.0067,77.6
+ng-imagem-ng,2,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,14.9
+ng-imagem-ng,2,4,False,zygote,navegador: utilitários e zygote,0.0002,57.2
+ng-imagem-ng,3,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0024,98.0
+ng-imagem-ng,3,1,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+ng-imagem-ng,3,1,False,chrome,navegador: processo principal,0.0874,217.3
+ng-imagem-ng,3,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.8
+ng-imagem-ng,3,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0372,20.8
+ng-imagem-ng,3,1,False,conmon,orquestrador e podman,0.0000,2.0
+ng-imagem-ng,3,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,15.9
+ng-imagem-ng,3,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.4
+ng-imagem-ng,3,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,17.3
+ng-imagem-ng,3,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.3
+ng-imagem-ng,3,1,False,gpu-process,navegador: GPU,0.0258,71.8
+ng-imagem-ng,3,1,False,podman.service,orquestrador e podman,0.0016,22.0
+ng-imagem-ng,3,1,False,renderer,navegador: renderizador,0.1156,259.8
+ng-imagem-ng,3,1,False,selenoid-grid.service,orquestrador e podman,0.0037,18.7
+ng-imagem-ng,3,1,False,selenoid-ui.service,orquestrador e podman,0.0001,9.1
+ng-imagem-ng,3,1,False,tini,"tela, VNC e serviços da imagem",0.0000,0.4
+ng-imagem-ng,3,1,False,utility,navegador: utilitários e zygote,0.0073,99.6
+ng-imagem-ng,3,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,23.1
+ng-imagem-ng,3,1,False,zygote,navegador: utilitários e zygote,0.0000,72.6
+ng-imagem-ng,3,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0024,98.2
+ng-imagem-ng,3,2,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+ng-imagem-ng,3,2,False,chrome,navegador: processo principal,0.0865,214.2
+ng-imagem-ng,3,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.6
+ng-imagem-ng,3,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0371,20.5
+ng-imagem-ng,3,2,False,conmon,orquestrador e podman,0.0000,2.0
+ng-imagem-ng,3,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,17.9
+ng-imagem-ng,3,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.4
+ng-imagem-ng,3,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,15.3
+ng-imagem-ng,3,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.2
+ng-imagem-ng,3,2,False,gpu-process,navegador: GPU,0.0252,71.5
+ng-imagem-ng,3,2,False,podman.service,orquestrador e podman,0.0015,19.8
+ng-imagem-ng,3,2,False,renderer,navegador: renderizador,0.1141,261.0
+ng-imagem-ng,3,2,False,selenoid-grid.service,orquestrador e podman,0.0036,18.6
+ng-imagem-ng,3,2,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-ng,3,2,False,tini,"tela, VNC e serviços da imagem",0.0000,0.4
+ng-imagem-ng,3,2,False,utility,navegador: utilitários e zygote,0.0086,100.2
+ng-imagem-ng,3,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,21.1
+ng-imagem-ng,3,2,False,zygote,navegador: utilitários e zygote,0.0002,72.7
+ng-imagem-ng,3,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0024,98.1
+ng-imagem-ng,3,3,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+ng-imagem-ng,3,3,False,chrome,navegador: processo principal,0.0836,216.2
+ng-imagem-ng,3,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.7
+ng-imagem-ng,3,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0369,20.9
+ng-imagem-ng,3,3,False,conmon,orquestrador e podman,0.0000,1.9
+ng-imagem-ng,3,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,15.9
+ng-imagem-ng,3,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.4
+ng-imagem-ng,3,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,15.3
+ng-imagem-ng,3,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.2
+ng-imagem-ng,3,3,False,gpu-process,navegador: GPU,0.0253,72.4
+ng-imagem-ng,3,3,False,podman.service,orquestrador e podman,0.0016,23.9
+ng-imagem-ng,3,3,False,renderer,navegador: renderizador,0.1153,266.6
+ng-imagem-ng,3,3,False,selenoid-grid.service,orquestrador e podman,0.0035,19.2
+ng-imagem-ng,3,3,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-ng,3,3,False,tini,"tela, VNC e serviços da imagem",0.0000,0.4
+ng-imagem-ng,3,3,False,utility,navegador: utilitários e zygote,0.0067,103.7
+ng-imagem-ng,3,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,23.1
+ng-imagem-ng,3,3,False,zygote,navegador: utilitários e zygote,0.0000,73.3
+ng-imagem-ng,3,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0026,98.1
+ng-imagem-ng,3,4,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+ng-imagem-ng,3,4,False,chrome,navegador: processo principal,0.0849,213.0
+ng-imagem-ng,3,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.7
+ng-imagem-ng,3,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0378,20.6
+ng-imagem-ng,3,4,False,conmon,orquestrador e podman,0.0000,1.9
+ng-imagem-ng,3,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,13.9
+ng-imagem-ng,3,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.4
+ng-imagem-ng,3,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,13.3
+ng-imagem-ng,3,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.2
+ng-imagem-ng,3,4,False,gpu-process,navegador: GPU,0.0256,72.8
+ng-imagem-ng,3,4,False,podman.service,orquestrador e podman,0.0101,89.3
+ng-imagem-ng,3,4,False,renderer,navegador: renderizador,0.1164,260.2
+ng-imagem-ng,3,4,False,selenoid-grid.service,orquestrador e podman,0.0043,19.2
+ng-imagem-ng,3,4,False,selenoid-ui.service,orquestrador e podman,0.0001,9.4
+ng-imagem-ng,3,4,False,tini,"tela, VNC e serviços da imagem",0.0000,0.4
+ng-imagem-ng,3,4,False,utility,navegador: utilitários e zygote,0.0074,100.1
+ng-imagem-ng,3,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,19.1
+ng-imagem-ng,3,4,False,zygote,navegador: utilitários e zygote,0.0000,73.7
+ng-imagem-ng,4,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0038,129.6
+ng-imagem-ng,4,1,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+ng-imagem-ng,4,1,False,chrome,navegador: processo principal,0.1310,260.8
+ng-imagem-ng,4,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+ng-imagem-ng,4,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0502,23.9
+ng-imagem-ng,4,1,False,conmon,orquestrador e podman,0.0000,2.3
+ng-imagem-ng,4,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,22.2
+ng-imagem-ng,4,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.7
+ng-imagem-ng,4,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,15.6
+ng-imagem-ng,4,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,14.5
+ng-imagem-ng,4,1,False,gpu-process,navegador: GPU,0.0356,92.0
+ng-imagem-ng,4,1,False,podman.service,orquestrador e podman,0.0121,96.7
+ng-imagem-ng,4,1,False,renderer,navegador: renderizador,0.1599,327.8
+ng-imagem-ng,4,1,False,selenoid-grid.service,orquestrador e podman,0.0056,19.0
+ng-imagem-ng,4,1,False,selenoid-ui.service,orquestrador e podman,0.0000,9.1
+ng-imagem-ng,4,1,False,tini,"tela, VNC e serviços da imagem",0.0000,0.5
+ng-imagem-ng,4,1,False,utility,navegador: utilitários e zygote,0.0178,125.7
+ng-imagem-ng,4,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,27.3
+ng-imagem-ng,4,1,False,zygote,navegador: utilitários e zygote,0.0002,89.6
+ng-imagem-ng,4,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0031,129.5
+ng-imagem-ng,4,2,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+ng-imagem-ng,4,2,False,chrome,navegador: processo principal,0.1349,260.7
+ng-imagem-ng,4,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+ng-imagem-ng,4,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0496,23.4
+ng-imagem-ng,4,2,False,conmon,orquestrador e podman,0.0000,2.3
+ng-imagem-ng,4,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,22.2
+ng-imagem-ng,4,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.8
+ng-imagem-ng,4,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,17.6
+ng-imagem-ng,4,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,14.5
+ng-imagem-ng,4,2,False,gpu-process,navegador: GPU,0.0344,92.6
+ng-imagem-ng,4,2,False,podman.service,orquestrador e podman,0.0118,90.2
+ng-imagem-ng,4,2,False,renderer,navegador: renderizador,0.1539,327.6
+ng-imagem-ng,4,2,False,selenoid-grid.service,orquestrador e podman,0.0056,18.6
+ng-imagem-ng,4,2,False,selenoid-ui.service,orquestrador e podman,0.0000,9.1
+ng-imagem-ng,4,2,False,tini,"tela, VNC e serviços da imagem",0.0000,0.5
+ng-imagem-ng,4,2,False,utility,navegador: utilitários e zygote,0.0194,125.0
+ng-imagem-ng,4,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,27.4
+ng-imagem-ng,4,2,False,zygote,navegador: utilitários e zygote,0.0000,90.0
+ng-imagem-ng,4,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0033,129.6
+ng-imagem-ng,4,3,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+ng-imagem-ng,4,3,False,chrome,navegador: processo principal,0.1224,264.0
+ng-imagem-ng,4,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+ng-imagem-ng,4,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0496,23.9
+ng-imagem-ng,4,3,False,conmon,orquestrador e podman,0.0000,2.2
+ng-imagem-ng,4,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,22.2
+ng-imagem-ng,4,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.8
+ng-imagem-ng,4,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,21.6
+ng-imagem-ng,4,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,14.6
+ng-imagem-ng,4,3,False,gpu-process,navegador: GPU,0.0342,92.4
+ng-imagem-ng,4,3,False,podman.service,orquestrador e podman,0.0019,30.8
+ng-imagem-ng,4,3,False,renderer,navegador: renderizador,0.1532,320.9
+ng-imagem-ng,4,3,False,selenoid-grid.service,orquestrador e podman,0.0048,19.0
+ng-imagem-ng,4,3,False,selenoid-ui.service,orquestrador e podman,0.0001,9.4
+ng-imagem-ng,4,3,False,tini,"tela, VNC e serviços da imagem",0.0000,0.5
+ng-imagem-ng,4,3,False,utility,navegador: utilitários e zygote,0.0162,122.9
+ng-imagem-ng,4,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,29.4
+ng-imagem-ng,4,3,False,zygote,navegador: utilitários e zygote,0.0000,89.1
+ng-imagem-ng,4,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0035,129.6
+ng-imagem-ng,4,4,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+ng-imagem-ng,4,4,False,chrome,navegador: processo principal,0.1288,257.3
+ng-imagem-ng,4,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+ng-imagem-ng,4,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0494,23.9
+ng-imagem-ng,4,4,False,conmon,orquestrador e podman,0.0000,2.3
+ng-imagem-ng,4,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,22.2
+ng-imagem-ng,4,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.8
+ng-imagem-ng,4,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,17.6
+ng-imagem-ng,4,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,14.6
+ng-imagem-ng,4,4,False,gpu-process,navegador: GPU,0.0342,91.1
+ng-imagem-ng,4,4,False,podman.service,orquestrador e podman,0.0019,32.8
+ng-imagem-ng,4,4,False,renderer,navegador: renderizador,0.1524,324.8
+ng-imagem-ng,4,4,False,selenoid-grid.service,orquestrador e podman,0.0047,18.9
+ng-imagem-ng,4,4,False,selenoid-ui.service,orquestrador e podman,0.0001,9.4
+ng-imagem-ng,4,4,False,tini,"tela, VNC e serviços da imagem",0.0002,0.5
+ng-imagem-ng,4,4,False,utility,navegador: utilitários e zygote,0.0187,124.5
+ng-imagem-ng,4,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,27.4
+ng-imagem-ng,4,4,False,zygote,navegador: utilitários e zygote,0.0002,88.7
+ng-imagem-ng,5,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0045,161.0
+ng-imagem-ng,5,1,False,cat,"tela, VNC e serviços da imagem",0.0000,1.3
+ng-imagem-ng,5,1,False,chrome,navegador: processo principal,0.1639,306.5
+ng-imagem-ng,5,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.1
+ng-imagem-ng,5,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0619,26.4
+ng-imagem-ng,5,1,False,conmon,orquestrador e podman,0.0000,2.6
+ng-imagem-ng,5,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,20.5
+ng-imagem-ng,5,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,3.1
+ng-imagem-ng,5,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,20.0
+ng-imagem-ng,5,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,16.9
+ng-imagem-ng,5,1,False,gpu-process,navegador: GPU,0.0432,111.2
+ng-imagem-ng,5,1,False,podman.service,orquestrador e podman,0.0023,35.7
+ng-imagem-ng,5,1,False,renderer,navegador: renderizador,0.1938,381.3
+ng-imagem-ng,5,1,False,selenoid-grid.service,orquestrador e podman,0.0059,18.9
+ng-imagem-ng,5,1,False,selenoid-ui.service,orquestrador e podman,0.0000,9.1
+ng-imagem-ng,5,1,False,tini,"tela, VNC e serviços da imagem",0.0000,0.6
+ng-imagem-ng,5,1,False,utility,navegador: utilitários e zygote,0.0251,148.1
+ng-imagem-ng,5,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,33.6
+ng-imagem-ng,5,1,False,zygote,navegador: utilitários e zygote,0.0002,105.6
+ng-imagem-ng,5,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0045,160.9
+ng-imagem-ng,5,2,False,cat,"tela, VNC e serviços da imagem",0.0000,1.3
+ng-imagem-ng,5,2,False,chrome,navegador: processo principal,0.1609,306.3
+ng-imagem-ng,5,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.1
+ng-imagem-ng,5,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0631,26.6
+ng-imagem-ng,5,2,False,conmon,orquestrador e podman,0.0000,2.5
+ng-imagem-ng,5,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,24.5
+ng-imagem-ng,5,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,3.2
+ng-imagem-ng,5,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,23.9
+ng-imagem-ng,5,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,16.9
+ng-imagem-ng,5,2,False,gpu-process,navegador: GPU,0.0432,109.9
+ng-imagem-ng,5,2,False,podman.service,orquestrador e podman,0.0024,37.7
+ng-imagem-ng,5,2,False,renderer,navegador: renderizador,0.1953,383.9
+ng-imagem-ng,5,2,False,selenoid-grid.service,orquestrador e podman,0.0061,19.1
+ng-imagem-ng,5,2,False,selenoid-ui.service,orquestrador e podman,0.0000,9.1
+ng-imagem-ng,5,2,False,tini,"tela, VNC e serviços da imagem",0.0000,0.6
+ng-imagem-ng,5,2,False,utility,navegador: utilitários e zygote,0.0202,151.9
+ng-imagem-ng,5,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,29.6
+ng-imagem-ng,5,2,False,zygote,navegador: utilitários e zygote,0.0003,104.3
+ng-imagem-ng,5,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0041,160.9
+ng-imagem-ng,5,3,False,cat,"tela, VNC e serviços da imagem",0.0000,1.3
+ng-imagem-ng,5,3,False,chrome,navegador: processo principal,0.1652,308.0
+ng-imagem-ng,5,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.1
+ng-imagem-ng,5,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0623,26.4
+ng-imagem-ng,5,3,False,conmon,orquestrador e podman,0.0000,2.6
+ng-imagem-ng,5,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,20.5
+ng-imagem-ng,5,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,3.2
+ng-imagem-ng,5,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,23.9
+ng-imagem-ng,5,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,16.8
+ng-imagem-ng,5,3,False,gpu-process,navegador: GPU,0.0427,110.3
+ng-imagem-ng,5,3,False,podman.service,orquestrador e podman,0.0024,33.8
+ng-imagem-ng,5,3,False,renderer,navegador: renderizador,0.1910,378.7
+ng-imagem-ng,5,3,False,selenoid-grid.service,orquestrador e podman,0.0059,19.1
+ng-imagem-ng,5,3,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-ng,5,3,False,tini,"tela, VNC e serviços da imagem",0.0000,0.6
+ng-imagem-ng,5,3,False,utility,navegador: utilitários e zygote,0.0246,145.2
+ng-imagem-ng,5,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,29.6
+ng-imagem-ng,5,3,False,zygote,navegador: utilitários e zygote,0.0002,104.3
+ng-imagem-ng,5,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0041,161.0
+ng-imagem-ng,5,4,False,cat,"tela, VNC e serviços da imagem",0.0000,1.3
+ng-imagem-ng,5,4,False,chrome,navegador: processo principal,0.1686,303.9
+ng-imagem-ng,5,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.1
+ng-imagem-ng,5,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0623,26.4
+ng-imagem-ng,5,4,False,conmon,orquestrador e podman,0.0000,2.6
+ng-imagem-ng,5,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,22.5
+ng-imagem-ng,5,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,3.1
+ng-imagem-ng,5,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,21.9
+ng-imagem-ng,5,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,16.9
+ng-imagem-ng,5,4,False,gpu-process,navegador: GPU,0.0435,109.4
+ng-imagem-ng,5,4,False,podman.service,orquestrador e podman,0.0024,37.7
+ng-imagem-ng,5,4,False,renderer,navegador: renderizador,0.1925,384.2
+ng-imagem-ng,5,4,False,selenoid-grid.service,orquestrador e podman,0.0060,19.0
+ng-imagem-ng,5,4,False,selenoid-ui.service,orquestrador e podman,0.0000,9.4
+ng-imagem-ng,5,4,False,tini,"tela, VNC e serviços da imagem",0.0000,0.6
+ng-imagem-ng,5,4,False,utility,navegador: utilitários e zygote,0.0260,146.3
+ng-imagem-ng,5,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,33.6
+ng-imagem-ng,5,4,False,zygote,navegador: utilitários e zygote,0.0003,104.0
+original-imagem-aerokube,0,1,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-aerokube,0,1,False,podman.service,orquestrador e podman,0.0000,0.0
+original-imagem-aerokube,0,1,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.7
+original-imagem-aerokube,0,1,False,selenoid-upstream.service,orquestrador e podman,0.0003,16.1
+original-imagem-aerokube,0,2,False,podman.service,orquestrador e podman,0.0000,0.0
+original-imagem-aerokube,0,2,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0002,22.7
+original-imagem-aerokube,0,2,False,selenoid-upstream.service,orquestrador e podman,0.0000,16.1
+original-imagem-aerokube,0,3,False,podman.service,orquestrador e podman,0.0000,0.0
+original-imagem-aerokube,0,3,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.8
+original-imagem-aerokube,0,3,False,selenoid-upstream.service,orquestrador e podman,0.0002,16.1
+original-imagem-aerokube,0,4,False,podman.service,orquestrador e podman,0.0000,0.0
+original-imagem-aerokube,0,4,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.8
+original-imagem-aerokube,0,4,False,selenoid-upstream.service,orquestrador e podman,0.0000,16.1
+original-imagem-aerokube,1,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0007,68.5
+original-imagem-aerokube,1,1,False,cat,"tela, VNC e serviços da imagem",0.0000,0.3
+original-imagem-aerokube,1,1,False,chrome,navegador: processo principal,0.0190,133.8
+original-imagem-aerokube,1,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.3
+original-imagem-aerokube,1,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0133,12.2
+original-imagem-aerokube,1,1,False,conmon,orquestrador e podman,0.0000,0.6
+original-imagem-aerokube,1,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,8.1
+original-imagem-aerokube,1,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.5
+original-imagem-aerokube,1,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,7.0
+original-imagem-aerokube,1,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.4
+original-imagem-aerokube,1,1,False,gpu-process,navegador: GPU,0.0071,42.6
+original-imagem-aerokube,1,1,False,podman.service,orquestrador e podman,0.0007,7.8
+original-imagem-aerokube,1,1,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,6.9
+original-imagem-aerokube,1,1,False,renderer,navegador: renderizador,0.0345,85.1
+original-imagem-aerokube,1,1,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.5
+original-imagem-aerokube,1,1,False,selenoid-upstream.service,orquestrador e podman,0.0012,16.1
+original-imagem-aerokube,1,1,False,utility,navegador: utilitários e zygote,0.0000,45.4
+original-imagem-aerokube,1,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,6.9
+original-imagem-aerokube,1,1,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.3
+original-imagem-aerokube,1,1,False,zygote,navegador: utilitários e zygote,0.0000,29.7
+original-imagem-aerokube,1,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0007,67.0
+original-imagem-aerokube,1,2,False,cat,"tela, VNC e serviços da imagem",0.0000,0.4
+original-imagem-aerokube,1,2,False,chrome,navegador: processo principal,0.0186,132.1
+original-imagem-aerokube,1,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.3
+original-imagem-aerokube,1,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0133,12.2
+original-imagem-aerokube,1,2,False,conmon,orquestrador e podman,0.0000,0.6
+original-imagem-aerokube,1,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,8.1
+original-imagem-aerokube,1,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.5
+original-imagem-aerokube,1,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,7.0
+original-imagem-aerokube,1,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.3
+original-imagem-aerokube,1,2,False,gpu-process,navegador: GPU,0.0069,43.6
+original-imagem-aerokube,1,2,False,podman.service,orquestrador e podman,0.0007,9.8
+original-imagem-aerokube,1,2,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,6.8
+original-imagem-aerokube,1,2,False,renderer,navegador: renderizador,0.0334,86.6
+original-imagem-aerokube,1,2,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.6
+original-imagem-aerokube,1,2,False,selenoid-upstream.service,orquestrador e podman,0.0016,15.1
+original-imagem-aerokube,1,2,False,utility,navegador: utilitários e zygote,0.0000,45.4
+original-imagem-aerokube,1,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,6.9
+original-imagem-aerokube,1,2,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.3
+original-imagem-aerokube,1,2,False,zygote,navegador: utilitários e zygote,0.0000,30.5
+original-imagem-aerokube,1,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0009,68.3
+original-imagem-aerokube,1,3,False,cat,"tela, VNC e serviços da imagem",0.0000,0.3
+original-imagem-aerokube,1,3,False,chrome,navegador: processo principal,0.0193,134.8
+original-imagem-aerokube,1,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.3
+original-imagem-aerokube,1,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0133,12.4
+original-imagem-aerokube,1,3,False,conmon,orquestrador e podman,0.0000,0.6
+original-imagem-aerokube,1,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,8.1
+original-imagem-aerokube,1,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.5
+original-imagem-aerokube,1,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,7.0
+original-imagem-aerokube,1,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.3
+original-imagem-aerokube,1,3,False,gpu-process,navegador: GPU,0.0067,43.2
+original-imagem-aerokube,1,3,False,podman.service,orquestrador e podman,0.0007,9.8
+original-imagem-aerokube,1,3,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,6.9
+original-imagem-aerokube,1,3,False,renderer,navegador: renderizador,0.0334,87.7
+original-imagem-aerokube,1,3,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.6
+original-imagem-aerokube,1,3,False,selenoid-upstream.service,orquestrador e podman,0.0015,16.1
+original-imagem-aerokube,1,3,False,utility,navegador: utilitários e zygote,0.0010,44.8
+original-imagem-aerokube,1,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,6.9
+original-imagem-aerokube,1,3,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.3
+original-imagem-aerokube,1,3,False,zygote,navegador: utilitários e zygote,0.0000,30.4
+original-imagem-aerokube,1,4,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-aerokube,1,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0009,68.4
+original-imagem-aerokube,1,4,False,cat,"tela, VNC e serviços da imagem",0.0000,0.4
+original-imagem-aerokube,1,4,False,chrome,navegador: processo principal,0.0190,135.2
+original-imagem-aerokube,1,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.3
+original-imagem-aerokube,1,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0134,12.3
+original-imagem-aerokube,1,4,False,conmon,orquestrador e podman,0.0000,0.6
+original-imagem-aerokube,1,4,False,devtools,"tela, VNC e serviços da imagem",0.0002,8.1
+original-imagem-aerokube,1,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.5
+original-imagem-aerokube,1,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,7.0
+original-imagem-aerokube,1,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.4
+original-imagem-aerokube,1,4,False,gpu-process,navegador: GPU,0.0071,40.6
+original-imagem-aerokube,1,4,False,podman.service,orquestrador e podman,0.0007,11.8
+original-imagem-aerokube,1,4,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,6.9
+original-imagem-aerokube,1,4,False,renderer,navegador: renderizador,0.0341,88.0
+original-imagem-aerokube,1,4,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.6
+original-imagem-aerokube,1,4,False,selenoid-upstream.service,orquestrador e podman,0.0016,15.9
+original-imagem-aerokube,1,4,False,utility,navegador: utilitários e zygote,0.0000,45.3
+original-imagem-aerokube,1,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,6.9
+original-imagem-aerokube,1,4,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.3
+original-imagem-aerokube,1,4,False,zygote,navegador: utilitários e zygote,0.0000,29.9
+original-imagem-aerokube,2,1,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0017,0.0
+original-imagem-aerokube,2,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0016,110.4
+original-imagem-aerokube,2,1,False,cat,"tela, VNC e serviços da imagem",0.0000,0.5
+original-imagem-aerokube,2,1,False,chrome,navegador: processo principal,0.0534,189.3
+original-imagem-aerokube,2,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.0
+original-imagem-aerokube,2,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0271,14.5
+original-imagem-aerokube,2,1,False,conmon,orquestrador e podman,0.0000,1.1
+original-imagem-aerokube,2,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,16.1
+original-imagem-aerokube,2,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.8
+original-imagem-aerokube,2,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,14.0
+original-imagem-aerokube,2,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,9.9
+original-imagem-aerokube,2,1,False,gpu-process,navegador: GPU,0.0138,66.1
+original-imagem-aerokube,2,1,False,podman.service,orquestrador e podman,0.0011,14.9
+original-imagem-aerokube,2,1,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,8.9
+original-imagem-aerokube,2,1,False,renderer,navegador: renderizador,0.0698,121.8
+original-imagem-aerokube,2,1,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.5
+original-imagem-aerokube,2,1,False,selenoid-upstream.service,orquestrador e podman,0.0027,16.1
+original-imagem-aerokube,2,1,False,utility,navegador: utilitários e zygote,0.0076,66.7
+original-imagem-aerokube,2,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,13.8
+original-imagem-aerokube,2,1,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.5
+original-imagem-aerokube,2,1,False,zygote,navegador: utilitários e zygote,0.0002,41.6
+original-imagem-aerokube,2,2,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-aerokube,2,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0014,111.6
+original-imagem-aerokube,2,2,False,cat,"tela, VNC e serviços da imagem",0.0000,0.6
+original-imagem-aerokube,2,2,False,chrome,navegador: processo principal,0.0549,183.2
+original-imagem-aerokube,2,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.0
+original-imagem-aerokube,2,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0273,14.5
+original-imagem-aerokube,2,2,False,conmon,orquestrador e podman,0.0000,1.1
+original-imagem-aerokube,2,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,16.1
+original-imagem-aerokube,2,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.8
+original-imagem-aerokube,2,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,14.0
+original-imagem-aerokube,2,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,10.0
+original-imagem-aerokube,2,2,False,gpu-process,navegador: GPU,0.0143,67.7
+original-imagem-aerokube,2,2,False,podman.service,orquestrador e podman,0.0011,14.8
+original-imagem-aerokube,2,2,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,8.7
+original-imagem-aerokube,2,2,False,renderer,navegador: renderizador,0.0698,120.2
+original-imagem-aerokube,2,2,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0002,22.5
+original-imagem-aerokube,2,2,False,selenoid-upstream.service,orquestrador e podman,0.0027,16.1
+original-imagem-aerokube,2,2,False,utility,navegador: utilitários e zygote,0.0073,65.3
+original-imagem-aerokube,2,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,13.8
+original-imagem-aerokube,2,2,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.5
+original-imagem-aerokube,2,2,False,zygote,navegador: utilitários e zygote,0.0003,42.1
+original-imagem-aerokube,2,3,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-aerokube,2,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0014,111.6
+original-imagem-aerokube,2,3,False,cat,"tela, VNC e serviços da imagem",0.0000,0.6
+original-imagem-aerokube,2,3,False,chrome,navegador: processo principal,0.0511,187.2
+original-imagem-aerokube,2,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.0
+original-imagem-aerokube,2,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0268,14.8
+original-imagem-aerokube,2,3,False,conmon,orquestrador e podman,0.0000,1.1
+original-imagem-aerokube,2,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,16.1
+original-imagem-aerokube,2,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.8
+original-imagem-aerokube,2,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,14.0
+original-imagem-aerokube,2,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,9.9
+original-imagem-aerokube,2,3,False,gpu-process,navegador: GPU,0.0135,66.0
+original-imagem-aerokube,2,3,False,podman.service,orquestrador e podman,0.0011,18.8
+original-imagem-aerokube,2,3,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,8.9
+original-imagem-aerokube,2,3,False,renderer,navegador: renderizador,0.0675,121.6
+original-imagem-aerokube,2,3,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.6
+original-imagem-aerokube,2,3,False,selenoid-upstream.service,orquestrador e podman,0.0027,15.7
+original-imagem-aerokube,2,3,False,utility,navegador: utilitários e zygote,0.0073,64.5
+original-imagem-aerokube,2,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,13.7
+original-imagem-aerokube,2,3,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.5
+original-imagem-aerokube,2,3,False,zygote,navegador: utilitários e zygote,0.0000,41.5
+original-imagem-aerokube,2,4,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-aerokube,2,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0012,111.9
+original-imagem-aerokube,2,4,False,cat,"tela, VNC e serviços da imagem",0.0000,0.6
+original-imagem-aerokube,2,4,False,chrome,navegador: processo principal,0.0495,183.1
+original-imagem-aerokube,2,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.1
+original-imagem-aerokube,2,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0269,14.8
+original-imagem-aerokube,2,4,False,conmon,orquestrador e podman,0.0000,1.1
+original-imagem-aerokube,2,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,16.1
+original-imagem-aerokube,2,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.8
+original-imagem-aerokube,2,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,14.0
+original-imagem-aerokube,2,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,9.9
+original-imagem-aerokube,2,4,False,gpu-process,navegador: GPU,0.0133,66.8
+original-imagem-aerokube,2,4,False,podman.service,orquestrador e podman,0.0010,14.8
+original-imagem-aerokube,2,4,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,9.0
+original-imagem-aerokube,2,4,False,renderer,navegador: renderizador,0.0675,119.9
+original-imagem-aerokube,2,4,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.5
+original-imagem-aerokube,2,4,False,selenoid-upstream.service,orquestrador e podman,0.0024,15.8
+original-imagem-aerokube,2,4,False,utility,navegador: utilitários e zygote,0.0067,65.0
+original-imagem-aerokube,2,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,13.8
+original-imagem-aerokube,2,4,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.5
+original-imagem-aerokube,2,4,False,zygote,navegador: utilitários e zygote,0.0000,41.8
+original-imagem-aerokube,3,1,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-aerokube,3,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0021,156.6
+original-imagem-aerokube,3,1,False,cat,"tela, VNC e serviços da imagem",0.0000,0.7
+original-imagem-aerokube,3,1,False,chrome,navegador: processo principal,0.0853,232.8
+original-imagem-aerokube,3,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.7
+original-imagem-aerokube,3,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0402,16.7
+original-imagem-aerokube,3,1,False,conmon,orquestrador e podman,0.0000,1.5
+original-imagem-aerokube,3,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,24.2
+original-imagem-aerokube,3,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.1
+original-imagem-aerokube,3,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,21.0
+original-imagem-aerokube,3,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.4
+original-imagem-aerokube,3,1,False,gpu-process,navegador: GPU,0.0209,91.2
+original-imagem-aerokube,3,1,False,podman.service,orquestrador e podman,0.0015,25.8
+original-imagem-aerokube,3,1,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,10.9
+original-imagem-aerokube,3,1,False,renderer,navegador: renderizador,0.1022,155.7
+original-imagem-aerokube,3,1,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.4
+original-imagem-aerokube,3,1,False,selenoid-upstream.service,orquestrador e podman,0.0036,16.1
+original-imagem-aerokube,3,1,False,utility,navegador: utilitários e zygote,0.0148,85.8
+original-imagem-aerokube,3,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,20.6
+original-imagem-aerokube,3,1,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.6
+original-imagem-aerokube,3,1,False,zygote,navegador: utilitários e zygote,0.0000,53.4
+original-imagem-aerokube,3,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0022,157.2
+original-imagem-aerokube,3,2,False,cat,"tela, VNC e serviços da imagem",0.0000,0.7
+original-imagem-aerokube,3,2,False,chrome,navegador: processo principal,0.0855,230.5
+original-imagem-aerokube,3,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.7
+original-imagem-aerokube,3,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0403,16.7
+original-imagem-aerokube,3,2,False,conmon,orquestrador e podman,0.0000,1.6
+original-imagem-aerokube,3,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,24.2
+original-imagem-aerokube,3,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.1
+original-imagem-aerokube,3,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,21.0
+original-imagem-aerokube,3,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.4
+original-imagem-aerokube,3,2,False,gpu-process,navegador: GPU,0.0205,91.8
+original-imagem-aerokube,3,2,False,podman.service,orquestrador e podman,0.0014,19.7
+original-imagem-aerokube,3,2,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,10.9
+original-imagem-aerokube,3,2,False,renderer,navegador: renderizador,0.1009,158.1
+original-imagem-aerokube,3,2,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.5
+original-imagem-aerokube,3,2,False,selenoid-upstream.service,orquestrador e podman,0.0035,16.1
+original-imagem-aerokube,3,2,False,utility,navegador: utilitários e zygote,0.0153,84.0
+original-imagem-aerokube,3,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,20.6
+original-imagem-aerokube,3,2,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.6
+original-imagem-aerokube,3,2,False,zygote,navegador: utilitários e zygote,0.0000,53.6
+original-imagem-aerokube,3,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0021,156.0
+original-imagem-aerokube,3,3,False,cat,"tela, VNC e serviços da imagem",0.0000,0.7
+original-imagem-aerokube,3,3,False,chrome,navegador: processo principal,0.0840,236.0
+original-imagem-aerokube,3,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.7
+original-imagem-aerokube,3,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0402,16.7
+original-imagem-aerokube,3,3,False,conmon,orquestrador e podman,0.0000,1.5
+original-imagem-aerokube,3,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,24.2
+original-imagem-aerokube,3,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.1
+original-imagem-aerokube,3,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,21.0
+original-imagem-aerokube,3,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.5
+original-imagem-aerokube,3,3,False,gpu-process,navegador: GPU,0.0207,88.6
+original-imagem-aerokube,3,3,False,podman.service,orquestrador e podman,0.0014,27.8
+original-imagem-aerokube,3,3,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,10.9
+original-imagem-aerokube,3,3,False,renderer,navegador: renderizador,0.1010,153.0
+original-imagem-aerokube,3,3,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0002,22.5
+original-imagem-aerokube,3,3,False,selenoid-upstream.service,orquestrador e podman,0.0033,15.6
+original-imagem-aerokube,3,3,False,utility,navegador: utilitários e zygote,0.0134,84.3
+original-imagem-aerokube,3,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,20.6
+original-imagem-aerokube,3,3,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.6
+original-imagem-aerokube,3,3,False,zygote,navegador: utilitários e zygote,0.0002,53.1
+original-imagem-aerokube,3,4,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-aerokube,3,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0021,155.0
+original-imagem-aerokube,3,4,False,cat,"tela, VNC e serviços da imagem",0.0000,0.7
+original-imagem-aerokube,3,4,False,chrome,navegador: processo principal,0.0828,236.5
+original-imagem-aerokube,3,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.7
+original-imagem-aerokube,3,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0398,16.4
+original-imagem-aerokube,3,4,False,conmon,orquestrador e podman,0.0000,1.5
+original-imagem-aerokube,3,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,24.2
+original-imagem-aerokube,3,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.1
+original-imagem-aerokube,3,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,21.0
+original-imagem-aerokube,3,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.4
+original-imagem-aerokube,3,4,False,gpu-process,navegador: GPU,0.0203,93.7
+original-imagem-aerokube,3,4,False,podman.service,orquestrador e podman,0.0014,25.7
+original-imagem-aerokube,3,4,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,10.8
+original-imagem-aerokube,3,4,False,renderer,navegador: renderizador,0.1002,154.5
+original-imagem-aerokube,3,4,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.5
+original-imagem-aerokube,3,4,False,selenoid-upstream.service,orquestrador e podman,0.0033,16.1
+original-imagem-aerokube,3,4,False,utility,navegador: utilitários e zygote,0.0133,84.1
+original-imagem-aerokube,3,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,20.6
+original-imagem-aerokube,3,4,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.6
+original-imagem-aerokube,3,4,False,zygote,navegador: utilitários e zygote,0.0000,53.4
+original-imagem-aerokube,4,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0029,198.0
+original-imagem-aerokube,4,1,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+original-imagem-aerokube,4,1,False,chrome,navegador: processo principal,0.1193,284.6
+original-imagem-aerokube,4,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+original-imagem-aerokube,4,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0543,18.6
+original-imagem-aerokube,4,1,False,conmon,orquestrador e podman,0.0000,1.9
+original-imagem-aerokube,4,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,32.2
+original-imagem-aerokube,4,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.4
+original-imagem-aerokube,4,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,27.9
+original-imagem-aerokube,4,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,14.8
+original-imagem-aerokube,4,1,False,gpu-process,navegador: GPU,0.0283,116.5
+original-imagem-aerokube,4,1,False,podman.service,orquestrador e podman,0.0019,32.6
+original-imagem-aerokube,4,1,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,13.0
+original-imagem-aerokube,4,1,False,renderer,navegador: renderizador,0.1403,187.0
+original-imagem-aerokube,4,1,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.3
+original-imagem-aerokube,4,1,False,selenoid-upstream.service,orquestrador e podman,0.0047,16.1
+original-imagem-aerokube,4,1,False,utility,navegador: utilitários e zygote,0.0198,104.1
+original-imagem-aerokube,4,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,27.5
+original-imagem-aerokube,4,1,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.7
+original-imagem-aerokube,4,1,False,zygote,navegador: utilitários e zygote,0.0005,64.7
+original-imagem-aerokube,4,2,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-aerokube,4,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0029,198.2
+original-imagem-aerokube,4,2,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+original-imagem-aerokube,4,2,False,chrome,navegador: processo principal,0.1174,282.1
+original-imagem-aerokube,4,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+original-imagem-aerokube,4,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0543,18.4
+original-imagem-aerokube,4,2,False,conmon,orquestrador e podman,0.0000,1.9
+original-imagem-aerokube,4,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,32.2
+original-imagem-aerokube,4,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.4
+original-imagem-aerokube,4,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,28.0
+original-imagem-aerokube,4,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,15.0
+original-imagem-aerokube,4,2,False,gpu-process,navegador: GPU,0.0279,115.8
+original-imagem-aerokube,4,2,False,podman.service,orquestrador e podman,0.0018,34.7
+original-imagem-aerokube,4,2,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,13.0
+original-imagem-aerokube,4,2,False,renderer,navegador: renderizador,0.1388,189.1
+original-imagem-aerokube,4,2,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.5
+original-imagem-aerokube,4,2,False,selenoid-upstream.service,orquestrador e podman,0.0044,15.8
+original-imagem-aerokube,4,2,False,utility,navegador: utilitários e zygote,0.0214,105.0
+original-imagem-aerokube,4,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,27.5
+original-imagem-aerokube,4,2,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.7
+original-imagem-aerokube,4,2,False,zygote,navegador: utilitários e zygote,0.0000,64.9
+original-imagem-aerokube,4,3,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-aerokube,4,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0029,198.4
+original-imagem-aerokube,4,3,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+original-imagem-aerokube,4,3,False,chrome,navegador: processo principal,0.1133,286.3
+original-imagem-aerokube,4,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+original-imagem-aerokube,4,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0529,18.4
+original-imagem-aerokube,4,3,False,conmon,orquestrador e podman,0.0000,1.9
+original-imagem-aerokube,4,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,32.2
+original-imagem-aerokube,4,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.4
+original-imagem-aerokube,4,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,27.9
+original-imagem-aerokube,4,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,15.0
+original-imagem-aerokube,4,3,False,gpu-process,navegador: GPU,0.0269,119.3
+original-imagem-aerokube,4,3,False,podman.service,orquestrador e podman,0.0017,32.7
+original-imagem-aerokube,4,3,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,12.9
+original-imagem-aerokube,4,3,False,renderer,navegador: renderizador,0.1346,186.8
+original-imagem-aerokube,4,3,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.5
+original-imagem-aerokube,4,3,False,selenoid-upstream.service,orquestrador e podman,0.0048,15.8
+original-imagem-aerokube,4,3,False,utility,navegador: utilitários e zygote,0.0200,103.5
+original-imagem-aerokube,4,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,27.4
+original-imagem-aerokube,4,3,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.7
+original-imagem-aerokube,4,3,False,zygote,navegador: utilitários e zygote,0.0002,64.8
+original-imagem-aerokube,4,4,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-aerokube,4,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0026,198.3
+original-imagem-aerokube,4,4,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+original-imagem-aerokube,4,4,False,chrome,navegador: processo principal,0.1112,283.9
+original-imagem-aerokube,4,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+original-imagem-aerokube,4,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0531,18.6
+original-imagem-aerokube,4,4,False,conmon,orquestrador e podman,0.0000,1.9
+original-imagem-aerokube,4,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,32.2
+original-imagem-aerokube,4,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.4
+original-imagem-aerokube,4,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,28.0
+original-imagem-aerokube,4,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,14.9
+original-imagem-aerokube,4,4,False,gpu-process,navegador: GPU,0.0276,117.0
+original-imagem-aerokube,4,4,False,podman.service,orquestrador e podman,0.0018,34.7
+original-imagem-aerokube,4,4,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,13.0
+original-imagem-aerokube,4,4,False,renderer,navegador: renderizador,0.1350,188.6
+original-imagem-aerokube,4,4,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.5
+original-imagem-aerokube,4,4,False,selenoid-upstream.service,orquestrador e podman,0.0048,16.1
+original-imagem-aerokube,4,4,False,utility,navegador: utilitários e zygote,0.0190,103.5
+original-imagem-aerokube,4,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,27.5
+original-imagem-aerokube,4,4,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.7
+original-imagem-aerokube,4,4,False,zygote,navegador: utilitários e zygote,0.0002,64.9
+original-imagem-aerokube,5,1,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-aerokube,5,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0038,240.6
+original-imagem-aerokube,5,1,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+original-imagem-aerokube,5,1,False,chrome,navegador: processo principal,0.1461,331.8
+original-imagem-aerokube,5,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.0
+original-imagem-aerokube,5,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0675,20.2
+original-imagem-aerokube,5,1,False,conmon,orquestrador e podman,0.0000,2.3
+original-imagem-aerokube,5,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,40.2
+original-imagem-aerokube,5,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.7
+original-imagem-aerokube,5,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,34.9
+original-imagem-aerokube,5,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,17.4
+original-imagem-aerokube,5,1,False,gpu-process,navegador: GPU,0.0354,142.1
+original-imagem-aerokube,5,1,False,podman.service,orquestrador e podman,0.0022,39.9
+original-imagem-aerokube,5,1,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,15.0
+original-imagem-aerokube,5,1,False,renderer,navegador: renderizador,0.1737,224.1
+original-imagem-aerokube,5,1,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.4
+original-imagem-aerokube,5,1,False,selenoid-upstream.service,orquestrador e podman,0.0059,15.9
+original-imagem-aerokube,5,1,False,utility,navegador: utilitários e zygote,0.0268,122.7
+original-imagem-aerokube,5,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,34.3
+original-imagem-aerokube,5,1,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.8
+original-imagem-aerokube,5,1,False,zygote,navegador: utilitários e zygote,0.0002,76.1
+original-imagem-aerokube,5,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0036,241.4
+original-imagem-aerokube,5,2,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+original-imagem-aerokube,5,2,False,chrome,navegador: processo principal,0.1446,332.3
+original-imagem-aerokube,5,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.1
+original-imagem-aerokube,5,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0671,20.4
+original-imagem-aerokube,5,2,False,conmon,orquestrador e podman,0.0000,2.3
+original-imagem-aerokube,5,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,40.2
+original-imagem-aerokube,5,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.7
+original-imagem-aerokube,5,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,34.9
+original-imagem-aerokube,5,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,17.4
+original-imagem-aerokube,5,2,False,gpu-process,navegador: GPU,0.0354,138.4
+original-imagem-aerokube,5,2,False,podman.service,orquestrador e podman,0.0022,39.7
+original-imagem-aerokube,5,2,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,15.0
+original-imagem-aerokube,5,2,False,renderer,navegador: renderizador,0.1726,223.2
+original-imagem-aerokube,5,2,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.4
+original-imagem-aerokube,5,2,False,selenoid-upstream.service,orquestrador e podman,0.0060,15.2
+original-imagem-aerokube,5,2,False,utility,navegador: utilitários e zygote,0.0272,122.6
+original-imagem-aerokube,5,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,34.3
+original-imagem-aerokube,5,2,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.8
+original-imagem-aerokube,5,2,False,zygote,navegador: utilitários e zygote,0.0003,76.3
+original-imagem-aerokube,5,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0033,241.8
+original-imagem-aerokube,5,3,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+original-imagem-aerokube,5,3,False,chrome,navegador: processo principal,0.1474,332.3
+original-imagem-aerokube,5,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.1
+original-imagem-aerokube,5,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0673,20.4
+original-imagem-aerokube,5,3,False,conmon,orquestrador e podman,0.0000,2.3
+original-imagem-aerokube,5,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,40.2
+original-imagem-aerokube,5,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.7
+original-imagem-aerokube,5,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,34.9
+original-imagem-aerokube,5,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,17.4
+original-imagem-aerokube,5,3,False,gpu-process,navegador: GPU,0.0349,141.1
+original-imagem-aerokube,5,3,False,podman.service,orquestrador e podman,0.0022,37.6
+original-imagem-aerokube,5,3,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,15.0
+original-imagem-aerokube,5,3,False,renderer,navegador: renderizador,0.1725,220.8
+original-imagem-aerokube,5,3,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.4
+original-imagem-aerokube,5,3,False,selenoid-upstream.service,orquestrador e podman,0.0058,16.1
+original-imagem-aerokube,5,3,False,utility,navegador: utilitários e zygote,0.0271,122.6
+original-imagem-aerokube,5,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,34.3
+original-imagem-aerokube,5,3,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.8
+original-imagem-aerokube,5,3,False,zygote,navegador: utilitários e zygote,0.0005,76.2
+original-imagem-aerokube,5,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0035,241.6
+original-imagem-aerokube,5,4,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+original-imagem-aerokube,5,4,False,chrome,navegador: processo principal,0.1402,333.0
+original-imagem-aerokube,5,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.1
+original-imagem-aerokube,5,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0670,20.4
+original-imagem-aerokube,5,4,False,conmon,orquestrador e podman,0.0000,2.3
+original-imagem-aerokube,5,4,False,devtools,"tela, VNC e serviços da imagem",0.0002,40.2
+original-imagem-aerokube,5,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.7
+original-imagem-aerokube,5,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,34.9
+original-imagem-aerokube,5,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,17.4
+original-imagem-aerokube,5,4,False,gpu-process,navegador: GPU,0.0342,139.0
+original-imagem-aerokube,5,4,False,podman.service,orquestrador e podman,0.0022,35.6
+original-imagem-aerokube,5,4,False,pulseaudio,"tela, VNC e serviços da imagem",0.0000,15.0
+original-imagem-aerokube,5,4,False,renderer,navegador: renderizador,0.1676,221.1
+original-imagem-aerokube,5,4,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0002,22.4
+original-imagem-aerokube,5,4,False,selenoid-upstream.service,orquestrador e podman,0.0057,16.1
+original-imagem-aerokube,5,4,False,utility,navegador: utilitários e zygote,0.0262,122.7
+original-imagem-aerokube,5,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,34.3
+original-imagem-aerokube,5,4,False,xvfb-run,"tela, VNC e serviços da imagem",0.0000,0.8
+original-imagem-aerokube,5,4,False,zygote,navegador: utilitários e zygote,0.0002,76.1
+original-imagem-ng,0,1,False,podman.service,orquestrador e podman,0.0000,0.0
+original-imagem-ng,0,1,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.7
+original-imagem-ng,0,1,False,selenoid-upstream.service,orquestrador e podman,0.0003,16.1
+original-imagem-ng,0,2,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-ng,0,2,False,podman.service,orquestrador e podman,0.0000,0.0
+original-imagem-ng,0,2,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0002,22.8
+original-imagem-ng,0,2,False,selenoid-upstream.service,orquestrador e podman,0.0000,16.1
+original-imagem-ng,0,3,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-ng,0,3,False,podman.service,orquestrador e podman,0.0000,0.0
+original-imagem-ng,0,3,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.8
+original-imagem-ng,0,3,False,selenoid-upstream.service,orquestrador e podman,0.0001,16.1
+original-imagem-ng,0,4,False,podman.service,orquestrador e podman,0.0000,0.0
+original-imagem-ng,0,4,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.8
+original-imagem-ng,0,4,False,selenoid-upstream.service,orquestrador e podman,0.0000,16.1
+original-imagem-ng,1,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0010,34.9
+original-imagem-ng,1,1,False,cat,"tela, VNC e serviços da imagem",0.0000,0.4
+original-imagem-ng,1,1,False,chrome,navegador: processo principal,0.0224,120.3
+original-imagem-ng,1,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.2
+original-imagem-ng,1,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0121,15.0
+original-imagem-ng,1,1,False,conmon,orquestrador e podman,0.0000,0.6
+original-imagem-ng,1,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,7.2
+original-imagem-ng,1,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.6
+original-imagem-ng,1,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,8.7
+original-imagem-ng,1,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.5
+original-imagem-ng,1,1,False,gpu-process,navegador: GPU,0.0084,32.8
+original-imagem-ng,1,1,False,podman.service,orquestrador e podman,0.0007,7.8
+original-imagem-ng,1,1,False,renderer,navegador: renderizador,0.0369,131.9
+original-imagem-ng,1,1,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0002,22.6
+original-imagem-ng,1,1,False,selenoid-upstream.service,orquestrador e podman,0.0016,15.8
+original-imagem-ng,1,1,False,tini,"tela, VNC e serviços da imagem",0.0000,0.2
+original-imagem-ng,1,1,False,utility,navegador: utilitários e zygote,0.0005,52.6
+original-imagem-ng,1,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,8.6
+original-imagem-ng,1,1,False,zygote,navegador: utilitários e zygote,0.0000,40.7
+original-imagem-ng,1,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0009,35.0
+original-imagem-ng,1,2,False,cat,"tela, VNC e serviços da imagem",0.0000,0.4
+original-imagem-ng,1,2,False,chrome,navegador: processo principal,0.0241,121.1
+original-imagem-ng,1,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.3
+original-imagem-ng,1,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0126,14.9
+original-imagem-ng,1,2,False,conmon,orquestrador e podman,0.0000,0.6
+original-imagem-ng,1,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,7.2
+original-imagem-ng,1,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.6
+original-imagem-ng,1,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,8.7
+original-imagem-ng,1,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.5
+original-imagem-ng,1,2,False,gpu-process,navegador: GPU,0.0083,33.1
+original-imagem-ng,1,2,False,podman.service,orquestrador e podman,0.0007,9.7
+original-imagem-ng,1,2,False,renderer,navegador: renderizador,0.0383,133.2
+original-imagem-ng,1,2,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.6
+original-imagem-ng,1,2,False,selenoid-upstream.service,orquestrador e podman,0.0017,15.4
+original-imagem-ng,1,2,False,tini,"tela, VNC e serviços da imagem",0.0000,0.2
+original-imagem-ng,1,2,False,utility,navegador: utilitários e zygote,0.0007,52.6
+original-imagem-ng,1,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,10.6
+original-imagem-ng,1,2,False,zygote,navegador: utilitários e zygote,0.0000,40.9
+original-imagem-ng,1,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0010,34.9
+original-imagem-ng,1,3,False,cat,"tela, VNC e serviços da imagem",0.0000,0.4
+original-imagem-ng,1,3,False,chrome,navegador: processo principal,0.0229,120.2
+original-imagem-ng,1,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.4
+original-imagem-ng,1,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0122,15.1
+original-imagem-ng,1,3,False,conmon,orquestrador e podman,0.0000,0.6
+original-imagem-ng,1,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,9.2
+original-imagem-ng,1,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.6
+original-imagem-ng,1,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,8.7
+original-imagem-ng,1,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.5
+original-imagem-ng,1,3,False,gpu-process,navegador: GPU,0.0084,33.1
+original-imagem-ng,1,3,False,podman.service,orquestrador e podman,0.0007,7.8
+original-imagem-ng,1,3,False,renderer,navegador: renderizador,0.0365,136.1
+original-imagem-ng,1,3,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.6
+original-imagem-ng,1,3,False,selenoid-upstream.service,orquestrador e podman,0.0011,16.1
+original-imagem-ng,1,3,False,tini,"tela, VNC e serviços da imagem",0.0000,0.2
+original-imagem-ng,1,3,False,utility,navegador: utilitários e zygote,0.0007,52.2
+original-imagem-ng,1,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,8.6
+original-imagem-ng,1,3,False,zygote,navegador: utilitários e zygote,0.0000,40.8
+original-imagem-ng,1,4,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-ng,1,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0007,35.1
+original-imagem-ng,1,4,False,cat,"tela, VNC e serviços da imagem",0.0000,0.4
+original-imagem-ng,1,4,False,chrome,navegador: processo principal,0.0226,120.5
+original-imagem-ng,1,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,2.3
+original-imagem-ng,1,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0124,15.0
+original-imagem-ng,1,4,False,conmon,orquestrador e podman,0.0000,0.6
+original-imagem-ng,1,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,9.2
+original-imagem-ng,1,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.6
+original-imagem-ng,1,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,8.7
+original-imagem-ng,1,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,7.4
+original-imagem-ng,1,4,False,gpu-process,navegador: GPU,0.0083,33.4
+original-imagem-ng,1,4,False,podman.service,orquestrador e podman,0.0007,9.7
+original-imagem-ng,1,4,False,renderer,navegador: renderizador,0.0371,134.5
+original-imagem-ng,1,4,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.6
+original-imagem-ng,1,4,False,selenoid-upstream.service,orquestrador e podman,0.0018,15.9
+original-imagem-ng,1,4,False,tini,"tela, VNC e serviços da imagem",0.0000,0.2
+original-imagem-ng,1,4,False,utility,navegador: utilitários e zygote,0.0007,53.4
+original-imagem-ng,1,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,8.6
+original-imagem-ng,1,4,False,zygote,navegador: utilitários e zygote,0.0000,42.0
+original-imagem-ng,2,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0015,66.5
+original-imagem-ng,2,1,False,cat,"tela, VNC e serviços da imagem",0.0000,0.7
+original-imagem-ng,2,1,False,chrome,navegador: processo principal,0.0622,169.0
+original-imagem-ng,2,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.0
+original-imagem-ng,2,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0244,18.1
+original-imagem-ng,2,1,False,conmon,orquestrador e podman,0.0000,1.2
+original-imagem-ng,2,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,11.5
+original-imagem-ng,2,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,1.9
+original-imagem-ng,2,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,13.0
+original-imagem-ng,2,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,9.8
+original-imagem-ng,2,1,False,gpu-process,navegador: GPU,0.0169,52.4
+original-imagem-ng,2,1,False,podman.service,orquestrador e podman,0.0011,18.7
+original-imagem-ng,2,1,False,renderer,navegador: renderizador,0.0769,204.7
+original-imagem-ng,2,1,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.5
+original-imagem-ng,2,1,False,selenoid-upstream.service,orquestrador e podman,0.0026,16.1
+original-imagem-ng,2,1,False,tini,"tela, VNC e serviços da imagem",0.0000,0.3
+original-imagem-ng,2,1,False,utility,navegador: utilitários e zygote,0.0082,76.0
+original-imagem-ng,2,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,14.9
+original-imagem-ng,2,1,False,zygote,navegador: utilitários e zygote,0.0000,56.5
+original-imagem-ng,2,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0016,66.4
+original-imagem-ng,2,2,False,cat,"tela, VNC e serviços da imagem",0.0000,0.7
+original-imagem-ng,2,2,False,chrome,navegador: processo principal,0.0465,170.9
+original-imagem-ng,2,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.1
+original-imagem-ng,2,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0247,18.4
+original-imagem-ng,2,2,False,conmon,orquestrador e podman,0.0000,1.1
+original-imagem-ng,2,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,13.5
+original-imagem-ng,2,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.0
+original-imagem-ng,2,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,11.0
+original-imagem-ng,2,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,9.8
+original-imagem-ng,2,2,False,gpu-process,navegador: GPU,0.0164,53.0
+original-imagem-ng,2,2,False,podman.service,orquestrador e podman,0.0012,12.7
+original-imagem-ng,2,2,False,renderer,navegador: renderizador,0.0745,196.3
+original-imagem-ng,2,2,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.5
+original-imagem-ng,2,2,False,selenoid-upstream.service,orquestrador e podman,0.0029,15.3
+original-imagem-ng,2,2,False,tini,"tela, VNC e serviços da imagem",0.0000,0.3
+original-imagem-ng,2,2,False,utility,navegador: utilitários e zygote,0.0014,77.6
+original-imagem-ng,2,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,16.9
+original-imagem-ng,2,2,False,zygote,navegador: utilitários e zygote,0.0000,56.7
+original-imagem-ng,2,3,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-ng,2,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0016,66.8
+original-imagem-ng,2,3,False,cat,"tela, VNC e serviços da imagem",0.0000,0.6
+original-imagem-ng,2,3,False,chrome,navegador: processo principal,0.0607,170.7
+original-imagem-ng,2,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.1
+original-imagem-ng,2,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0243,17.5
+original-imagem-ng,2,3,False,conmon,orquestrador e podman,0.0000,1.1
+original-imagem-ng,2,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,13.5
+original-imagem-ng,2,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.0
+original-imagem-ng,2,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,11.0
+original-imagem-ng,2,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,9.8
+original-imagem-ng,2,3,False,gpu-process,navegador: GPU,0.0167,53.1
+original-imagem-ng,2,3,False,podman.service,orquestrador e podman,0.0011,20.7
+original-imagem-ng,2,3,False,renderer,navegador: renderizador,0.0748,201.2
+original-imagem-ng,2,3,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.5
+original-imagem-ng,2,3,False,selenoid-upstream.service,orquestrador e podman,0.0028,15.9
+original-imagem-ng,2,3,False,tini,"tela, VNC e serviços da imagem",0.0000,0.3
+original-imagem-ng,2,3,False,utility,navegador: utilitários e zygote,0.0076,78.5
+original-imagem-ng,2,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,14.9
+original-imagem-ng,2,3,False,zygote,navegador: utilitários e zygote,0.0000,57.7
+original-imagem-ng,2,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0017,66.5
+original-imagem-ng,2,4,False,cat,"tela, VNC e serviços da imagem",0.0000,0.7
+original-imagem-ng,2,4,False,chrome,navegador: processo principal,0.0458,167.9
+original-imagem-ng,2,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.0
+original-imagem-ng,2,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0244,18.2
+original-imagem-ng,2,4,False,conmon,orquestrador e podman,0.0000,1.1
+original-imagem-ng,2,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,13.5
+original-imagem-ng,2,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.0
+original-imagem-ng,2,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,11.0
+original-imagem-ng,2,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,9.9
+original-imagem-ng,2,4,False,gpu-process,navegador: GPU,0.0166,53.0
+original-imagem-ng,2,4,False,podman.service,orquestrador e podman,0.0012,14.7
+original-imagem-ng,2,4,False,renderer,navegador: renderizador,0.0743,196.5
+original-imagem-ng,2,4,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.5
+original-imagem-ng,2,4,False,selenoid-upstream.service,orquestrador e podman,0.0024,16.1
+original-imagem-ng,2,4,False,tini,"tela, VNC e serviços da imagem",0.0000,0.3
+original-imagem-ng,2,4,False,utility,navegador: utilitários e zygote,0.0014,77.6
+original-imagem-ng,2,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,16.9
+original-imagem-ng,2,4,False,zygote,navegador: utilitários e zygote,0.0000,58.6
+original-imagem-ng,3,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0019,98.2
+original-imagem-ng,3,1,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+original-imagem-ng,3,1,False,chrome,navegador: processo principal,0.0977,215.1
+original-imagem-ng,3,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.7
+original-imagem-ng,3,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0366,20.4
+original-imagem-ng,3,1,False,conmon,orquestrador e podman,0.0000,1.5
+original-imagem-ng,3,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,15.8
+original-imagem-ng,3,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.4
+original-imagem-ng,3,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,13.3
+original-imagem-ng,3,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.2
+original-imagem-ng,3,1,False,gpu-process,navegador: GPU,0.0252,72.6
+original-imagem-ng,3,1,False,podman.service,orquestrador e podman,0.0015,27.6
+original-imagem-ng,3,1,False,renderer,navegador: renderizador,0.1124,255.9
+original-imagem-ng,3,1,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.4
+original-imagem-ng,3,1,False,selenoid-upstream.service,orquestrador e podman,0.0036,16.1
+original-imagem-ng,3,1,False,tini,"tela, VNC e serviços da imagem",0.0000,0.4
+original-imagem-ng,3,1,False,utility,navegador: utilitários e zygote,0.0142,102.1
+original-imagem-ng,3,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,23.1
+original-imagem-ng,3,1,False,zygote,navegador: utilitários e zygote,0.0000,73.5
+original-imagem-ng,3,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0024,98.0
+original-imagem-ng,3,2,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+original-imagem-ng,3,2,False,chrome,navegador: processo principal,0.0857,218.9
+original-imagem-ng,3,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.8
+original-imagem-ng,3,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0367,20.7
+original-imagem-ng,3,2,False,conmon,orquestrador e podman,0.0000,1.6
+original-imagem-ng,3,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,17.9
+original-imagem-ng,3,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.4
+original-imagem-ng,3,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,13.3
+original-imagem-ng,3,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.2
+original-imagem-ng,3,2,False,gpu-process,navegador: GPU,0.0257,72.1
+original-imagem-ng,3,2,False,podman.service,orquestrador e podman,0.0015,23.6
+original-imagem-ng,3,2,False,renderer,navegador: renderizador,0.1126,255.7
+original-imagem-ng,3,2,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.5
+original-imagem-ng,3,2,False,selenoid-upstream.service,orquestrador e podman,0.0035,15.3
+original-imagem-ng,3,2,False,tini,"tela, VNC e serviços da imagem",0.0000,0.4
+original-imagem-ng,3,2,False,utility,navegador: utilitários e zygote,0.0084,101.0
+original-imagem-ng,3,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,21.1
+original-imagem-ng,3,2,False,zygote,navegador: utilitários e zygote,0.0000,73.0
+original-imagem-ng,3,3,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-ng,3,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0022,98.1
+original-imagem-ng,3,3,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+original-imagem-ng,3,3,False,chrome,navegador: processo principal,0.0824,215.7
+original-imagem-ng,3,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.8
+original-imagem-ng,3,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0367,20.6
+original-imagem-ng,3,3,False,conmon,orquestrador e podman,0.0000,1.6
+original-imagem-ng,3,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,17.8
+original-imagem-ng,3,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.4
+original-imagem-ng,3,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,17.3
+original-imagem-ng,3,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.2
+original-imagem-ng,3,3,False,gpu-process,navegador: GPU,0.0246,72.6
+original-imagem-ng,3,3,False,podman.service,orquestrador e podman,0.0015,19.7
+original-imagem-ng,3,3,False,renderer,navegador: renderizador,0.1106,261.2
+original-imagem-ng,3,3,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.5
+original-imagem-ng,3,3,False,selenoid-upstream.service,orquestrador e podman,0.0034,16.1
+original-imagem-ng,3,3,False,tini,"tela, VNC e serviços da imagem",0.0000,0.4
+original-imagem-ng,3,3,False,utility,navegador: utilitários e zygote,0.0087,101.9
+original-imagem-ng,3,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,23.1
+original-imagem-ng,3,3,False,zygote,navegador: utilitários e zygote,0.0002,73.3
+original-imagem-ng,3,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0024,97.9
+original-imagem-ng,3,4,False,cat,"tela, VNC e serviços da imagem",0.0000,0.9
+original-imagem-ng,3,4,False,chrome,navegador: processo principal,0.0850,217.9
+original-imagem-ng,3,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,3.8
+original-imagem-ng,3,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0364,21.1
+original-imagem-ng,3,4,False,conmon,orquestrador e podman,0.0000,1.5
+original-imagem-ng,3,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,13.8
+original-imagem-ng,3,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.3
+original-imagem-ng,3,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,13.3
+original-imagem-ng,3,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,12.2
+original-imagem-ng,3,4,False,gpu-process,navegador: GPU,0.0250,71.9
+original-imagem-ng,3,4,False,podman.service,orquestrador e podman,0.0015,21.6
+original-imagem-ng,3,4,False,renderer,navegador: renderizador,0.1124,258.6
+original-imagem-ng,3,4,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.5
+original-imagem-ng,3,4,False,selenoid-upstream.service,orquestrador e podman,0.0033,16.1
+original-imagem-ng,3,4,False,tini,"tela, VNC e serviços da imagem",0.0000,0.4
+original-imagem-ng,3,4,False,utility,navegador: utilitários e zygote,0.0088,100.3
+original-imagem-ng,3,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,17.1
+original-imagem-ng,3,4,False,zygote,navegador: utilitários e zygote,0.0000,72.5
+original-imagem-ng,4,1,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-ng,4,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0029,129.4
+original-imagem-ng,4,1,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+original-imagem-ng,4,1,False,chrome,navegador: processo principal,0.1269,262.7
+original-imagem-ng,4,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+original-imagem-ng,4,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0489,23.7
+original-imagem-ng,4,1,False,conmon,orquestrador e podman,0.0000,1.9
+original-imagem-ng,4,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,20.1
+original-imagem-ng,4,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.7
+original-imagem-ng,4,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,17.6
+original-imagem-ng,4,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,14.6
+original-imagem-ng,4,1,False,gpu-process,navegador: GPU,0.0337,90.4
+original-imagem-ng,4,1,False,podman.service,orquestrador e podman,0.0019,32.5
+original-imagem-ng,4,1,False,renderer,navegador: renderizador,0.1504,321.1
+original-imagem-ng,4,1,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.4
+original-imagem-ng,4,1,False,selenoid-upstream.service,orquestrador e podman,0.0049,16.0
+original-imagem-ng,4,1,False,tini,"tela, VNC e serviços da imagem",0.0000,0.5
+original-imagem-ng,4,1,False,utility,navegador: utilitários e zygote,0.0181,127.1
+original-imagem-ng,4,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,29.4
+original-imagem-ng,4,1,False,zygote,navegador: utilitários e zygote,0.0002,87.7
+original-imagem-ng,4,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0033,129.5
+original-imagem-ng,4,2,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+original-imagem-ng,4,2,False,chrome,navegador: processo principal,0.1275,260.1
+original-imagem-ng,4,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+original-imagem-ng,4,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0485,23.2
+original-imagem-ng,4,2,False,conmon,orquestrador e podman,0.0000,1.9
+original-imagem-ng,4,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,22.2
+original-imagem-ng,4,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.7
+original-imagem-ng,4,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,17.7
+original-imagem-ng,4,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,14.5
+original-imagem-ng,4,2,False,gpu-process,navegador: GPU,0.0335,91.6
+original-imagem-ng,4,2,False,podman.service,orquestrador e podman,0.0019,30.5
+original-imagem-ng,4,2,False,renderer,navegador: renderizador,0.1479,319.9
+original-imagem-ng,4,2,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.4
+original-imagem-ng,4,2,False,selenoid-upstream.service,orquestrador e podman,0.0044,15.9
+original-imagem-ng,4,2,False,tini,"tela, VNC e serviços da imagem",0.0000,0.5
+original-imagem-ng,4,2,False,utility,navegador: utilitários e zygote,0.0179,123.0
+original-imagem-ng,4,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,27.3
+original-imagem-ng,4,2,False,zygote,navegador: utilitários e zygote,0.0002,89.1
+original-imagem-ng,4,3,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-ng,4,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0029,129.3
+original-imagem-ng,4,3,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+original-imagem-ng,4,3,False,chrome,navegador: processo principal,0.1214,263.0
+original-imagem-ng,4,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+original-imagem-ng,4,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0490,23.9
+original-imagem-ng,4,3,False,conmon,orquestrador e podman,0.0000,1.9
+original-imagem-ng,4,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,22.1
+original-imagem-ng,4,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.7
+original-imagem-ng,4,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,19.6
+original-imagem-ng,4,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,14.5
+original-imagem-ng,4,3,False,gpu-process,navegador: GPU,0.0337,91.1
+original-imagem-ng,4,3,False,podman.service,orquestrador e podman,0.0019,34.5
+original-imagem-ng,4,3,False,renderer,navegador: renderizador,0.1488,322.3
+original-imagem-ng,4,3,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.4
+original-imagem-ng,4,3,False,selenoid-upstream.service,orquestrador e podman,0.0050,16.0
+original-imagem-ng,4,3,False,tini,"tela, VNC e serviços da imagem",0.0000,0.5
+original-imagem-ng,4,3,False,utility,navegador: utilitários e zygote,0.0155,124.3
+original-imagem-ng,4,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,29.4
+original-imagem-ng,4,3,False,zygote,navegador: utilitários e zygote,0.0003,88.7
+original-imagem-ng,4,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0031,129.6
+original-imagem-ng,4,4,False,cat,"tela, VNC e serviços da imagem",0.0000,1.1
+original-imagem-ng,4,4,False,chrome,navegador: processo principal,0.1288,260.4
+original-imagem-ng,4,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,4.4
+original-imagem-ng,4,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0485,23.6
+original-imagem-ng,4,4,False,conmon,orquestrador e podman,0.0000,1.9
+original-imagem-ng,4,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,18.2
+original-imagem-ng,4,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,2.7
+original-imagem-ng,4,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,19.6
+original-imagem-ng,4,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,14.6
+original-imagem-ng,4,4,False,gpu-process,navegador: GPU,0.0335,90.8
+original-imagem-ng,4,4,False,podman.service,orquestrador e podman,0.0018,32.7
+original-imagem-ng,4,4,False,renderer,navegador: renderizador,0.1485,322.8
+original-imagem-ng,4,4,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.4
+original-imagem-ng,4,4,False,selenoid-upstream.service,orquestrador e podman,0.0050,15.9
+original-imagem-ng,4,4,False,tini,"tela, VNC e serviços da imagem",0.0000,0.5
+original-imagem-ng,4,4,False,utility,navegador: utilitários e zygote,0.0186,124.4
+original-imagem-ng,4,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,29.3
+original-imagem-ng,4,4,False,zygote,navegador: utilitários e zygote,0.0000,88.0
+original-imagem-ng,5,1,False,Xvfb,"tela, VNC e serviços da imagem",0.0043,160.9
+original-imagem-ng,5,1,False,cat,"tela, VNC e serviços da imagem",0.0000,1.3
+original-imagem-ng,5,1,False,chrome,navegador: processo principal,0.1661,303.5
+original-imagem-ng,5,1,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.1
+original-imagem-ng,5,1,False,chromedriver,"tela, VNC e serviços da imagem",0.0614,26.5
+original-imagem-ng,5,1,False,conmon,orquestrador e podman,0.0000,2.3
+original-imagem-ng,5,1,False,devtools,"tela, VNC e serviços da imagem",0.0000,20.4
+original-imagem-ng,5,1,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,3.1
+original-imagem-ng,5,1,False,fileserver,"tela, VNC e serviços da imagem",0.0000,21.9
+original-imagem-ng,5,1,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,16.9
+original-imagem-ng,5,1,False,gpu-process,navegador: GPU,0.0423,109.0
+original-imagem-ng,5,1,False,podman.service,orquestrador e podman,0.0023,39.5
+original-imagem-ng,5,1,False,renderer,navegador: renderizador,0.1902,379.1
+original-imagem-ng,5,1,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.3
+original-imagem-ng,5,1,False,selenoid-upstream.service,orquestrador e podman,0.0057,16.0
+original-imagem-ng,5,1,False,tini,"tela, VNC e serviços da imagem",0.0000,0.6
+original-imagem-ng,5,1,False,utility,navegador: utilitários e zygote,0.0251,150.8
+original-imagem-ng,5,1,False,xseld,"tela, VNC e serviços da imagem",0.0000,31.6
+original-imagem-ng,5,1,False,zygote,navegador: utilitários e zygote,0.0005,105.2
+original-imagem-ng,5,2,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-ng,5,2,False,Xvfb,"tela, VNC e serviços da imagem",0.0043,161.1
+original-imagem-ng,5,2,False,cat,"tela, VNC e serviços da imagem",0.0000,1.3
+original-imagem-ng,5,2,False,chrome,navegador: processo principal,0.1706,306.9
+original-imagem-ng,5,2,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.1
+original-imagem-ng,5,2,False,chromedriver,"tela, VNC e serviços da imagem",0.0620,26.4
+original-imagem-ng,5,2,False,conmon,orquestrador e podman,0.0000,2.3
+original-imagem-ng,5,2,False,devtools,"tela, VNC e serviços da imagem",0.0000,24.4
+original-imagem-ng,5,2,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,3.1
+original-imagem-ng,5,2,False,fileserver,"tela, VNC e serviços da imagem",0.0000,21.9
+original-imagem-ng,5,2,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,16.8
+original-imagem-ng,5,2,False,gpu-process,navegador: GPU,0.0427,109.8
+original-imagem-ng,5,2,False,podman.service,orquestrador e podman,0.0023,33.6
+original-imagem-ng,5,2,False,renderer,navegador: renderizador,0.1895,382.5
+original-imagem-ng,5,2,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.4
+original-imagem-ng,5,2,False,selenoid-upstream.service,orquestrador e podman,0.0061,15.7
+original-imagem-ng,5,2,False,tini,"tela, VNC e serviços da imagem",0.0000,0.6
+original-imagem-ng,5,2,False,utility,navegador: utilitários e zygote,0.0239,146.2
+original-imagem-ng,5,2,False,xseld,"tela, VNC e serviços da imagem",0.0000,31.6
+original-imagem-ng,5,2,False,zygote,navegador: utilitários e zygote,0.0002,104.2
+original-imagem-ng,5,3,False,927320c4587ddcb79f070d13327110a0c188f8a8df746feb7cb2b98abeb4d081-42ba4d8a16516551.service,"tela, VNC e serviços da imagem",0.0000,0.0
+original-imagem-ng,5,3,False,Xvfb,"tela, VNC e serviços da imagem",0.0043,160.9
+original-imagem-ng,5,3,False,cat,"tela, VNC e serviços da imagem",0.0000,1.3
+original-imagem-ng,5,3,False,chrome,navegador: processo principal,0.1687,304.5
+original-imagem-ng,5,3,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.1
+original-imagem-ng,5,3,False,chromedriver,"tela, VNC e serviços da imagem",0.0613,26.1
+original-imagem-ng,5,3,False,conmon,orquestrador e podman,0.0000,2.3
+original-imagem-ng,5,3,False,devtools,"tela, VNC e serviços da imagem",0.0000,24.5
+original-imagem-ng,5,3,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,3.1
+original-imagem-ng,5,3,False,fileserver,"tela, VNC e serviços da imagem",0.0000,22.0
+original-imagem-ng,5,3,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,16.8
+original-imagem-ng,5,3,False,gpu-process,navegador: GPU,0.0422,110.0
+original-imagem-ng,5,3,False,podman.service,orquestrador e podman,0.0023,31.4
+original-imagem-ng,5,3,False,renderer,navegador: renderizador,0.1890,378.5
+original-imagem-ng,5,3,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0002,22.4
+original-imagem-ng,5,3,False,selenoid-upstream.service,orquestrador e podman,0.0057,15.9
+original-imagem-ng,5,3,False,tini,"tela, VNC e serviços da imagem",0.0000,0.6
+original-imagem-ng,5,3,False,utility,navegador: utilitários e zygote,0.0256,146.5
+original-imagem-ng,5,3,False,xseld,"tela, VNC e serviços da imagem",0.0000,33.6
+original-imagem-ng,5,3,False,zygote,navegador: utilitários e zygote,0.0003,104.7
+original-imagem-ng,5,4,False,Xvfb,"tela, VNC e serviços da imagem",0.0041,161.1
+original-imagem-ng,5,4,False,cat,"tela, VNC e serviços da imagem",0.0000,1.3
+original-imagem-ng,5,4,False,chrome,navegador: processo principal,0.1670,305.8
+original-imagem-ng,5,4,False,chrome_crashpad,navegador: utilitários e zygote,0.0000,5.1
+original-imagem-ng,5,4,False,chromedriver,"tela, VNC e serviços da imagem",0.0606,26.6
+original-imagem-ng,5,4,False,conmon,orquestrador e podman,0.0000,2.3
+original-imagem-ng,5,4,False,devtools,"tela, VNC e serviços da imagem",0.0000,24.4
+original-imagem-ng,5,4,False,entrypoint.sh,"tela, VNC e serviços da imagem",0.0000,3.1
+original-imagem-ng,5,4,False,fileserver,"tela, VNC e serviços da imagem",0.0000,23.9
+original-imagem-ng,5,4,False,fluxbox,"tela, VNC e serviços da imagem",0.0000,16.9
+original-imagem-ng,5,4,False,gpu-process,navegador: GPU,0.0420,110.0
+original-imagem-ng,5,4,False,podman.service,orquestrador e podman,0.0022,37.4
+original-imagem-ng,5,4,False,renderer,navegador: renderizador,0.1856,386.8
+original-imagem-ng,5,4,False,selenoid-ui-upstream.service,"tela, VNC e serviços da imagem",0.0004,22.4
+original-imagem-ng,5,4,False,selenoid-upstream.service,orquestrador e podman,0.0059,16.1
+original-imagem-ng,5,4,False,tini,"tela, VNC e serviços da imagem",0.0000,0.6
+original-imagem-ng,5,4,False,utility,navegador: utilitários e zygote,0.0241,146.3
+original-imagem-ng,5,4,False,xseld,"tela, VNC e serviços da imagem",0.0000,31.6
+original-imagem-ng,5,4,False,zygote,navegador: utilitários e zygote,0.0003,103.3

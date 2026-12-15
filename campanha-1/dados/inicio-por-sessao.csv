@@ -1,0 +1,885 @@
+grade,carga,cache,auth,n,rep,sessao,criacao_s,navegacao_s,titulo_s,carga_s
+selenium-grid-4-classic 4.51.0,motionmark,quente,,1,1,0,0.754,0.242,0.189,0.014
+selenium-grid-4-classic 4.51.0,motionmark,quente,,1,2,0,0.759,0.234,0.197,0.018
+selenium-grid-4-classic 4.51.0,motionmark,quente,,1,3,0,0.801,0.238,0.184,0.012
+selenium-grid-4-classic 4.51.0,motionmark,quente,,1,4,0,0.754,0.246,0.206,0.017
+selenium-grid-4-classic 4.51.0,motionmark,quente,,1,5,0,0.766,0.244,0.198,0.019
+selenium-grid-4-classic 4.51.0,motionmark,quente,,2,1,0,0.783,0.251,0.184,0.013
+selenium-grid-4-classic 4.51.0,motionmark,quente,,2,1,1,0.781,0.297,0.031,0.180
+selenium-grid-4-classic 4.51.0,motionmark,quente,,2,2,0,0.808,0.240,0.205,0.025
+selenium-grid-4-classic 4.51.0,motionmark,quente,,2,2,1,0.820,0.311,0.209,0.024
+selenium-grid-4-classic 4.51.0,motionmark,quente,,2,3,0,0.752,0.228,0.207,0.017
+selenium-grid-4-classic 4.51.0,motionmark,quente,,2,3,1,0.761,0.307,0.198,0.018
+selenium-grid-4-classic 4.51.0,motionmark,quente,,2,4,0,0.763,0.272,0.185,0.015
+selenium-grid-4-classic 4.51.0,motionmark,quente,,2,4,1,0.828,0.285,0.185,0.017
+selenium-grid-4-classic 4.51.0,motionmark,quente,,2,5,0,0.759,0.232,0.182,0.017
+selenium-grid-4-classic 4.51.0,motionmark,quente,,2,5,1,0.749,0.295,0.031,0.182
+selenium-grid-4-classic 4.51.0,motionmark,quente,,3,1,0,0.802,0.253,0.039,0.182
+selenium-grid-4-classic 4.51.0,motionmark,quente,,3,1,1,0.806,0.259,0.219,0.029
+selenium-grid-4-classic 4.51.0,motionmark,quente,,3,1,2,0.883,0.383,0.233,0.023
+selenium-grid-4-classic 4.51.0,motionmark,quente,,3,2,0,0.777,0.219,0.038,0.174
+selenium-grid-4-classic 4.51.0,motionmark,quente,,3,2,1,0.791,0.265,0.210,0.019
+selenium-grid-4-classic 4.51.0,motionmark,quente,,3,2,2,0.787,0.357,0.230,0.026
+selenium-grid-4-classic 4.51.0,motionmark,quente,,3,3,0,0.820,0.236,0.192,0.014
+selenium-grid-4-classic 4.51.0,motionmark,quente,,3,3,1,0.811,0.300,0.202,0.018
+selenium-grid-4-classic 4.51.0,motionmark,quente,,3,3,2,0.855,0.359,0.231,0.022
+selenium-grid-4-classic 4.51.0,motionmark,quente,,3,4,0,0.755,0.332,0.195,0.018
+selenium-grid-4-classic 4.51.0,motionmark,quente,,3,4,1,0.800,0.245,0.043,0.181
+selenium-grid-4-classic 4.51.0,motionmark,quente,,3,4,2,0.883,0.285,0.246,0.047
+selenium-grid-4-classic 4.51.0,motionmark,quente,,3,5,0,0.752,0.252,0.189,0.018
+selenium-grid-4-classic 4.51.0,motionmark,quente,,3,5,1,0.838,0.271,0.048,0.188
+selenium-grid-4-classic 4.51.0,motionmark,quente,,3,5,2,0.916,0.384,0.233,0.024
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,1,0,0.755,0.233,0.039,0.188
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,1,1,0.811,0.313,0.203,0.020
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,1,2,0.857,0.443,0.208,0.029
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,1,3,0.954,0.454,0.310,0.034
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,2,0,0.757,0.227,0.199,0.017
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,2,1,0.768,0.283,0.040,0.178
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,2,2,0.819,0.373,0.222,0.015
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,2,3,0.861,0.381,0.289,0.047
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,3,0,0.799,0.250,0.043,0.164
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,3,1,0.837,0.268,0.046,0.189
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,3,2,0.834,0.318,0.241,0.024
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,3,3,0.949,0.362,0.326,0.027
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,4,0,0.784,0.226,0.177,0.016
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,4,1,0.773,0.256,0.044,0.167
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,4,2,0.843,0.376,0.216,0.025
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,4,3,0.933,0.442,0.255,0.055
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,5,0,0.738,0.224,0.041,0.170
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,5,1,0.794,0.302,0.204,0.018
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,5,2,0.973,0.341,0.236,0.026
+selenium-grid-4-classic 4.51.0,motionmark,quente,,4,5,3,0.927,0.339,0.356,0.040
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,1,0,0.850,0.251,0.037,0.175
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,1,1,0.761,0.319,0.252,0.017
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,1,2,0.940,0.319,0.232,0.020
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,1,3,0.958,0.510,0.256,0.026
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,1,4,1.221,0.624,0.344,0.030
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,2,0,0.764,0.254,0.208,0.018
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,2,1,0.860,0.303,0.203,0.030
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,2,2,0.932,0.360,0.222,0.025
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,2,3,0.935,0.484,0.299,0.024
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,2,4,1.168,0.580,0.372,0.027
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,3,0,0.762,0.251,0.176,0.018
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,3,1,0.725,0.284,0.198,0.020
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,3,2,0.841,0.342,0.223,0.027
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,3,3,0.891,0.341,0.262,0.027
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,3,4,1.109,0.469,0.289,0.048
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,4,0,0.795,0.226,0.187,0.019
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,4,1,0.775,0.270,0.038,0.183
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,4,2,0.883,0.415,0.204,0.029
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,4,3,0.918,0.412,0.326,0.053
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,4,4,1.185,0.485,0.301,0.105
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,5,0,0.761,0.231,0.185,0.017
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,5,1,0.786,0.245,0.220,0.016
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,5,2,0.820,0.361,0.231,0.018
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,5,3,0.859,0.401,0.255,0.040
+selenium-grid-4-classic 4.51.0,motionmark,quente,,5,5,4,1.227,0.476,0.262,0.028
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,1,1,0,6.663,0.271,0.191,0.029
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,1,2,0,6.689,0.293,0.180,0.028
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,1,3,0,7.940,0.285,0.188,0.039
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,1,4,0,6.836,0.283,0.189,0.028
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,1,5,0,7.706,0.263,0.187,0.033
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,2,1,0,7.960,0.286,0.204,0.025
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,2,1,1,7.348,0.307,0.201,0.037
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,2,2,0,6.634,0.262,0.179,0.025
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,2,2,1,6.782,0.329,0.188,0.038
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,2,3,0,7.737,0.268,0.187,0.029
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,2,3,1,7.322,0.331,0.205,0.031
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,2,4,0,6.616,0.308,0.190,0.032
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,2,4,1,6.860,0.322,0.197,0.049
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,2,5,0,8.089,0.282,0.197,0.034
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,2,5,1,7.341,0.398,0.044,0.185
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,3,1,0,6.791,0.284,0.199,0.024
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,3,1,1,7.300,0.385,0.213,0.047
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,3,1,2,7.505,0.399,0.207,0.048
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,3,2,0,7.676,0.291,0.183,0.036
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,3,2,1,7.250,0.344,0.200,0.034
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,3,2,2,7.765,0.349,0.200,0.044
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,3,3,0,6.713,0.282,0.186,0.033
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,3,3,1,7.362,0.319,0.185,0.029
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,3,3,2,9.018,0.465,0.053,0.166
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,3,4,0,7.574,0.303,0.183,0.029
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,3,4,1,7.480,0.335,0.175,0.029
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,3,4,2,7.655,0.461,0.225,0.044
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,3,5,0,6.771,0.310,0.177,0.029
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,3,5,1,7.216,0.331,0.211,0.033
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,3,5,2,8.892,0.404,0.212,0.030
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,1,0,6.647,0.323,0.186,0.030
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,1,1,6.807,0.328,0.211,0.051
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,1,2,7.459,0.372,0.206,0.046
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,1,3,8.931,0.578,0.291,0.055
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,2,0,7.873,0.315,0.206,0.033
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,2,1,7.389,0.373,0.214,0.031
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,2,2,8.602,0.556,0.205,0.036
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,2,3,8.479,0.419,0.273,0.061
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,3,0,6.613,0.293,0.209,0.027
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,3,1,7.248,0.328,0.209,0.040
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,3,2,8.968,0.487,0.234,0.038
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,3,3,9.014,0.600,0.310,0.044
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,4,0,7.951,0.291,0.202,0.033
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,4,1,7.228,0.332,0.204,0.032
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,4,2,9.036,0.411,0.212,0.037
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,4,3,8.567,0.382,0.227,0.045
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,5,0,6.686,0.306,0.183,0.028
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,5,1,7.280,0.302,0.215,0.038
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,5,2,8.839,0.316,0.249,0.039
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,4,5,3,8.406,0.448,0.317,0.050
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,1,0,22.016,0.805,0.067,0.032
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,1,1,7.007,0.307,0.207,0.043
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,1,2,8.685,0.405,0.251,0.040
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,1,3,9.090,0.450,0.350,0.055
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,1,4,12.058,0.504,0.073,0.233
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,2,0,7.750,0.266,0.189,0.027
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,2,1,7.294,0.305,0.179,0.031
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,2,2,8.593,0.537,0.198,0.072
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,2,3,8.515,0.397,0.250,0.058
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,2,4,12.619,0.925,0.276,0.057
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,3,0,7.029,0.281,0.192,0.031
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,3,1,7.272,0.298,0.203,0.028
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,3,2,8.932,0.348,0.234,0.036
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,3,3,8.863,0.672,0.282,0.053
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,3,4,13.095,0.796,0.323,0.060
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,4,0,6.644,0.339,0.039,0.177
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,4,1,7.418,0.313,0.205,0.039
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,4,2,7.657,0.352,0.214,0.056
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,4,3,8.982,0.441,0.210,0.081
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,4,4,11.989,0.749,0.284,0.052
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,5,0,6.598,0.259,0.194,0.027
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,5,1,6.755,0.333,0.207,0.037
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,5,2,7.565,0.365,0.213,0.038
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,5,3,8.927,0.517,0.231,0.044
+selenium-grid-4-dynamic 4.51.0,motionmark,quente,,5,5,4,12.277,0.938,0.398,0.061
+selenium-grid-4-classic 4.51.0,speedometer,quente,,1,1,0,0.774,0.316,0.268,0.258
+selenium-grid-4-classic 4.51.0,speedometer,quente,,1,2,0,0.785,0.296,0.216,0.092
+selenium-grid-4-classic 4.51.0,speedometer,quente,,1,3,0,1.135,0.368,0.266,0.230
+selenium-grid-4-classic 4.51.0,speedometer,quente,,1,4,0,0.855,0.510,0.063,0.086
+selenium-grid-4-classic 4.51.0,speedometer,quente,,1,5,0,1.111,0.368,0.242,0.280
+selenium-grid-4-classic 4.51.0,speedometer,quente,,2,1,0,1.053,0.301,0.233,0.086
+selenium-grid-4-classic 4.51.0,speedometer,quente,,2,1,1,0.874,0.423,0.265,0.125
+selenium-grid-4-classic 4.51.0,speedometer,quente,,2,2,0,0.731,0.321,0.217,0.103
+selenium-grid-4-classic 4.51.0,speedometer,quente,,2,2,1,0.829,0.683,0.168,0.371
+selenium-grid-4-classic 4.51.0,speedometer,quente,,2,3,0,1.117,0.494,0.092,0.303
+selenium-grid-4-classic 4.51.0,speedometer,quente,,2,3,1,0.987,0.641,0.204,0.305
+selenium-grid-4-classic 4.51.0,speedometer,quente,,2,4,0,0.772,0.491,0.100,0.091
+selenium-grid-4-classic 4.51.0,speedometer,quente,,2,4,1,0.905,0.631,0.152,0.272
+selenium-grid-4-classic 4.51.0,speedometer,quente,,2,5,0,0.949,0.484,0.099,0.260
+selenium-grid-4-classic 4.51.0,speedometer,quente,,2,5,1,0.908,0.435,0.271,0.322
+selenium-grid-4-classic 4.51.0,speedometer,quente,,3,1,0,0.776,0.313,0.283,0.258
+selenium-grid-4-classic 4.51.0,speedometer,quente,,3,1,1,0.870,0.623,0.208,0.283
+selenium-grid-4-classic 4.51.0,speedometer,quente,,3,1,2,1.209,0.879,0.273,0.547
+selenium-grid-4-classic 4.51.0,speedometer,quente,,3,2,0,0.966,0.315,0.249,0.287
+selenium-grid-4-classic 4.51.0,speedometer,quente,,3,2,1,0.896,0.587,0.140,0.333
+selenium-grid-4-classic 4.51.0,speedometer,quente,,3,2,2,1.166,0.840,0.266,0.338
+selenium-grid-4-classic 4.51.0,speedometer,quente,,3,3,0,0.759,0.457,0.137,0.256
+selenium-grid-4-classic 4.51.0,speedometer,quente,,3,3,1,0.901,0.418,0.244,0.138
+selenium-grid-4-classic 4.51.0,speedometer,quente,,3,3,2,1.210,0.744,0.262,0.330
+selenium-grid-4-classic 4.51.0,speedometer,quente,,3,4,0,0.968,0.472,0.068,0.083
+selenium-grid-4-classic 4.51.0,speedometer,quente,,3,4,1,0.833,0.489,0.274,0.272
+selenium-grid-4-classic 4.51.0,speedometer,quente,,3,4,2,1.060,1.038,0.022,0.089
+selenium-grid-4-classic 4.51.0,speedometer,quente,,3,5,0,1.027,0.345,0.203,0.090
+selenium-grid-4-classic 4.51.0,speedometer,quente,,3,5,1,0.897,0.400,0.278,0.325
+selenium-grid-4-classic 4.51.0,speedometer,quente,,3,5,2,1.198,0.569,0.410,0.382
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,1,0,0.992,0.323,0.218,0.054
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,1,1,0.891,0.452,0.296,0.300
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,1,2,1.233,0.584,0.376,0.346
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,1,3,1.786,0.796,0.293,0.843
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,2,0,1.107,0.339,0.231,0.127
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,2,1,0.878,0.486,0.306,0.111
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,2,2,1.035,0.570,0.410,0.336
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,2,3,1.893,0.993,0.691,0.451
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,3,0,0.763,0.301,0.209,0.133
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,3,1,0.888,0.586,0.132,0.253
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,3,2,1.316,0.532,0.480,0.311
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,3,3,1.368,0.809,0.391,0.277
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,4,0,1.111,0.360,0.212,0.061
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,4,1,0.854,0.658,0.233,0.253
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,4,2,1.098,0.813,0.083,0.429
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,4,3,1.812,0.734,0.411,0.578
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,5,0,0.765,0.342,0.210,0.046
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,5,1,0.868,0.409,0.253,0.075
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,5,2,1.138,0.756,0.223,0.364
+selenium-grid-4-classic 4.51.0,speedometer,quente,,4,5,3,1.500,1.060,0.082,0.479
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,1,0,0.888,0.326,0.246,0.249
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,1,1,0.925,0.363,0.289,0.125
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,1,2,1.132,0.607,0.631,0.208
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,1,3,1.498,1.015,0.317,0.424
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,1,4,1.893,1.355,0.311,0.550
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,2,0,1.215,0.348,0.207,0.095
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,2,1,0.865,0.466,0.267,0.162
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,2,2,1.257,0.644,0.460,0.394
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,2,3,1.757,0.715,0.409,0.177
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,2,4,1.821,1.424,0.672,0.787
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,3,0,0.979,0.321,0.223,0.293
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,3,1,0.993,0.476,0.399,0.274
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,3,2,1.292,0.746,0.259,0.271
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,3,3,1.589,0.645,0.539,0.526
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,3,4,2.101,0.684,0.631,0.168
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,4,0,0.749,0.307,0.209,0.041
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,4,1,0.864,0.454,0.286,0.252
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,4,2,1.268,0.783,0.389,0.278
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,4,3,1.635,1.076,0.231,0.468
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,4,4,2.368,1.184,0.228,0.626
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,5,0,0.732,0.459,0.060,0.257
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,5,1,0.934,0.571,0.100,0.332
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,5,2,1.197,0.544,0.403,0.317
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,5,3,1.902,1.036,0.271,0.340
+selenium-grid-4-classic 4.51.0,speedometer,quente,,5,5,4,2.340,1.435,0.318,0.293
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,1,1,0,6.987,0.355,0.220,0.108
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,1,2,0,7.951,0.377,0.228,0.113
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,1,3,0,7.895,0.529,0.057,0.119
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,1,4,0,6.931,0.314,0.231,0.276
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,1,5,0,7.980,0.349,0.221,0.093
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,2,1,0,7.259,0.577,0.061,0.111
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,2,1,1,8.272,0.473,0.233,0.360
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,2,2,0,7.006,0.362,0.238,0.082
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,2,2,1,8.373,0.454,0.255,0.163
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,2,3,0,7.875,0.370,0.220,0.098
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,2,3,1,8.259,0.489,0.344,0.105
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,2,4,0,6.968,0.353,0.214,0.099
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,2,4,1,8.278,0.643,0.184,0.375
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,2,5,0,7.790,0.364,0.259,0.311
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,2,5,1,8.464,0.533,0.262,0.136
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,3,1,0,6.791,0.333,0.199,0.138
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,3,1,1,8.366,0.531,0.234,0.152
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,3,1,2,10.607,0.752,0.379,0.352
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,3,2,0,7.963,0.368,0.227,0.112
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,3,2,1,8.785,0.671,0.101,0.332
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,3,2,2,11.255,0.641,0.309,0.198
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,3,3,0,7.317,0.409,0.247,0.325
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,3,3,1,8.571,0.633,0.181,0.282
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,3,3,2,11.128,0.950,0.194,0.306
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,3,4,0,7.930,0.366,0.199,0.094
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,3,4,1,8.400,0.541,0.383,0.303
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,3,4,2,10.816,0.952,0.239,0.365
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,3,5,0,8.125,0.529,0.129,0.319
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,3,5,1,8.556,0.499,0.254,0.098
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,3,5,2,10.742,1.132,0.137,0.455
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,1,0,7.764,0.335,0.210,0.095
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,1,1,8.327,0.498,0.298,0.372
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,1,2,11.078,1.008,0.250,0.336
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,1,3,17.353,2.135,0.262,1.384
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,2,0,7.347,0.422,0.202,0.269
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,2,1,8.579,0.679,0.086,0.146
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,2,2,11.035,0.899,0.230,0.326
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,2,3,20.531,3.538,1.882,3.179
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,3,0,7.857,0.508,0.108,0.405
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,3,1,8.453,0.608,0.301,0.308
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,3,2,10.753,0.800,0.269,0.339
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,3,3,17.743,2.376,0.943,0.933
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,5,0,7.761,0.373,0.210,0.103
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,5,1,8.207,0.761,0.083,0.333
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,5,2,10.939,0.941,0.147,0.152
+selenium-grid-4-dynamic 4.51.0,speedometer,quente,,4,5,3,19.130,3.346,1.347,5.178
+selenium-grid-4-classic 4.51.0,todomvc,quente,,1,1,0,0.818,0.216,0.025,0.020
+selenium-grid-4-classic 4.51.0,todomvc,quente,,1,2,0,0.815,0.199,0.015,0.013
+selenium-grid-4-classic 4.51.0,todomvc,quente,,1,3,0,0.817,0.195,0.013,0.012
+selenium-grid-4-classic 4.51.0,todomvc,quente,,1,4,0,0.797,0.219,0.014,0.011
+selenium-grid-4-classic 4.51.0,todomvc,quente,,1,5,0,0.794,0.191,0.027,0.012
+selenium-grid-4-classic 4.51.0,todomvc,quente,,2,1,0,0.819,0.189,0.021,0.017
+selenium-grid-4-classic 4.51.0,todomvc,quente,,2,1,1,0.819,0.223,0.020,0.020
+selenium-grid-4-classic 4.51.0,todomvc,quente,,2,2,0,0.784,0.201,0.027,0.015
+selenium-grid-4-classic 4.51.0,todomvc,quente,,2,2,1,0.814,0.173,0.016,0.013
+selenium-grid-4-classic 4.51.0,todomvc,quente,,2,3,0,0.778,0.188,0.014,0.012
+selenium-grid-4-classic 4.51.0,todomvc,quente,,2,3,1,0.738,0.203,0.017,0.014
+selenium-grid-4-classic 4.51.0,todomvc,quente,,2,4,0,0.829,0.200,0.018,0.013
+selenium-grid-4-classic 4.51.0,todomvc,quente,,2,4,1,0.811,0.194,0.014,0.013
+selenium-grid-4-classic 4.51.0,todomvc,quente,,2,5,0,0.790,0.194,0.011,0.011
+selenium-grid-4-classic 4.51.0,todomvc,quente,,2,5,1,0.781,0.197,0.020,0.014
+selenium-grid-4-classic 4.51.0,todomvc,quente,,3,1,0,0.816,0.217,0.018,0.023
+selenium-grid-4-classic 4.51.0,todomvc,quente,,3,1,1,0.800,0.219,0.019,0.016
+selenium-grid-4-classic 4.51.0,todomvc,quente,,3,1,2,0.770,0.213,0.020,0.015
+selenium-grid-4-classic 4.51.0,todomvc,quente,,3,2,0,0.763,0.240,0.027,0.014
+selenium-grid-4-classic 4.51.0,todomvc,quente,,3,2,1,0.774,0.203,0.021,0.014
+selenium-grid-4-classic 4.51.0,todomvc,quente,,3,2,2,0.774,0.204,0.014,0.016
+selenium-grid-4-classic 4.51.0,todomvc,quente,,3,3,0,0.766,0.208,0.019,0.015
+selenium-grid-4-classic 4.51.0,todomvc,quente,,3,3,1,0.791,0.196,0.019,0.012
+selenium-grid-4-classic 4.51.0,todomvc,quente,,3,3,2,0.758,0.189,0.020,0.017
+selenium-grid-4-classic 4.51.0,todomvc,quente,,3,4,0,0.777,0.193,0.016,0.010
+selenium-grid-4-classic 4.51.0,todomvc,quente,,3,4,1,0.772,0.195,0.017,0.015
+selenium-grid-4-classic 4.51.0,todomvc,quente,,3,4,2,0.728,0.215,0.014,0.025
+selenium-grid-4-classic 4.51.0,todomvc,quente,,3,5,0,0.791,0.206,0.012,0.013
+selenium-grid-4-classic 4.51.0,todomvc,quente,,3,5,1,0.818,0.214,0.016,0.011
+selenium-grid-4-classic 4.51.0,todomvc,quente,,3,5,2,0.777,0.184,0.018,0.018
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,1,0,0.787,0.196,0.016,0.013
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,1,1,0.804,0.195,0.019,0.013
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,1,2,0.764,0.174,0.039,0.027
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,1,3,0.836,0.221,0.025,0.016
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,2,0,0.811,0.199,0.023,0.012
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,2,1,0.769,0.182,0.014,0.016
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,2,2,0.747,0.185,0.016,0.016
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,2,3,0.783,0.186,0.019,0.012
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,3,0,0.797,0.212,0.018,0.022
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,3,1,0.773,0.209,0.016,0.012
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,3,2,0.776,0.210,0.013,0.012
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,3,3,0.785,0.180,0.021,0.012
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,4,0,0.762,0.204,0.015,0.011
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,4,1,0.782,0.172,0.019,0.015
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,4,2,0.766,0.192,0.019,0.016
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,4,3,0.770,0.182,0.016,0.015
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,5,0,0.769,0.196,0.016,0.014
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,5,1,0.758,0.230,0.017,0.012
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,5,2,0.766,0.194,0.018,0.015
+selenium-grid-4-classic 4.51.0,todomvc,quente,,4,5,3,0.799,0.207,0.019,0.012
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,1,0,2.109,0.333,0.031,0.018
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,1,1,0.863,0.254,0.027,0.020
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,1,2,0.849,0.269,0.026,0.020
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,1,3,0.857,0.226,0.031,0.029
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,1,4,0.863,0.210,0.030,0.027
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,2,0,0.803,0.203,0.018,0.019
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,2,1,0.802,0.200,0.019,0.018
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,2,2,0.812,0.207,0.015,0.016
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,2,3,0.795,0.214,0.017,0.016
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,2,4,0.833,0.191,0.015,0.013
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,3,0,0.789,0.189,0.013,0.013
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,3,1,0.822,0.198,0.014,0.011
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,3,2,0.750,0.178,0.034,0.022
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,3,3,0.804,0.201,0.019,0.014
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,3,4,0.729,0.181,0.022,0.027
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,4,0,0.796,0.189,0.016,0.015
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,4,1,0.794,0.182,0.019,0.013
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,4,2,0.734,0.190,0.013,0.011
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,4,3,0.775,0.202,0.026,0.012
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,4,4,0.782,0.196,0.028,0.022
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,5,0,0.777,0.207,0.021,0.011
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,5,1,0.807,0.182,0.016,0.017
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,5,2,0.823,0.222,0.015,0.012
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,5,3,0.808,0.215,0.018,0.012
+selenium-grid-4-classic 4.51.0,todomvc,quente,,5,5,4,0.776,0.206,0.018,0.013
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,1,1,0,6.681,0.259,0.023,0.019
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,1,2,0,6.926,0.263,0.020,0.017
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,1,3,0,8.003,0.241,0.019,0.019
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,1,4,0,6.844,0.270,0.020,0.018
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,1,5,0,7.729,0.229,0.021,0.021
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,2,1,0,7.892,0.250,0.020,0.018
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,2,1,1,6.604,0.228,0.022,0.018
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,2,2,0,6.714,0.250,0.023,0.025
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,2,2,1,6.774,0.253,0.021,0.017
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,2,3,0,7.977,0.251,0.020,0.022
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,2,3,1,6.616,0.224,0.021,0.018
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,2,4,0,6.811,0.272,0.021,0.018
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,2,4,1,6.717,0.265,0.021,0.021
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,2,5,0,7.913,0.257,0.019,0.018
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,2,5,1,6.686,0.245,0.018,0.016
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,3,1,0,6.842,0.264,0.026,0.021
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,3,1,1,6.730,0.252,0.020,0.020
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,3,1,2,7.047,0.458,0.027,0.022
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,3,2,0,7.599,0.248,0.019,0.022
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,3,2,1,6.591,0.229,0.020,0.018
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,3,2,2,7.159,0.344,0.029,0.023
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,3,3,0,6.885,0.279,0.025,0.020
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,3,3,1,6.682,0.239,0.020,0.018
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,3,3,2,7.540,0.379,0.036,0.028
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,3,4,0,7.622,0.270,0.019,0.020
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,3,4,1,6.784,0.262,0.021,0.019
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,3,4,2,7.171,0.350,0.029,0.036
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,3,5,0,6.724,0.251,0.021,0.018
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,3,5,1,6.879,0.276,0.019,0.019
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,3,5,2,7.057,0.398,0.028,0.030
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,1,0,6.712,0.289,0.025,0.022
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,1,1,6.727,0.251,0.022,0.018
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,1,2,7.014,0.486,0.045,0.041
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,1,3,8.037,0.309,0.024,0.027
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,2,0,7.850,0.226,0.025,0.019
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,2,1,6.693,0.259,0.023,0.021
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,2,2,6.964,0.341,0.034,0.031
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,2,3,7.820,0.327,0.025,0.026
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,3,0,6.797,0.242,0.020,0.018
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,3,1,6.812,0.234,0.022,0.023
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,3,2,6.968,0.340,0.040,0.030
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,3,3,7.723,0.444,0.024,0.024
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,4,0,7.810,0.244,0.032,0.022
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,4,1,6.585,0.258,0.019,0.017
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,4,2,7.032,0.335,0.035,0.027
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,4,3,7.705,0.277,0.032,0.020
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,5,0,6.726,0.212,0.026,0.019
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,5,1,6.600,0.226,0.018,0.019
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,5,2,7.269,0.424,0.023,0.027
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,4,5,3,8.026,0.350,0.023,0.030
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,1,0,6.998,0.289,0.027,0.020
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,1,1,6.803,0.225,0.022,0.019
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,1,2,7.038,0.525,0.041,0.047
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,1,3,7.981,0.324,0.027,0.025
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,1,4,8.278,0.268,0.028,0.025
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,2,0,7.757,0.232,0.020,0.018
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,2,1,6.645,0.252,0.021,0.018
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,2,2,6.939,0.307,0.031,0.039
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,2,3,7.919,0.293,0.041,0.032
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,2,4,8.377,0.262,0.024,0.023
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,3,0,6.730,0.240,0.019,0.018
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,3,1,6.667,0.244,0.026,0.019
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,3,2,6.918,0.351,0.029,0.025
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,3,3,7.883,0.299,0.043,0.032
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,3,4,8.921,0.255,0.022,0.019
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,4,0,6.699,0.240,0.020,0.020
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,4,1,6.620,0.233,0.019,0.017
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,4,2,7.120,0.352,0.027,0.048
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,4,3,7.777,0.397,0.030,0.029
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,4,4,8.734,0.273,0.020,0.018
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,5,0,6.691,0.342,0.023,0.021
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,5,1,6.704,0.250,0.018,0.016
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,5,2,7.719,0.304,0.029,0.031
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,5,3,7.570,0.291,0.021,0.021
+selenium-grid-4-dynamic 4.51.0,todomvc,quente,,5,5,4,8.595,0.271,0.022,0.022
+selenium-grid-4-dynamic 4.51.0,motionmark,frio,,1,1,0,8.549,0.313,0.210,0.031
+selenium-grid-4-dynamic 4.51.0,motionmark,frio,,1,2,0,8.537,0.259,0.222,0.023
+selenium-grid-4-dynamic 4.51.0,motionmark,frio,,1,3,0,8.159,0.284,0.034,0.168
+selenium-grid-4-dynamic 4.51.0,todomvc,frio,,1,1,0,8.490,0.268,0.019,0.017
+selenium-grid-4-dynamic 4.51.0,todomvc,frio,,1,2,0,8.194,0.257,0.019,0.017
+selenium-grid-4-dynamic 4.51.0,todomvc,frio,,1,3,0,8.508,0.255,0.018,0.017
+selenium-grid-4-dynamic 4.51.0,speedometer,frio,,1,1,0,8.441,0.373,0.224,0.100
+selenium-grid-4-dynamic 4.51.0,speedometer,frio,,1,2,0,8.093,0.332,0.205,0.105
+selenium-grid-4-dynamic 4.51.0,speedometer,frio,,1,3,0,8.253,0.482,0.060,0.104
+selenium-grid-4-classic 4.51.0,todomvc,frio,,1,1,0,1.665,0.227,0.016,0.012
+selenium-grid-4-classic 4.51.0,todomvc,frio,,1,2,0,1.321,0.228,0.016,0.014
+selenium-grid-4-classic 4.51.0,todomvc,frio,,1,3,0,1.333,0.217,0.015,0.017
+selenium-grid-4-classic 4.51.0,motionmark,frio,,1,1,0,1.596,0.248,0.186,0.017
+selenium-grid-4-classic 4.51.0,motionmark,frio,,1,2,0,1.325,0.294,0.215,0.018
+selenium-grid-4-classic 4.51.0,motionmark,frio,,1,3,0,1.520,0.243,0.033,0.182
+selenium-grid-4-classic 4.51.0,speedometer,frio,,1,1,0,1.429,0.345,0.231,0.050
+selenium-grid-4-classic 4.51.0,speedometer,frio,,1,2,0,1.523,0.510,0.111,0.264
+selenium-grid-4-classic 4.51.0,speedometer,frio,,1,3,0,1.301,0.379,0.261,0.241
+selenoid-ng,motionmark,quente,token,1,1,0,1.595,0.224,0.199,0.029
+selenoid-ng,motionmark,quente,token,1,2,0,1.583,0.264,0.210,0.014
+selenoid-ng,motionmark,quente,token,1,3,0,1.743,0.262,0.196,0.014
+selenoid-ng,motionmark,quente,token,1,4,0,1.883,0.221,0.196,0.015
+selenoid-ng,motionmark,quente,token,1,5,0,1.714,0.229,0.197,0.018
+selenoid-ng,motionmark,quente,token,2,1,0,1.603,0.229,0.197,0.015
+selenoid-ng,motionmark,quente,token,2,1,1,1.638,0.241,0.049,0.183
+selenoid-ng,motionmark,quente,token,2,2,0,1.968,0.208,0.233,0.015
+selenoid-ng,motionmark,quente,token,2,2,1,1.571,0.256,0.222,0.039
+selenoid-ng,motionmark,quente,token,2,3,0,1.754,0.237,0.212,0.017
+selenoid-ng,motionmark,quente,token,2,3,1,1.906,0.225,0.038,0.226
+selenoid-ng,motionmark,quente,token,2,4,0,2.106,0.263,0.198,0.025
+selenoid-ng,motionmark,quente,token,2,4,1,1.662,0.274,0.225,0.031
+selenoid-ng,motionmark,quente,token,2,5,0,1.744,0.223,0.229,0.014
+selenoid-ng,motionmark,quente,token,2,5,1,1.794,0.273,0.215,0.009
+selenoid-ng,motionmark,quente,token,3,1,0,1.826,0.236,0.204,0.014
+selenoid-ng,motionmark,quente,token,3,1,1,1.611,0.274,0.215,0.016
+selenoid-ng,motionmark,quente,token,3,1,2,2.085,0.318,0.266,0.035
+selenoid-ng,motionmark,quente,token,3,2,0,1.605,0.226,0.201,0.025
+selenoid-ng,motionmark,quente,token,3,2,1,1.648,0.325,0.230,0.026
+selenoid-ng,motionmark,quente,token,3,2,2,1.764,0.321,0.254,0.022
+selenoid-ng,motionmark,quente,token,3,3,0,1.655,0.232,0.205,0.018
+selenoid-ng,motionmark,quente,token,3,3,1,2.419,0.284,0.212,0.014
+selenoid-ng,motionmark,quente,token,3,3,2,1.811,0.333,0.274,0.052
+selenoid-ng,motionmark,quente,token,3,5,0,1.801,0.231,0.028,0.195
+selenoid-ng,motionmark,quente,token,3,5,1,1.936,0.255,0.235,0.025
+selenoid-ng,motionmark,quente,token,3,5,2,1.830,0.307,0.230,0.018
+selenoid-ng,motionmark,quente,token,4,2,0,1.605,0.262,0.198,0.016
+selenoid-ng,motionmark,quente,token,4,2,1,1.632,0.263,0.041,0.211
+selenoid-ng,motionmark,quente,token,4,2,2,2.066,0.313,0.053,0.205
+selenoid-ng,motionmark,quente,token,4,2,3,1.951,0.385,0.472,0.040
+selenoid-ng,motionmark,quente,token,4,3,0,1.974,0.236,0.195,0.023
+selenoid-ng,motionmark,quente,token,4,3,1,1.645,0.305,0.202,0.030
+selenoid-ng,motionmark,quente,token,4,3,2,1.886,0.365,0.252,0.033
+selenoid-ng,motionmark,quente,token,4,3,3,2.083,0.532,0.287,0.027
+selenoid-ng,motionmark,quente,token,4,4,0,1.736,0.247,0.033,0.196
+selenoid-ng,motionmark,quente,token,4,4,1,1.660,0.275,0.222,0.015
+selenoid-ng,motionmark,quente,token,4,4,2,1.767,0.346,0.235,0.015
+selenoid-ng,motionmark,quente,token,4,4,3,1.872,0.457,0.354,0.032
+selenoid-ng,motionmark,quente,token,4,5,0,1.604,0.221,0.036,0.192
+selenoid-ng,motionmark,quente,token,4,5,1,1.643,0.332,0.180,0.024
+selenoid-ng,motionmark,quente,token,4,5,2,1.749,0.322,0.240,0.031
+selenoid-ng,motionmark,quente,token,4,5,3,2.006,0.449,0.055,0.263
+selenoid-ng,motionmark,quente,token,5,1,0,1.789,0.225,0.229,0.014
+selenoid-ng,motionmark,quente,token,5,1,1,1.633,0.255,0.045,0.195
+selenoid-ng,motionmark,quente,token,5,1,2,1.762,0.302,0.257,0.014
+selenoid-ng,motionmark,quente,token,5,1,3,1.969,0.452,0.368,0.053
+selenoid-ng,motionmark,quente,token,5,1,4,2.468,0.611,0.329,0.038
+selenoid-ng,motionmark,quente,token,5,2,0,1.708,0.242,0.209,0.026
+selenoid-ng,motionmark,quente,token,5,2,1,1.551,0.284,0.223,0.017
+selenoid-ng,motionmark,quente,token,5,2,2,1.743,0.361,0.236,0.026
+selenoid-ng,motionmark,quente,token,5,2,3,2.169,0.478,0.310,0.035
+selenoid-ng,motionmark,quente,token,5,2,4,2.506,0.393,0.381,0.059
+selenoid-ng,motionmark,quente,token,5,3,0,1.699,0.239,0.195,0.016
+selenoid-ng,motionmark,quente,token,5,3,1,1.795,0.239,0.244,0.022
+selenoid-ng,motionmark,quente,token,5,3,2,1.735,0.301,0.057,0.219
+selenoid-ng,motionmark,quente,token,5,3,3,2.190,0.492,0.279,0.028
+selenoid-ng,motionmark,quente,token,5,3,4,2.504,0.398,0.098,0.332
+selenoid-ng,motionmark,quente,token,5,4,0,1.781,0.233,0.200,0.019
+selenoid-ng,motionmark,quente,token,5,4,1,1.620,0.268,0.234,0.016
+selenoid-ng,motionmark,quente,token,5,4,2,2.022,0.340,0.221,0.023
+selenoid-ng,motionmark,quente,token,5,4,3,2.002,0.544,0.293,0.023
+selenoid-ng,motionmark,quente,token,5,4,4,2.791,0.524,0.063,0.454
+selenoid-ng,motionmark,quente,token,5,5,0,2.012,0.247,0.204,0.015
+selenoid-ng,motionmark,quente,token,5,5,1,1.693,0.270,0.236,0.018
+selenoid-ng,motionmark,quente,token,5,5,2,1.710,0.302,0.286,0.015
+selenoid-ng,motionmark,quente,token,5,5,3,2.136,0.469,0.317,0.020
+selenoid-ng,motionmark,quente,token,5,5,4,2.709,0.400,0.465,0.039
+selenoid-ng,todomvc,quente,token,1,1,0,1.699,0.207,0.014,0.009
+selenoid-ng,todomvc,quente,token,1,2,0,1.654,0.199,0.014,0.009
+selenoid-ng,todomvc,quente,token,1,3,0,1.626,0.209,0.021,0.016
+selenoid-ng,todomvc,quente,token,1,4,0,1.767,0.186,0.024,0.010
+selenoid-ng,todomvc,quente,token,1,5,0,1.903,0.214,0.017,0.013
+selenoid-ng,todomvc,quente,token,2,1,0,1.607,0.243,0.010,0.010
+selenoid-ng,todomvc,quente,token,2,1,1,1.933,0.195,0.024,0.010
+selenoid-ng,todomvc,quente,token,2,2,0,1.666,0.190,0.020,0.013
+selenoid-ng,todomvc,quente,token,2,2,1,1.673,0.219,0.029,0.010
+selenoid-ng,todomvc,quente,token,2,3,0,1.680,0.175,0.024,0.033
+selenoid-ng,todomvc,quente,token,2,3,1,1.517,0.260,0.021,0.010
+selenoid-ng,todomvc,quente,token,2,4,0,1.646,0.209,0.022,0.013
+selenoid-ng,todomvc,quente,token,2,4,1,1.494,0.234,0.017,0.009
+selenoid-ng,todomvc,quente,token,2,5,0,1.828,0.214,0.019,0.012
+selenoid-ng,todomvc,quente,token,2,5,1,1.548,0.202,0.018,0.021
+selenoid-ng,todomvc,quente,token,3,1,0,1.801,0.182,0.020,0.017
+selenoid-ng,todomvc,quente,token,3,1,1,1.832,0.205,0.024,0.013
+selenoid-ng,todomvc,quente,token,3,1,2,1.491,0.210,0.047,0.019
+selenoid-ng,todomvc,quente,token,3,2,0,1.630,0.210,0.020,0.020
+selenoid-ng,todomvc,quente,token,3,2,1,1.455,0.251,0.030,0.015
+selenoid-ng,todomvc,quente,token,3,2,2,1.523,0.265,0.026,0.020
+selenoid-ng,todomvc,quente,token,3,3,0,1.605,0.212,0.019,0.016
+selenoid-ng,todomvc,quente,token,3,3,1,1.537,0.238,0.040,0.025
+selenoid-ng,todomvc,quente,token,3,3,2,1.504,0.255,0.024,0.022
+selenoid-ng,todomvc,quente,token,3,4,0,1.623,0.208,0.023,0.013
+selenoid-ng,todomvc,quente,token,3,4,1,1.562,0.270,0.018,0.014
+selenoid-ng,todomvc,quente,token,3,4,2,1.533,0.233,0.048,0.016
+selenoid-ng,todomvc,quente,token,3,5,0,1.798,0.193,0.021,0.020
+selenoid-ng,todomvc,quente,token,3,5,1,1.877,0.233,0.032,0.011
+selenoid-ng,todomvc,quente,token,3,5,2,1.468,0.236,0.010,0.009
+selenoid-ng,todomvc,quente,token,4,1,0,1.668,0.199,0.012,0.009
+selenoid-ng,todomvc,quente,token,4,1,1,1.581,0.280,0.029,0.014
+selenoid-ng,todomvc,quente,token,4,1,2,1.466,0.244,0.027,0.020
+selenoid-ng,todomvc,quente,token,4,1,3,1.460,0.219,0.016,0.009
+selenoid-ng,todomvc,quente,token,4,2,0,1.698,0.195,0.036,0.012
+selenoid-ng,todomvc,quente,token,4,2,1,1.453,0.269,0.021,0.013
+selenoid-ng,todomvc,quente,token,4,2,2,1.521,0.275,0.023,0.018
+selenoid-ng,todomvc,quente,token,4,2,3,1.517,0.190,0.058,0.020
+selenoid-ng,todomvc,quente,token,4,3,0,1.693,0.202,0.011,0.011
+selenoid-ng,todomvc,quente,token,4,3,1,1.845,0.190,0.015,0.015
+selenoid-ng,todomvc,quente,token,4,3,2,1.553,0.248,0.028,0.020
+selenoid-ng,todomvc,quente,token,4,3,3,1.472,0.233,0.024,0.016
+selenoid-ng,todomvc,quente,token,4,4,0,1.726,0.221,0.023,0.022
+selenoid-ng,todomvc,quente,token,4,4,1,1.679,0.204,0.022,0.014
+selenoid-ng,todomvc,quente,token,4,4,2,1.459,0.270,0.028,0.024
+selenoid-ng,todomvc,quente,token,4,4,3,1.474,0.223,0.049,0.051
+selenoid-ng,todomvc,quente,token,4,5,0,1.896,0.193,0.034,0.027
+selenoid-ng,todomvc,quente,token,4,5,1,1.542,0.208,0.026,0.010
+selenoid-ng,todomvc,quente,token,4,5,2,1.499,0.286,0.028,0.013
+selenoid-ng,todomvc,quente,token,4,5,3,1.472,0.235,0.052,0.038
+selenoid-ng,todomvc,quente,token,5,1,0,2.229,0.214,0.020,0.012
+selenoid-ng,todomvc,quente,token,5,1,1,1.492,0.201,0.020,0.012
+selenoid-ng,todomvc,quente,token,5,1,2,1.677,0.200,0.023,0.017
+selenoid-ng,todomvc,quente,token,5,1,3,1.560,0.198,0.012,0.011
+selenoid-ng,todomvc,quente,token,5,1,4,1.565,0.316,0.012,0.017
+selenoid-ng,todomvc,quente,token,5,2,0,1.805,0.214,0.023,0.010
+selenoid-ng,todomvc,quente,token,5,2,1,1.543,0.217,0.019,0.011
+selenoid-ng,todomvc,quente,token,5,2,2,1.719,0.300,0.011,0.012
+selenoid-ng,todomvc,quente,token,5,2,3,1.538,0.252,0.025,0.017
+selenoid-ng,todomvc,quente,token,5,2,4,1.438,0.295,0.029,0.036
+selenoid-ng,todomvc,quente,token,5,3,0,1.649,0.209,0.024,0.011
+selenoid-ng,todomvc,quente,token,5,3,1,1.465,0.273,0.042,0.017
+selenoid-ng,todomvc,quente,token,5,3,2,1.491,0.212,0.045,0.029
+selenoid-ng,todomvc,quente,token,5,3,3,1.473,0.182,0.011,0.011
+selenoid-ng,todomvc,quente,token,5,3,4,1.488,0.185,0.020,0.012
+selenoid-ng,todomvc,quente,token,5,4,0,1.661,0.208,0.024,0.015
+selenoid-ng,todomvc,quente,token,5,4,1,1.519,0.249,0.037,0.014
+selenoid-ng,todomvc,quente,token,5,4,2,1.504,0.258,0.043,0.014
+selenoid-ng,todomvc,quente,token,5,4,3,1.493,0.236,0.033,0.020
+selenoid-ng,todomvc,quente,token,5,4,4,1.501,0.216,0.018,0.018
+selenoid-ng,todomvc,quente,token,5,5,0,1.619,0.199,0.016,0.021
+selenoid-ng,todomvc,quente,token,5,5,1,1.524,0.233,0.025,0.022
+selenoid-ng,todomvc,quente,token,5,5,2,1.454,0.214,0.055,0.034
+selenoid-ng,todomvc,quente,token,5,5,3,1.462,0.213,0.019,0.021
+selenoid-ng,todomvc,quente,token,5,5,4,1.494,0.214,0.014,0.009
+selenoid-ng,speedometer,quente,token,1,1,0,1.901,0.264,0.020,0.011
+selenoid-ng,speedometer,quente,token,1,2,0,1.585,0.278,0.220,0.010
+selenoid-ng,speedometer,quente,token,1,3,0,2.102,0.476,0.093,0.071
+selenoid-ng,speedometer,quente,token,1,4,0,1.775,0.292,0.037,0.174
+selenoid-ng,speedometer,quente,token,1,5,0,2.153,0.495,0.062,0.125
+selenoid-ng,speedometer,quente,token,2,1,0,2.039,0.294,0.225,0.045
+selenoid-ng,speedometer,quente,token,2,1,1,2.430,0.666,0.083,0.072
+selenoid-ng,speedometer,quente,token,2,2,0,1.576,0.301,0.153,0.089
+selenoid-ng,speedometer,quente,token,2,2,1,1.848,0.649,0.104,0.088
+selenoid-ng,speedometer,quente,token,2,4,0,1.615,0.315,0.169,0.059
+selenoid-ng,speedometer,quente,token,2,4,1,1.971,0.615,0.063,0.109
+selenoid-ng,speedometer,quente,token,2,5,0,1.939,0.292,0.235,0.010
+selenoid-ng,speedometer,quente,token,2,5,1,1.691,0.428,0.268,0.062
+selenoid-ng,speedometer,quente,token,3,1,0,1.755,0.294,0.178,0.061
+selenoid-ng,speedometer,quente,token,3,1,1,1.883,0.709,0.073,0.137
+selenoid-ng,speedometer,quente,token,3,1,2,2.534,0.974,0.226,0.261
+selenoid-ng,speedometer,quente,token,3,2,0,1.957,0.476,0.061,0.105
+selenoid-ng,speedometer,quente,token,3,2,1,1.853,0.415,0.257,0.098
+selenoid-ng,speedometer,quente,token,3,2,2,2.322,0.809,0.306,0.276
+selenoid-ng,speedometer,quente,token,3,3,0,1.564,0.465,0.100,0.240
+selenoid-ng,speedometer,quente,token,3,3,1,1.818,0.659,0.012,0.106
+selenoid-ng,speedometer,quente,token,3,3,2,2.388,0.901,0.344,0.295
+selenoid-ng,speedometer,quente,token,3,4,0,1.990,0.468,0.068,0.044
+selenoid-ng,speedometer,quente,token,3,4,1,1.806,0.448,0.251,0.110
+selenoid-ng,speedometer,quente,token,3,4,2,2.183,1.091,0.122,0.286
+selenoid-ng,speedometer,quente,token,3,5,0,1.816,0.443,0.074,0.128
+selenoid-ng,speedometer,quente,token,3,5,1,1.729,0.457,0.020,0.013
+selenoid-ng,speedometer,quente,token,3,5,2,2.522,0.690,0.372,0.162
+selenoid-ng,speedometer,quente,token,4,1,0,1.685,0.292,0.018,0.009
+selenoid-ng,speedometer,quente,token,4,1,1,1.884,0.416,0.019,0.023
+selenoid-ng,speedometer,quente,token,4,1,2,2.422,0.663,0.118,0.412
+selenoid-ng,speedometer,quente,token,4,1,3,3.079,1.101,0.516,0.364
+selenoid-ng,speedometer,quente,token,4,2,0,2.017,0.292,0.021,0.010
+selenoid-ng,speedometer,quente,token,4,2,1,1.830,0.408,0.024,0.318
+selenoid-ng,speedometer,quente,token,4,2,2,2.335,0.693,0.501,0.417
+selenoid-ng,speedometer,quente,token,4,2,3,3.291,1.380,0.277,0.229
+selenoid-ng,speedometer,quente,token,4,4,0,2.209,0.312,0.204,0.009
+selenoid-ng,speedometer,quente,token,4,4,1,1.666,0.428,0.280,0.085
+selenoid-ng,speedometer,quente,token,4,4,2,2.455,0.749,0.355,0.191
+selenoid-ng,speedometer,quente,token,4,4,3,3.231,0.855,0.373,0.234
+selenoid-ng,speedometer,quente,token,4,5,0,1.575,0.485,0.059,0.010
+selenoid-ng,speedometer,quente,token,4,5,1,1.797,0.625,0.067,0.065
+selenoid-ng,speedometer,quente,token,4,5,2,2.398,0.848,0.496,0.241
+selenoid-ng,speedometer,quente,token,4,5,3,3.912,0.854,0.336,0.206
+selenoid-ng,speedometer,quente,token,5,2,0,2.160,0.507,0.064,0.091
+selenoid-ng,speedometer,quente,token,5,2,1,1.761,0.440,0.275,0.175
+selenoid-ng,speedometer,quente,token,5,2,2,2.251,0.648,0.380,0.053
+selenoid-ng,speedometer,quente,token,5,2,3,3.343,0.912,0.562,0.168
+selenoid-ng,speedometer,quente,token,5,2,4,4.342,1.152,0.550,0.455
+selenoid-ng,speedometer,quente,token,5,4,0,1.713,0.302,0.205,0.010
+selenoid-ng,speedometer,quente,token,5,4,1,1.802,0.449,0.283,0.208
+selenoid-ng,speedometer,quente,token,5,4,2,2.761,1.017,0.165,0.294
+selenoid-ng,speedometer,quente,token,5,4,3,2.896,1.002,0.604,0.388
+selenoid-ng,speedometer,quente,token,5,4,4,3.699,1.161,0.459,0.176
+selenoid-ng,speedometer,quente,token,5,5,0,1.580,0.322,0.214,0.108
+selenoid-ng,speedometer,quente,token,5,5,1,1.740,0.472,0.079,0.232
+selenoid-ng,speedometer,quente,token,5,5,2,2.482,1.104,0.162,0.250
+selenoid-ng,speedometer,quente,token,5,5,3,3.230,1.041,0.497,0.224
+selenoid-ng,speedometer,quente,token,5,5,4,4.331,1.038,0.716,0.449
+selenoid-ng,todomvc,frio,token,1,1,0,2.481,0.200,0.021,0.018
+selenoid-ng,todomvc,frio,token,1,2,0,2.331,0.197,0.029,0.018
+selenoid-ng,todomvc,frio,token,1,3,0,2.311,0.220,0.031,0.010
+selenoid-ng,motionmark,frio,token,1,1,0,2.380,0.279,0.202,0.023
+selenoid-ng,motionmark,frio,token,1,2,0,2.292,0.240,0.215,0.010
+selenoid-ng,motionmark,frio,token,1,3,0,2.249,0.267,0.204,0.014
+selenoid-ng,speedometer,frio,token,1,1,0,2.397,0.478,0.058,0.107
+selenoid-ng,speedometer,frio,token,1,2,0,2.229,0.465,0.012,0.093
+selenoid-ng,speedometer,frio,token,1,3,0,2.243,0.307,0.212,0.149
+selenoid-ng,todomvc,quente,basic,1,1,0,2.008,0.595,0.451,0.450
+selenoid-ng,todomvc,quente,basic,2,1,0,2.027,0.600,0.450,0.449
+selenoid-ng,todomvc,quente,basic,2,1,1,1.934,0.627,0.452,0.449
+selenoid-ng,todomvc,quente,basic,3,1,0,2.177,0.609,0.450,0.449
+selenoid-ng,todomvc,quente,basic,3,1,1,1.970,0.595,0.450,0.449
+selenoid-ng,todomvc,quente,basic,3,1,2,2.212,0.608,0.457,0.451
+selenoid-ng,todomvc,quente,basic,4,1,0,1.982,0.614,0.451,0.450
+selenoid-ng,todomvc,quente,basic,4,1,1,2.038,0.590,0.449,0.450
+selenoid-ng,todomvc,quente,basic,4,1,2,1.861,0.640,0.450,0.450
+selenoid-ng,todomvc,quente,basic,4,1,3,1.953,0.601,0.453,0.450
+selenoid-ng,todomvc,quente,basic,5,1,0,2.250,0.600,0.449,0.449
+selenoid-ng,todomvc,quente,basic,5,1,1,2.041,0.588,0.450,0.448
+selenoid-ng,todomvc,quente,basic,5,1,2,1.906,0.605,0.450,0.450
+selenoid-ng,todomvc,quente,basic,5,1,3,2.055,0.593,0.450,0.449
+selenoid-ng,todomvc,quente,basic,5,1,4,2.281,0.663,0.500,0.478
+selenoid-original,motionmark,quente,,1,1,0,3.276,0.180,0.214,0.015
+selenoid-original,motionmark,quente,,1,2,0,2.811,0.159,0.029,0.193
+selenoid-original,motionmark,quente,,1,3,0,3.344,0.181,0.032,0.188
+selenoid-original,motionmark,quente,,1,4,0,3.539,0.162,0.034,0.191
+selenoid-original,motionmark,quente,,1,5,0,3.008,0.157,0.034,0.193
+selenoid-original,motionmark,quente,,2,1,0,3.525,0.164,0.029,0.195
+selenoid-original,motionmark,quente,,2,1,1,3.081,0.208,0.019,0.196
+selenoid-original,motionmark,quente,,2,2,0,3.306,0.181,0.031,0.187
+selenoid-original,motionmark,quente,,2,2,1,3.066,0.195,0.034,0.194
+selenoid-original,motionmark,quente,,2,3,0,3.303,0.184,0.194,0.021
+selenoid-original,motionmark,quente,,2,3,1,3.581,0.215,0.041,0.209
+selenoid-original,motionmark,quente,,2,4,0,3.704,0.198,0.022,0.193
+selenoid-original,motionmark,quente,,2,4,1,3.705,0.158,0.224,0.013
+selenoid-original,motionmark,quente,,2,5,0,3.558,0.178,0.023,0.179
+selenoid-original,motionmark,quente,,2,5,1,3.230,0.180,0.060,0.206
+selenoid-original,motionmark,quente,,3,1,0,3.052,0.177,0.027,0.192
+selenoid-original,motionmark,quente,,3,1,1,2.809,0.176,0.020,0.200
+selenoid-original,motionmark,quente,,3,1,2,2.924,0.186,0.049,0.204
+selenoid-original,motionmark,quente,,3,2,0,3.239,0.176,0.031,0.195
+selenoid-original,motionmark,quente,,3,2,1,3.121,0.178,0.034,0.193
+selenoid-original,motionmark,quente,,3,2,2,3.634,0.225,0.039,0.206
+selenoid-original,motionmark,quente,,3,3,0,3.327,0.189,0.025,0.193
+selenoid-original,motionmark,quente,,3,3,1,3.406,0.179,0.040,0.213
+selenoid-original,motionmark,quente,,3,3,2,2.871,0.217,0.035,0.201
+selenoid-original,motionmark,quente,,3,4,0,3.657,0.163,0.029,0.186
+selenoid-original,motionmark,quente,,3,4,1,2.944,0.215,0.018,0.195
+selenoid-original,motionmark,quente,,3,4,2,2.806,0.220,0.031,0.196
+selenoid-original,motionmark,quente,,3,5,0,3.700,0.156,0.023,0.201
+selenoid-original,motionmark,quente,,3,5,1,3.448,0.165,0.051,0.196
+selenoid-original,motionmark,quente,,3,5,2,3.386,0.269,0.029,0.202
+selenoid-original,motionmark,quente,,4,1,0,3.753,0.151,0.033,0.189
+selenoid-original,motionmark,quente,,4,1,1,3.076,0.172,0.064,0.199
+selenoid-original,motionmark,quente,,4,1,2,3.600,0.219,0.047,0.203
+selenoid-original,motionmark,quente,,4,1,3,3.566,0.314,0.053,0.222
+selenoid-original,motionmark,quente,,4,2,0,3.602,0.170,0.207,0.012
+selenoid-original,motionmark,quente,,4,2,1,3.556,0.183,0.029,0.194
+selenoid-original,motionmark,quente,,4,2,2,3.473,0.211,0.044,0.190
+selenoid-original,motionmark,quente,,4,2,3,3.692,0.273,0.013,0.218
+selenoid-original,motionmark,quente,,4,3,0,3.001,0.170,0.020,0.195
+selenoid-original,motionmark,quente,,4,3,1,3.127,0.188,0.029,0.198
+selenoid-original,motionmark,quente,,4,3,2,3.305,0.227,0.039,0.208
+selenoid-original,motionmark,quente,,4,3,3,3.087,0.261,0.040,0.221
+selenoid-original,motionmark,quente,,4,4,0,3.733,0.179,0.019,0.193
+selenoid-original,motionmark,quente,,4,4,1,2.885,0.203,0.023,0.199
+selenoid-original,motionmark,quente,,4,4,2,3.231,0.208,0.052,0.205
+selenoid-original,motionmark,quente,,4,4,3,2.884,0.251,0.038,0.223
+selenoid-original,motionmark,quente,,4,5,0,3.751,0.167,0.204,0.016
+selenoid-original,motionmark,quente,,4,5,1,3.413,0.196,0.215,0.020
+selenoid-original,motionmark,quente,,4,5,2,2.755,0.227,0.037,0.192
+selenoid-original,motionmark,quente,,4,5,3,3.801,0.290,0.248,0.029
+selenoid-original,motionmark,quente,,5,1,0,3.612,0.185,0.021,0.199
+selenoid-original,motionmark,quente,,5,1,1,3.075,0.199,0.033,0.210
+selenoid-original,motionmark,quente,,5,1,2,3.589,0.211,0.261,0.031
+selenoid-original,motionmark,quente,,5,1,3,3.387,0.295,0.028,0.249
+selenoid-original,motionmark,quente,,5,1,4,3.989,0.316,0.070,0.254
+selenoid-original,motionmark,quente,,5,2,0,3.880,0.166,0.255,0.009
+selenoid-original,motionmark,quente,,5,2,1,2.814,0.193,0.032,0.224
+selenoid-original,motionmark,quente,,5,2,2,3.397,0.229,0.036,0.217
+selenoid-original,motionmark,quente,,5,2,3,3.318,0.253,0.248,0.034
+selenoid-original,motionmark,quente,,5,2,4,3.842,0.329,0.383,0.044
+selenoid-original,motionmark,quente,,5,3,0,3.406,0.167,0.026,0.188
+selenoid-original,motionmark,quente,,5,3,1,2.823,0.202,0.218,0.016
+selenoid-original,motionmark,quente,,5,3,2,3.557,0.232,0.232,0.016
+selenoid-original,motionmark,quente,,5,3,3,3.636,0.236,0.055,0.235
+selenoid-original,motionmark,quente,,5,3,4,3.402,0.293,0.325,0.031
+selenoid-original,motionmark,quente,,5,4,0,3.124,0.152,0.026,0.185
+selenoid-original,motionmark,quente,,5,4,1,3.364,0.178,0.218,0.010
+selenoid-original,motionmark,quente,,5,4,2,3.043,0.216,0.036,0.206
+selenoid-original,motionmark,quente,,5,4,3,3.131,0.268,0.045,0.232
+selenoid-original,motionmark,quente,,5,4,4,3.720,0.332,0.050,0.247
+selenoid-original,motionmark,quente,,5,5,0,3.014,0.167,0.024,0.194
+selenoid-original,motionmark,quente,,5,5,1,3.249,0.179,0.214,0.010
+selenoid-original,motionmark,quente,,5,5,2,3.774,0.230,0.028,0.213
+selenoid-original,motionmark,quente,,5,5,3,3.951,0.315,0.053,0.228
+selenoid-original,motionmark,quente,,5,5,4,3.576,0.366,0.049,0.255
+selenoid-original,speedometer,quente,,1,1,0,3.044,0.228,0.224,0.070
+selenoid-original,speedometer,quente,,1,2,0,3.034,0.386,0.072,0.050
+selenoid-original,speedometer,quente,,1,3,0,3.908,0.229,0.178,0.136
+selenoid-original,speedometer,quente,,1,4,0,2.867,0.223,0.017,0.256
+selenoid-original,speedometer,quente,,1,5,0,3.896,0.240,0.226,0.090
+selenoid-original,speedometer,quente,,2,1,0,3.585,0.245,0.182,0.070
+selenoid-original,speedometer,quente,,2,1,1,3.502,0.356,0.235,0.085
+selenoid-original,speedometer,quente,,2,2,0,3.106,0.242,0.021,0.234
+selenoid-original,speedometer,quente,,2,2,1,2.740,0.323,0.259,0.122
+selenoid-original,speedometer,quente,,2,3,0,4.013,0.228,0.225,0.045
+selenoid-original,speedometer,quente,,2,3,1,3.019,0.347,0.249,0.018
+selenoid-original,speedometer,quente,,2,4,0,3.383,0.238,0.016,0.212
+selenoid-original,speedometer,quente,,2,4,1,3.107,0.336,0.296,0.143
+selenoid-original,speedometer,quente,,2,5,0,4.116,0.272,0.169,0.073
+selenoid-original,speedometer,quente,,2,5,1,3.452,0.341,0.241,0.074
+selenoid-original,speedometer,quente,,3,1,0,3.172,0.238,0.162,0.109
+selenoid-original,speedometer,quente,,3,1,1,3.262,0.343,0.277,0.063
+selenoid-original,speedometer,quente,,3,1,2,3.908,0.455,0.395,0.352
+selenoid-original,speedometer,quente,,3,2,0,2.919,0.264,0.017,0.275
+selenoid-original,speedometer,quente,,3,2,1,3.166,0.329,0.305,0.109
+selenoid-original,speedometer,quente,,3,2,2,3.417,0.446,0.354,0.415
+selenoid-original,speedometer,quente,,3,3,0,3.043,0.232,0.020,0.253
+selenoid-original,speedometer,quente,,3,3,1,2.969,0.380,0.251,0.138
+selenoid-original,speedometer,quente,,3,3,2,3.335,0.439,0.293,0.094
+selenoid-original,speedometer,quente,,3,4,0,3.668,0.249,0.014,0.222
+selenoid-original,speedometer,quente,,3,4,1,3.152,0.399,0.270,0.049
+selenoid-original,speedometer,quente,,3,4,2,3.378,0.656,0.131,0.083
+selenoid-original,speedometer,quente,,3,5,0,3.342,0.267,0.231,0.082
+selenoid-original,speedometer,quente,,3,5,1,3.393,0.406,0.265,0.048
+selenoid-original,speedometer,quente,,3,5,2,3.179,0.486,0.292,0.173
+selenoid-original,speedometer,quente,,4,1,0,2.834,0.256,0.224,0.053
+selenoid-original,speedometer,quente,,4,1,1,3.136,0.297,0.258,0.014
+selenoid-original,speedometer,quente,,4,1,2,3.636,0.505,0.339,0.186
+selenoid-original,speedometer,quente,,4,1,3,4.121,0.656,0.437,0.159
+selenoid-original,speedometer,quente,,4,2,0,3.698,0.245,0.014,0.241
+selenoid-original,speedometer,quente,,4,2,1,3.466,0.352,0.174,0.115
+selenoid-original,speedometer,quente,,4,2,2,3.747,0.412,0.214,0.127
+selenoid-original,speedometer,quente,,4,2,3,4.053,0.681,0.460,0.061
+selenoid-original,speedometer,quente,,4,3,0,3.366,0.231,0.171,0.100
+selenoid-original,speedometer,quente,,4,3,1,2.716,0.498,0.078,0.113
+selenoid-original,speedometer,quente,,4,3,2,4.191,0.466,0.316,0.174
+selenoid-original,speedometer,quente,,4,3,3,4.401,1.070,0.124,0.067
+selenoid-original,speedometer,quente,,4,4,0,4.403,0.239,0.016,0.240
+selenoid-original,speedometer,quente,,4,4,1,3.006,0.348,0.199,0.179
+selenoid-original,speedometer,quente,,4,4,2,3.088,0.675,0.128,0.188
+selenoid-original,speedometer,quente,,4,4,3,3.512,0.617,0.406,0.215
+selenoid-original,speedometer,quente,,4,5,0,3.295,0.241,0.168,0.010
+selenoid-original,speedometer,quente,,4,5,1,2.991,0.322,0.280,0.167
+selenoid-original,speedometer,quente,,4,5,2,3.648,0.692,0.155,0.102
+selenoid-original,speedometer,quente,,4,5,3,4.384,0.921,0.307,0.288
+selenoid-original,speedometer,quente,,5,1,0,3.505,0.429,0.622,0.076
+selenoid-original,speedometer,quente,,5,1,1,3.327,0.343,0.234,0.350
+selenoid-original,speedometer,quente,,5,1,2,4.387,0.451,0.264,0.010
+selenoid-original,speedometer,quente,,5,1,3,4.334,0.741,0.380,0.122
+selenoid-original,speedometer,quente,,5,1,4,5.283,1.306,0.260,0.475
+selenoid-original,speedometer,quente,,5,5,0,2.755,0.229,0.021,0.218
+selenoid-original,speedometer,quente,,5,5,1,3.252,0.316,0.246,0.065
+selenoid-original,speedometer,quente,,5,5,2,3.971,0.783,0.133,0.115
+selenoid-original,speedometer,quente,,5,5,3,4.415,0.852,0.048,0.201
+selenoid-original,speedometer,quente,,5,5,4,5.358,0.944,0.683,0.422
+selenoid-original,todomvc,quente,,1,1,0,3.633,0.132,0.018,0.009
+selenoid-original,todomvc,quente,,1,2,0,3.732,0.134,0.016,0.009
+selenoid-original,todomvc,quente,,1,3,0,3.496,0.136,0.017,0.010
+selenoid-original,todomvc,quente,,1,4,0,3.257,0.135,0.020,0.009
+selenoid-original,todomvc,quente,,1,5,0,3.818,0.134,0.020,0.009
+selenoid-original,todomvc,quente,,2,1,0,3.100,0.115,0.009,0.019
+selenoid-original,todomvc,quente,,2,1,1,2.888,0.122,0.014,0.009
+selenoid-original,todomvc,quente,,2,2,0,3.072,0.128,0.027,0.009
+selenoid-original,todomvc,quente,,2,2,1,3.612,0.138,0.019,0.009
+selenoid-original,todomvc,quente,,2,3,0,3.152,0.128,0.019,0.010
+selenoid-original,todomvc,quente,,2,3,1,3.447,0.119,0.025,0.013
+selenoid-original,todomvc,quente,,2,4,0,3.696,0.119,0.034,0.009
+selenoid-original,todomvc,quente,,2,4,1,2.937,0.124,0.020,0.012
+selenoid-original,todomvc,quente,,2,5,0,2.955,0.128,0.017,0.014
+selenoid-original,todomvc,quente,,2,5,1,3.493,0.131,0.022,0.009
+selenoid-original,todomvc,quente,,3,1,0,3.179,0.128,0.018,0.009
+selenoid-original,todomvc,quente,,3,1,1,3.012,0.132,0.019,0.009
+selenoid-original,todomvc,quente,,3,1,2,2.775,0.143,0.017,0.012
+selenoid-original,todomvc,quente,,3,2,0,3.150,0.127,0.020,0.009
+selenoid-original,todomvc,quente,,3,2,1,2.968,0.153,0.024,0.010
+selenoid-original,todomvc,quente,,3,2,2,3.136,0.120,0.025,0.013
+selenoid-original,todomvc,quente,,3,3,0,2.731,0.128,0.016,0.010
+selenoid-original,todomvc,quente,,3,3,1,3.606,0.131,0.016,0.012
+selenoid-original,todomvc,quente,,3,3,2,3.421,0.119,0.020,0.010
+selenoid-original,todomvc,quente,,3,4,0,3.537,0.140,0.011,0.011
+selenoid-original,todomvc,quente,,3,4,1,3.369,0.129,0.031,0.010
+selenoid-original,todomvc,quente,,3,4,2,3.304,0.125,0.019,0.009
+selenoid-original,todomvc,quente,,3,5,0,3.746,0.123,0.017,0.013
+selenoid-original,todomvc,quente,,3,5,1,3.213,0.122,0.020,0.009
+selenoid-original,todomvc,quente,,3,5,2,3.489,0.143,0.020,0.009
+selenoid-original,todomvc,quente,,4,1,0,3.466,0.133,0.018,0.012
+selenoid-original,todomvc,quente,,4,1,1,3.662,0.130,0.017,0.013
+selenoid-original,todomvc,quente,,4,1,2,3.437,0.136,0.010,0.009
+selenoid-original,todomvc,quente,,4,1,3,2.887,0.124,0.019,0.009
+selenoid-original,todomvc,quente,,4,2,0,3.728,0.130,0.012,0.009
+selenoid-original,todomvc,quente,,4,2,1,3.691,0.132,0.021,0.008
+selenoid-original,todomvc,quente,,4,2,2,2.785,0.132,0.018,0.011
+selenoid-original,todomvc,quente,,4,2,3,3.257,0.127,0.032,0.009
+selenoid-original,todomvc,quente,,4,3,0,3.398,0.116,0.036,0.009
+selenoid-original,todomvc,quente,,4,3,1,3.581,0.126,0.019,0.009
+selenoid-original,todomvc,quente,,4,3,2,2.895,0.122,0.016,0.009
+selenoid-original,todomvc,quente,,4,3,3,3.194,0.124,0.017,0.010
+selenoid-original,todomvc,quente,,4,4,0,2.763,0.118,0.025,0.011
+selenoid-original,todomvc,quente,,4,4,1,3.001,0.129,0.015,0.012
+selenoid-original,todomvc,quente,,4,4,2,3.474,0.132,0.020,0.009
+selenoid-original,todomvc,quente,,4,4,3,2.786,0.118,0.024,0.009
+selenoid-original,todomvc,quente,,4,5,0,3.086,0.146,0.010,0.009
+selenoid-original,todomvc,quente,,4,5,1,3.032,0.131,0.016,0.009
+selenoid-original,todomvc,quente,,4,5,2,2.762,0.132,0.029,0.012
+selenoid-original,todomvc,quente,,4,5,3,3.613,0.141,0.013,0.009
+selenoid-original,todomvc,quente,,5,1,0,3.914,0.160,0.009,0.009
+selenoid-original,todomvc,quente,,5,1,1,3.278,0.161,0.023,0.012
+selenoid-original,todomvc,quente,,5,1,2,3.262,0.117,0.021,0.013
+selenoid-original,todomvc,quente,,5,1,3,3.548,0.148,0.011,0.009
+selenoid-original,todomvc,quente,,5,1,4,3.029,0.145,0.010,0.009
+selenoid-original,todomvc,quente,,5,2,0,3.640,0.123,0.025,0.009
+selenoid-original,todomvc,quente,,5,2,1,2.642,0.131,0.016,0.018
+selenoid-original,todomvc,quente,,5,2,2,3.129,0.138,0.017,0.009
+selenoid-original,todomvc,quente,,5,2,3,3.528,0.161,0.022,0.013
+selenoid-original,todomvc,quente,,5,2,4,2.988,0.139,0.010,0.012
+selenoid-original,todomvc,quente,,5,3,0,2.859,0.130,0.016,0.010
+selenoid-original,todomvc,quente,,5,3,1,3.200,0.132,0.013,0.009
+selenoid-original,todomvc,quente,,5,3,2,3.327,0.148,0.012,0.010
+selenoid-original,todomvc,quente,,5,3,3,3.579,0.129,0.027,0.012
+selenoid-original,todomvc,quente,,5,3,4,2.792,0.121,0.019,0.009
+selenoid-original,todomvc,quente,,5,4,0,3.214,0.121,0.013,0.031
+selenoid-original,todomvc,quente,,5,4,1,3.189,0.128,0.017,0.009
+selenoid-original,todomvc,quente,,5,4,2,3.487,0.129,0.015,0.009
+selenoid-original,todomvc,quente,,5,4,3,3.117,0.129,0.025,0.009
+selenoid-original,todomvc,quente,,5,4,4,2.683,0.130,0.022,0.012
+selenoid-original,todomvc,quente,,5,5,0,2.907,0.133,0.017,0.010
+selenoid-original,todomvc,quente,,5,5,1,2.792,0.127,0.020,0.009
+selenoid-original,todomvc,quente,,5,5,2,2.655,0.119,0.031,0.012
+selenoid-original,todomvc,quente,,5,5,3,2.805,0.124,0.024,0.011
+selenoid-original,todomvc,quente,,5,5,4,3.526,0.151,0.023,0.009
+selenoid-original,todomvc,frio,,1,1,0,4.443,0.147,0.022,0.010
+selenoid-original,todomvc,frio,,1,2,0,4.623,0.160,0.016,0.009
+selenoid-original,todomvc,frio,,1,3,0,4.008,0.154,0.017,0.009
+selenoid-original,motionmark,frio,,1,1,0,3.991,0.182,0.030,0.194
+selenoid-original,motionmark,frio,,1,2,0,4.107,0.183,0.027,0.187
+selenoid-original,motionmark,frio,,1,3,0,3.732,0.181,0.024,0.199
+selenoid-original,speedometer,frio,,1,1,0,4.684,0.272,0.014,0.188
+selenoid-original,speedometer,frio,,1,2,0,4.593,0.251,0.242,0.112
+selenoid-original,speedometer,frio,,1,3,0,4.002,0.247,0.252,0.094

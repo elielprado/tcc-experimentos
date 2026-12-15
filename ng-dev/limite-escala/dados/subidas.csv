@@ -1,0 +1,18 @@
+data,protocolo,grade,rep,inicio_rapido,n_ok,n_falha,causa,detalhe,parada,n_max_abertas,n_ritmo,abertas_no_ritmo,piloto,previsto_cpu,previsto_mem,valida,roubado_max_degrau,interface_aberta
+2026-11-12,limite,selenoid-ng,1,,122,123,abertura,WebDriverException: Message: New session attempts retry count exceeded,atraso,128,115,115,False,132.1,254.9,True,0.00091,False
+2026-11-12,limite,selenoid-ng,2,,124,125,abertura,WebDriverException: Message: New session attempts retry count exceeded,atraso,128,114,114,False,132.1,254.9,True,0.00105,False
+2026-11-12,limite,selenoid-ng,3,,121,122,abertura,WebDriverException: Message: New session attempts retry count exceeded,atraso,129,113,113,False,132.1,254.9,True,0.00125,False
+2026-11-12,limite,selenoid-ng-e68c68d,1,,89,90,abertura,WebDriverException: Message: New session attempts retry count exceeded,aberturas_seguidas,89,82,82,False,75.1,207.5,True,0.00061,False
+2026-11-16,limite,selenoid-ng-imagem-original,1,,143,,,,atraso,143,121,121,False,132.1,254.9,True,0.00134,True
+2026-11-16,limite,selenoid-ng-imagem-original,2,,141,,,,atraso,141,120,120,False,132.1,254.9,True,0.00118,True
+2026-11-16,limite,selenoid-ng-vnc,1,,120,121,abertura,WebDriverException: Message: New session attempts retry count exceeded,atraso,128,114,114,False,132.1,254.9,True,0.00129,True
+2026-11-16,limite,selenoid-ng-vnc,2,,115,116,abertura,WebDriverException: Message: New session attempts retry count exceeded,aberturas_seguidas,116,110,110,False,132.1,254.9,True,0.00104,True
+2026-11-17,limite,selenoid-ng,4,,120,121,abertura,WebDriverException: Message: New session attempts retry count exceeded,atraso,131,115,115,False,132.1,254.9,True,0.00107,False
+2026-11-17,limite,selenoid-ng-imagem-original,3,,147,,,,atraso,147,126,126,False,132.1,254.9,True,0.00113,False
+2026-11-17,limite,selenoid-ng-imagem-original,4,,147,,,,atraso,147,126,126,False,132.1,254.9,True,0.00124,False
+2026-11-17,limite,selenoid-ng-vnc,3,,131,132,abertura,WebDriverException: Message: New session attempts retry count exceeded,atraso,135,119,119,False,132.1,254.9,True,0.00116,False
+2026-11-17,limite,selenoid-ng-vnc,4,,126,127,abertura,WebDriverException: Message: New session attempts retry count exceeded,atraso,130,115,115,False,132.1,254.9,True,0.00116,False
+2026-11-17,limite,selenoid-original,1,,158,,,,atraso,158,135,135,False,144.1,248.0,True,0.00113,False
+2026-11-17,limite,selenoid-original,2,,159,,,,atraso,159,135,135,False,144.1,248.0,True,0.00108,False
+2026-11-25,limite,selenoid-ng-imagem-original,5,,154,,,,atraso,154,132,132,False,132.1,254.9,True,0.00118,False
+2026-11-25,limite,selenoid-ng-imagem-original-sem-rede,1,,157,,,,atraso,157,136,136,False,132.1,254.9,True,0.00124,False
