@@ -10,7 +10,7 @@ ficam com o autor e podem ser pedidos pelo contato que consta no TCC.
 
 Nos dados, a Flotilha aparece também com o nome que tinha durante as medições, Selenoid NG (`selenoid-ng`, `ng`).
 
-Versão desta cópia: 15 dez. 2026, gerada do commit `d7c47f5` do repositório do TCC.
+Versão desta cópia: 15 dez. 2026, gerada do commit `9508a37` do repositório do TCC.
 
 *Data from the experiments of the undergraduate thesis "Flotilha: design and evaluation of an on-demand browser grid
 for web automation" by Eliel Floriano Resende do Prado, advised by Prof. Luís Ricardo Cândido Côrtes (Computer

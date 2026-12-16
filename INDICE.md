@@ -156,7 +156,7 @@ Gerado junto com esta cópia. Em cada CSV, a primeira linha traz os nomes das co
 | `ng-dev/limite-escala/figuras/limite-escala-comparada.png` | 371283 | | |
 | `ng-dev/limite-escala/figuras/limite-escala-retas-comparada.png` | 496216 | | |
 | `ng-dev/limite-escala/figuras/limite-escala-retas.png` | 355133 | | |
-| `ng-dev/limite-escala/figuras/limite-escala-unica.png` | 627001 | | |
+| `ng-dev/limite-escala/figuras/limite-escala-unica.png` | 595282 | | |
 | `ng-dev/limite-escala/figuras/limite-escala.png` | 277635 | | |
 
 ## ng-dev/limite-sessoes
@@ -167,8 +167,8 @@ Gerado junto com esta cópia. Em cada CSV, a primeira linha traz os nomes das co
 | `ng-dev/limite-sessoes/dados/por-degrau.csv` | 1971 | 44 | `grade`, `rep`, `k`, `fracao_acoes`, `mem_vm_mib`, `disponivel_min_mib`, `cpu_vm_nucleos` |
 | `ng-dev/limite-sessoes/dados/por-subida.csv` | 605 | 4 | `grade`, `rep`, `falhou`, `registro_incompleto`, `limite`, `n_ok`, `n_sustentado`, `n_falha`, `causa`, `detalhe`, `memtotal_mib`, `nproc` |
 | `ng-dev/limite-sessoes/dados/tabela.md` | 1434 | | |
-| `ng-dev/limite-sessoes/figuras/limite-sessoes-comparada.png` | 218343 | | |
-| `ng-dev/limite-sessoes/figuras/limite-sessoes.png` | 141930 | | |
+| `ng-dev/limite-sessoes/figuras/limite-sessoes-comparada.png` | 229261 | | |
+| `ng-dev/limite-sessoes/figuras/limite-sessoes.png` | 158510 | | |
 
 ## ng-dev/r1-protocolos
 
